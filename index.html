@@ -1,0 +1,1114 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Passport Notes</title>
+<meta name="description" content="Search five countries – Japan, Italy, Türkiye, Georgia and Thailand – for places to go with kids, families or adults, prices in AED, tips, etiquette and hotels you can book.">
+<meta name="claude:search" content="A clean, searchable family travel guide for Japan, Italy, Türkiye, Georgia and Thailand. Visitors search countries on the home page, filter places for kids, families or adults with prices in AED, read tips and etiquette, and open bookable hotels. Includes a budget planner, comparison table, packing list and etiquette quiz; illustrated postcard scenes in teal, white and coral.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,600..900&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: calm, helpful travel magazine – short tips, clear prices, lots of air.
+   IDEA: a stack of postcards; every country is a postcard you step into.
+   PICTURE: illustrated postcard scene per country, white text box over it.
+   COLOUR and TYPE: deep sea teal, white, coral accent, sun yellow; Archivo condensed headings + Figtree.
+   LAYOUT: home = search + live country grid + top picks by audience; country pages with tabs; hotels; tools. */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0b1d22);--soft:light-dark(#f4f8f8,#10272d);--ink:light-dark(#13222a,#e7f0ef);--mute:light-dark(#5c6e73,#9db1b4);--card:light-dark(#ffffff,#112b32);--line:light-dark(#e2ebea,#1f3f47);--teal:#0f4c5c;--tealt:light-dark(#0f5f70,#66c6cc);--coral:#ff5a36;--coralt:light-dark(#c4391a,#ff8d70);--sun:#ffd166;--ok:light-dark(#1f7f55,#62d39c);--sh:0 1px 2px rgba(16,40,46,.06),0 8px 24px rgba(16,40,46,.07)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Figtree,system-ui,-apple-system,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+html{scroll-behavior:smooth}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+h1,h2,h3,.disp{font-family:Archivo,sans-serif;font-stretch:80%;font-weight:800;line-height:1.06;letter-spacing:-.01em;text-wrap:balance;margin:0}
+h1{font-size:clamp(38px,6vw,62px)}h2{font-size:clamp(28px,3.4vw,38px)}h3{font-size:21px}
+p{margin:0 0 .8em}a{color:var(--tealt)}
+.wrap{max-width:1200px;margin:0 auto;padding:0 max(4vw,18px)}
+.band{padding:clamp(40px,6vw,80px) 0}
+.soft{background:var(--soft)}
+.muted{color:var(--mute)}.small{font-size:14px}
+.head{display:flex;justify-content:space-between;align-items:end;gap:16px;flex-wrap:wrap;margin-bottom:22px}
+.head p{margin:6px 0 0;color:var(--mute)}
+button,select,input{font:inherit;color:inherit}button{cursor:pointer}
+:focus-visible{outline:3px solid var(--coral);outline-offset:2px;border-radius:8px}
+.scroll{overflow-x:auto;scrollbar-width:none}.scroll::-webkit-scrollbar{display:none}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:0 20px;border-radius:999px;border:0;background:var(--coral);color:#fff;font-weight:700;text-decoration:none;white-space:nowrap;transition:filter .15s}
+.btn:hover{filter:brightness(1.07)}
+.btn.line{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 1.5px var(--line)}
+.btn.line:hover{box-shadow:inset 0 0 0 1.5px var(--tealt)}
+.btn.sm{min-height:38px;padding:0 15px;font-size:14px}
+.chips{display:flex;gap:8px;flex-wrap:wrap}
+.chip{min-height:40px;padding:0 16px;border-radius:999px;border:0;background:var(--soft);font-weight:600;font-size:15px;color:var(--ink);white-space:nowrap}
+.chip:hover{background:var(--line)}.chip.on{background:var(--teal);color:#fff}
+.badge{display:inline-block;font-size:12px;font-weight:700;padding:2px 9px;border-radius:999px;background:var(--soft);color:var(--tealt)}
+.b-kids{background:#fff3cd;color:#7a5200}.b-family{background:#dff3ec;color:#17694a}.b-adults{background:#e6eefc;color:#2e4f8f}
+/* header */
+.top{position:sticky;top:0;z-index:30;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;gap:18px;height:66px}
+.logo{display:flex;align-items:center;gap:10px;color:var(--ink);text-decoration:none;font:800 23px/1 Archivo;font-stretch:80%;flex:none}
+.logo svg{width:32px;height:32px}
+.nav{display:flex;gap:2px;flex:1 1 0}
+.nav a{color:var(--mute);text-decoration:none;padding:9px 12px;border-radius:10px;font-weight:600;font-size:15px;white-space:nowrap}
+.nav a:hover,.nav a.on{color:var(--ink);background:var(--soft)}
+.srch{position:relative;flex:0 0 250px}
+.srch input{width:100%;height:42px;border-radius:999px;border:1.5px solid var(--line);padding:0 14px 0 40px;font-size:16px;background:var(--card)}
+.srch input:focus{outline:none;border-color:var(--tealt)}
+.srch>svg{position:absolute;left:13px;top:11px;width:19px;height:19px;color:var(--mute)}
+body.home .top .srch{visibility:hidden}
+.res{position:absolute;right:0;top:50px;width:min(380px,calc(100vw - 32px));background:var(--card);border:1px solid var(--line);border-radius:16px;box-shadow:0 18px 50px rgba(0,0,0,.18);max-height:70vh;overflow:auto;display:none;padding:6px}
+.res.show{display:block}
+.res a{display:flex;gap:12px;align-items:center;padding:9px 10px;text-decoration:none;color:inherit;border-radius:10px}
+.res a:hover,.res a.act{background:var(--soft)}
+.res .th{width:46px;height:34px;border-radius:7px;flex:none;overflow:hidden;position:relative}
+.res small{display:block;color:var(--mute);font-size:13px;line-height:1.3}
+.res .none{padding:14px;color:var(--mute)}
+@media(max-width:900px){.top .wrap{height:auto;flex-wrap:wrap;padding-top:10px;padding-bottom:6px;gap:8px 12px}.srch{flex:1 1 180px}.nav{order:3;flex-basis:100%;overflow-x:auto}body.home .top .srch{display:none}}
+/* scenes */
+.scene{position:relative;overflow:hidden;background:var(--soft)}
+.scene>svg{position:absolute;inset:0;width:100%;height:100%}
+/* hero */
+.hero{background:var(--teal);color:#fff;position:relative;overflow:hidden}
+.hero .wrap{padding-top:clamp(48px,7vw,88px);padding-bottom:clamp(40px,6vw,72px);display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:48px;align-items:center}
+.hero .lead{font-size:19px;color:#cfe6e8;max-width:32em;margin-top:16px}
+.bigs{position:relative;margin-top:28px;max-width:560px}
+.bigs input{width:100%;height:62px;border-radius:18px;border:0;padding:0 20px 0 56px;font-size:18px;background:#fff;color:#13222a;box-shadow:0 10px 30px rgba(0,0,0,.2)}
+.bigs input:focus{outline:3px solid var(--sun)}
+.bigs svg{position:absolute;left:20px;top:20px;width:22px;height:22px;color:#5c6e73}
+.who{display:flex;gap:8px;flex-wrap:wrap;margin-top:18px;align-items:center}
+.who span{color:#cfe6e8;font-size:14px;font-weight:600;margin-right:4px}
+.who .chip{background:rgba(255,255,255,.12);color:#fff}.who .chip.on{background:#fff;color:var(--teal)}
+.stack5{position:relative;height:420px}
+.pc{position:absolute;width:56%;display:block;background:#fff;padding:9px 9px 0;border-radius:6px;box-shadow:0 14px 34px rgba(0,0,0,.28);color:#13222a;text-decoration:none;transition:transform .25s}
+.pc:hover{transform:translateY(-6px) rotate(0)!important;z-index:9!important}
+.pc .scene{aspect-ratio:8/5;border-radius:3px}
+.pc b{display:block;padding:8px 4px 10px;font:800 21px/1 Archivo;font-stretch:80%}
+@media(max-width:860px){.hero .wrap{grid-template-columns:1fr}.stack5{height:300px}}
+@media(max-width:520px){.stack5{height:230px}.pc b{font-size:16px}}
+/* country cards */
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,330px),1fr));gap:24px}
+.cc{display:flex;flex-direction:column;background:var(--card);border:1px solid var(--line);border-radius:20px;overflow:hidden;text-decoration:none;color:inherit;box-shadow:var(--sh);transition:transform .2s}
+.cc:hover{transform:translateY(-4px)}
+.cc .scene{aspect-ratio:16/9}
+.cc .in{padding:18px 20px 20px;display:flex;flex-direction:column;gap:8px;flex:1}
+.cc h3{font-size:30px}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:auto;padding-top:12px;border-top:1px solid var(--line)}
+.stats small{display:block;color:var(--mute);font-size:12px}.stats b{font-size:15px;white-space:nowrap}
+.match{font-size:14px;background:var(--soft);border-radius:10px;padding:8px 10px}
+.match b{color:var(--coralt)}
+.empty{text-align:center;padding:40px 20px;border:2px dashed var(--line);border-radius:20px}
+/* place cards */
+.places{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,310px),1fr));gap:20px}
+.place{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px;display:flex;flex-direction:column;gap:8px;box-shadow:var(--sh)}
+.place .top2{display:flex;justify-content:space-between;align-items:start;gap:12px}
+.place h3{font-size:22px}
+.loc{font-size:14px;color:var(--mute);font-weight:600}
+.price{text-align:right;flex:none}
+.price b{display:block;font-size:17px;color:var(--tealt);white-space:nowrap}
+.price small{display:block;color:var(--mute);font-size:12px;max-width:130px;line-height:1.3}
+.tags{display:flex;gap:6px;flex-wrap:wrap}
+.tip{background:var(--soft);border-radius:12px;padding:10px 14px;font-size:15px}
+.tip b{color:var(--tealt)}
+.warn{background:light-dark(#fff2ed,#3a1f19)}.warn b{color:var(--coralt)}
+.acts{display:flex;gap:8px;flex-wrap:wrap;margin-top:auto;padding-top:6px}
+/* hotels */
+.hotels{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,250px),1fr));gap:20px}
+.hotel{background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden;display:flex;flex-direction:column;box-shadow:var(--sh)}
+.hotel .scene{height:96px}
+.hotel .in{padding:16px 18px 18px;display:flex;flex-direction:column;gap:6px;flex:1}
+.tier{font-size:12px;font-weight:700;color:var(--coralt)}
+.ppn{font:800 26px/1 Archivo;font-stretch:80%;margin-top:4px;white-space:nowrap}.ppn small{font:600 13px Figtree;color:var(--mute)}
+/* country page */
+.chero{position:relative;height:clamp(320px,50vh,480px)}
+.chero .box{position:absolute;left:max(4vw,18px);bottom:28px;max-width:min(600px,calc(100% - 36px));background:#fff;color:#13222a;border-radius:20px;padding:22px 26px;box-shadow:0 16px 40px rgba(0,0,0,.22)}
+.chero .box .k{color:#c4391a;font-weight:700;font-size:14px}
+.chero h1{color:#0f4c5c}
+.crumb{position:absolute;top:18px;left:max(4vw,18px);background:rgba(255,255,255,.92);color:#13222a;border-radius:999px;padding:6px 14px;font-weight:600;font-size:14px;text-decoration:none}
+.facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border:1px solid var(--line);border-radius:18px;overflow:hidden;margin-top:28px;background:var(--card)}
+.facts div{padding:14px 16px;border-right:1px solid var(--line);border-bottom:1px solid var(--line);margin:0 -1px -1px 0}
+.facts small{display:block;color:var(--mute);font-size:13px}.facts b{font-size:15px}
+@media(max-width:760px){.facts{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.tabs{position:sticky;top:66px;z-index:20;background:color-mix(in srgb,var(--bg) 94%,transparent);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border-bottom:1px solid var(--line);margin-top:28px}
+@media(max-width:900px){.tabs{top:0;position:relative}}
+.tabs .scroll{display:flex;gap:4px;padding:8px 0}
+.tabs a{padding:8px 14px;border-radius:999px;text-decoration:none;color:var(--mute);font-weight:600;font-size:15px;white-space:nowrap}
+.tabs a:hover{color:var(--ink);background:var(--soft)}
+.sec{padding:52px 0 0;scroll-margin-top:130px}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px;align-items:start}
+.wide{grid-template-columns:minmax(0,1.5fr) minmax(0,1fr)}
+@media(max-width:860px){.two,.wide{grid-template-columns:1fr}}
+ul.list{list-style:none;padding:0;margin:0}
+ul.list li{position:relative;padding:9px 0 9px 24px;border-bottom:1px solid var(--line)}
+ul.list li:last-child{border:0}
+ul.list li::before{content:"";position:absolute;left:3px;top:18px;width:9px;height:9px;border-radius:50%;background:var(--tealt)}
+ul.do li::before{background:var(--ok)}ul.dont li::before{background:var(--coral)}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:clamp(18px,3vw,28px);box-shadow:var(--sh)}
+.foods{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,250px),1fr));gap:14px}
+.food{background:var(--soft);border-radius:16px;padding:16px 18px}
+.food b{font:800 20px Archivo;font-stretch:80%;display:block;margin-bottom:2px}
+.story{background:var(--sun);color:#392900;border-radius:20px;padding:24px 26px}
+.story .k{font-weight:700;font-size:14px;color:#7a5200}.story h3{font-size:26px;margin:4px 0 8px}
+.kidbox{background:light-dark(#fff8e1,#2e2812);border-radius:20px;padding:22px 24px}
+.kidbox h3{margin-bottom:8px}
+.plan>div{display:grid;grid-template-columns:150px 1fr;gap:16px;padding:14px 0;border-bottom:1px solid var(--line)}
+.plan b{font:800 18px Archivo;font-stretch:80%;color:var(--tealt)}
+@media(max-width:600px){.plan>div{grid-template-columns:1fr;gap:2px}}
+.phr{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,220px),1fr));gap:12px}
+.phr div{background:var(--teal);color:#fff;border-radius:16px;padding:14px 16px}
+.phr small{opacity:.75;display:block}.phr b{color:var(--sun);font-size:19px;display:block}.phr i{font-style:normal;font-size:14px;opacity:.85}
+.pn{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;padding:56px 0 0}
+table{width:100%;border-collapse:collapse;font-size:15px}
+th{text-align:left;color:var(--mute);font-weight:600;font-size:13px;padding:10px 12px;border-bottom:2px solid var(--line)}
+td{padding:12px;border-bottom:1px solid var(--line);vertical-align:top}
+.yes{color:var(--ok);font-weight:700}.no{color:var(--coralt);font-weight:700}
+.num{text-align:right;white-space:nowrap}
+/* tools */
+.tools{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:16px}
+.tool{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px;text-decoration:none;color:inherit;display:flex;flex-direction:column;gap:6px;transition:border-color .15s}
+.tool:hover{border-color:var(--tealt)}
+.tool .ic{width:42px;height:42px;border-radius:12px;background:var(--teal);display:grid;place-items:center;color:var(--sun);font:800 17px Archivo}
+.fld{display:flex;flex-direction:column;gap:6px;margin-bottom:18px;font-weight:600}
+.fld select,.fld input[type=number]{min-height:46px;border-radius:12px;border:1.5px solid var(--line);background:var(--bg);padding:0 12px;font-size:16px}
+.seg{display:flex;background:var(--soft);border-radius:999px;padding:4px;gap:4px}
+.seg button{flex:1;min-height:40px;border:0;border-radius:999px;background:transparent;font-weight:700}
+.seg button.on{background:var(--teal);color:#fff}
+input[type=range]{width:100%;accent-color:var(--coral);min-height:30px}
+.total{font:800 clamp(46px,7vw,76px)/1 Archivo;font-stretch:80%;color:var(--coralt);white-space:nowrap}
+.bars .r{display:grid;grid-template-columns:100px 1fr 80px;gap:12px;align-items:center;margin:9px 0;font-size:15px}
+.bar{height:12px;background:var(--soft);border-radius:99px;overflow:hidden}.bar i{display:block;height:100%;background:var(--coral);border-radius:99px}
+.q{font:800 clamp(24px,3vw,32px)/1.15 Archivo;font-stretch:80%;margin:8px 0 18px}
+.opts{display:grid;gap:10px}
+.opt{min-height:54px;text-align:left;border:1.5px solid var(--line);background:var(--bg);border-radius:14px;padding:12px 16px;font-weight:600;font-size:16px}
+.opt:hover:not(:disabled){border-color:var(--tealt)}
+.opt.right{border-color:var(--ok);background:color-mix(in srgb,var(--ok) 12%,transparent)}
+.opt.wrong{border-color:var(--coral);background:color-mix(in srgb,var(--coral) 10%,transparent)}
+.progress{height:8px;background:var(--soft);border-radius:99px;overflow:hidden;margin:10px 0}.progress i{display:block;height:100%;background:var(--tealt);transition:width .3s}
+.chk label{display:flex;gap:12px;align-items:center;min-height:44px;padding:4px 0;border-bottom:1px solid var(--line);cursor:pointer}
+.chk input{width:22px;height:22px;accent-color:var(--tealt);flex:none}
+.chk input:checked+span{text-decoration:line-through;color:var(--mute)}
+.pk{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),1fr));gap:24px}
+footer{background:var(--teal);color:#cfe6e8;margin-top:80px}
+footer .wrap{display:grid;grid-template-columns:2fr 1fr 1fr;gap:30px;padding-top:48px;padding-bottom:48px}
+footer a{color:#fff;display:block;padding:4px 0;text-decoration:none}footer a:hover{text-decoration:underline}
+footer .logo{color:#fff;margin-bottom:12px}
+footer small{display:block;margin-top:14px;opacity:.75}
+@media(max-width:700px){footer .wrap{grid-template-columns:1fr 1fr}footer .wrap>div:first-child{grid-column:1/-1}}
+@media(max-width:600px){table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:7.5em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7em;margin-inline-start:-7.5em;white-space:normal;font-weight:700;color:var(--mute)}.stack td:empty{display:none}.chero .box{padding:18px;bottom:16px}.bars .r{grid-template-columns:76px 1fr 64px}.stats b{font-size:14px}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head><body>
+<header class="top"><div class="wrap">
+  <a class="logo" href="#home" aria-label="Passport Notes home"><svg viewBox="0 0 40 40" aria-hidden="true"><rect x="6" y="3" width="28" height="34" rx="5" fill="#0f4c5c"/><circle cx="20" cy="17" r="7" fill="none" stroke="#fff" stroke-width="2.4"/><path d="M13 17h14M20 10c3 4 3 10 0 14M20 10c-3 4-3 10 0 14" stroke="#fff" stroke-width="1.5" fill="none"/><rect x="12" y="28" width="16" height="3" rx="1.5" fill="#ff5a36"/></svg>Passport Notes</a>
+  <nav class="nav scroll" id="nav" aria-label="Main"></nav>
+  <div class="srch" role="search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>
+    <input id="q" type="search" placeholder="Search countries, places…" autocomplete="off" aria-label="Search the guide">
+    <div class="res" id="res"></div></div>
+</div></header>
+<main id="app"><div class="wrap band"><h1>Passport Notes</h1><p>Loading the guide…</p></div></main>
+<footer><div class="wrap">
+  <div><div class="logo">Passport Notes</div><p>A family travel guide to Japan, Italy, Türkiye, Georgia and Thailand – places for kids, families and adults, prices in AED, and hotels you can book.</p><small>Prices are typical estimates and change often. Always check the official website or the live price before you book. Made as an MYP Personal Project.</small></div>
+  <div id="fc"></div>
+  <div><a href="#hotels">Hotels</a><a href="#budget">Budget planner</a><a href="#compare">Compare countries</a><a href="#packing">Packing list</a><a href="#phrases">Phrasebook</a><a href="#quiz">Etiquette quiz</a><a href="#about">About & sources</a></div>
+</div></footer>
+<script>/* Passport Notes – shared data for the book and the website.
+   Edit text here, then run:  python3 build.py  (inside this folder)
+   Prices are approximate 2026 estimates in local currency; AED is worked out from RATES. */
+
+const SITE = {
+  name: "Passport Notes",
+  tagline: "A teen's travel guide to five countries – checked twice, written simply",
+  about: "I'm a Grade 10 student who has been lucky enough to travel with my family. After a wrong opening time on an old website cost us half a day in Italy, I decided to make a guide where every fact is checked with at least two sources, and every page is written for teenagers and young travellers."
+};
+
+/* AED for 1 unit of each currency – approximate, change these if rates move */
+const RATES = { JPY: 0.024, EUR: 4.25, TRY: 0.085, GEL: 1.36, THB: 0.11 };
+
+const COUNTRIES = [
+{
+  id: "japan", name: "Japan", local: "日本", region: "East Asia", tags: ["food", "cities", "history", "nature"],
+  tagline: "Temples at sunrise, bullet trains and the best convenience-store snacks on Earth",
+  capital: "Tokyo", currency: "Japanese yen", code: "JPY", language: "Japanese",
+  bestTime: "Late Mar – May, Oct – Nov", plugs: "Type A · 100 V", timeDiff: "+5 h from UAE",
+  emergency: "110 police · 119 ambulance & fire", water: "Tap water is safe to drink",
+  budget: { saver: 230, comfort: 400 }, hotel: { saver: 200, comfort: 380 },
+  intro: "Japan feels like two worlds at once: neon streets and giant crossings in Tokyo, then quiet wooden temples and gardens in Kyoto an hour and a half away by bullet train. Everything runs on time, the streets are spotless and you can eat amazingly well for very little.",
+  places: [
+    { name: "Fushimi Inari Taisha", city: "Kyoto", cost: 0, text: "Thousands of bright orange torii gates climb a forested mountain. The full walk to the top and back takes 2–3 hours.", tip: "Open 24 hours – arrive before 8:00 to get photos without crowds." },
+    { name: "Shibuya Crossing", city: "Tokyo", cost: 0, text: "The world's busiest pedestrian crossing – up to 3,000 people cross at once when the lights change.", tip: "Watch from the Shibuya Sky rooftop (about ¥2,500, book online) at sunset." },
+    { name: "Senso-ji Temple, Asakusa", city: "Tokyo", cost: 0, text: "Tokyo's oldest temple, reached through the giant red Kaminarimon lantern gate and Nakamise snack street.", tip: "Try ningyo-yaki (little filled cakes) on Nakamise street." },
+    { name: "Nara Park", city: "Nara", cost: 200, costNote: "deer crackers", text: "Over 1,000 free-roaming deer that bow to you for crackers, next to the giant Buddha at Todai-ji.", tip: "Bow to a deer and it often bows back. Hide your map – they eat paper!" },
+    { name: "Arashiyama Bamboo Grove", city: "Kyoto", cost: 0, text: "A path through towering green bamboo that creaks and whispers in the wind.", tip: "Go before 8:00, then rent a rowing boat on the river." },
+    { name: "Hiroshima Peace Memorial Park", city: "Hiroshima", cost: 200, costNote: "museum, adult", text: "A moving museum and park about the 1945 atomic bomb and the message of peace.", tip: "Then try Hiroshima-style okonomiyaki, layered with noodles." },
+    { name: "teamLab Planets", city: "Tokyo", cost: 3800, text: "A digital art museum where you walk barefoot through water and rooms of light.", tip: "Tickets sell out – book a time slot a few weeks ahead." }
+  ],
+  fun: [
+    "Ride the shinkansen (bullet train) from Tokyo to Kyoto in about 2 hours 15 minutes",
+    "Take a purikura photo-booth picture with friends – it adds stickers and filters",
+    "Do a konbini challenge: build a full meal from 7-Eleven, Lawson or FamilyMart for under ¥1,000",
+    "Play the claw machines and rhythm games in a Shinjuku or Akihabara game centre",
+    "Shop at a 100-yen store (Daiso) for cheap, clever souvenirs",
+    "Rent a yukata or kimono for a day in Kyoto's old streets"
+  ],
+  food: [
+    { name: "Ramen", text: "Noodle soup – order and pay at the ticket machine by the door first." },
+    { name: "Kaiten-zushi", text: "Conveyor-belt sushi; plates are colour-coded by price." },
+    { name: "Okonomiyaki", text: "A savoury pancake cooked on a hot plate in front of you." },
+    { name: "Takoyaki", text: "Crispy octopus balls from Osaka – let them cool, they're lava-hot inside." },
+    { name: "Onigiri", text: "Rice triangles wrapped in seaweed, the perfect cheap breakfast." },
+    { name: "Matcha soft-serve", text: "Green-tea ice cream sold all over Kyoto." }
+  ],
+  dos: [
+    "Bow slightly when you say hello or thank you",
+    "Take your shoes off when you see a step up, slippers or tatami mats",
+    "Keep your voice low and your phone on silent on trains",
+    "Carry your rubbish with you – there are very few public bins",
+    "Queue neatly on the platform at the marked lines"
+  ],
+  donts: [
+    "Don't tip – it can cause confusion or even offence",
+    "Don't eat while walking along the street",
+    "Don't stand chopsticks upright in rice (it's linked to funerals)",
+    "Don't pass food from chopsticks to chopsticks",
+    "Don't take photos in Gion's private lanes – signs warn of fines"
+  ],
+  avoid: [
+    { title: "Relying only on cards", text: "Many small restaurants, shrines and market stalls are still cash only. Carry some yen and use 7-Eleven ATMs." },
+    { title: "Visiting famous spots at midday", text: "Fushimi Inari and Arashiyama are packed by 10:00. Early mornings are calm and better for photos." },
+    { title: "Missing the last train", text: "Most trains stop around midnight and taxis are expensive. Check the last train before you go out." }
+  ],
+  stay: [
+    { area: "Shinjuku or Shibuya", city: "Tokyo", why: "Huge train hubs – every line you need is right there.", type: "Business hotel" },
+    { area: "Asakusa", city: "Tokyo", why: "Calmer and often cheaper, with a traditional feel.", type: "Family hotel" },
+    { area: "Around Kyoto Station", city: "Kyoto", why: "Easy for day trips to Nara, Osaka and Hiroshima.", type: "Hotel or ryokan" },
+    { area: "Namba", city: "Osaka", why: "Next to Dotonbori's food stalls and neon signs.", type: "Business hotel" }
+  ],
+  story: { kind: "What I noticed", title: "Nobody ate while walking", text: "In Kyoto I noticed that people bought snacks from street stalls but stood next to the stall to eat them. When I researched it, I found that eating while walking is seen as disrespectful to the food and to the people around you.", lesson: "Buy it, stand to the side, finish it, then walk on." },
+  phrases: [
+    { en: "Hello", local: "Konnichiwa", say: "kon-nee-chee-wah" },
+    { en: "Thank you", local: "Arigatou gozaimasu", say: "ah-ree-gah-toh go-zai-mass" },
+    { en: "Excuse me / sorry", local: "Sumimasen", say: "soo-mee-mah-sen" },
+    { en: "How much is it?", local: "Ikura desu ka?", say: "ee-koo-rah dess-kah" },
+    { en: "English menu, please", local: "Eigo no menyuu, onegaishimasu", say: "ay-go no men-yoo, oh-neh-guy-shee-mass" },
+    { en: "Delicious!", local: "Oishii!", say: "oy-shee" }
+  ],
+  plan: [
+    { day: "Day 1 · Tokyo", text: "Senso-ji at 8:00 → Akihabara game centres → Harajuku's Takeshita Street → Shibuya Crossing at sunset." },
+    { day: "Day 2 · Kyoto", text: "Bullet train to Kyoto → Fushimi Inari → Nishiki Market lunch → evening walk in Gion (main streets only)." },
+    { day: "Day 3 · Kyoto & Nara", text: "Arashiyama bamboo at 7:30 → train to Nara → bow to the deer → Todai-ji's giant Buddha." }
+  ],
+  checks: [
+    { date: "9 Oct", fact: "Tipping in Japan can cause confusion or offence", s1: "Japan National Tourism Organization", s2: "Lonely Planet Japan (2024)", ok: true }
+  ],
+  links: [
+    { name: "Japan National Tourism Organization", url: "https://www.japan.travel/en/" },
+    { name: "UK travel advice – Japan", url: "https://www.gov.uk/foreign-travel-advice/japan" }
+  ]
+},
+{
+  id: "italy", name: "Italy", local: "Italia", region: "Southern Europe", tags: ["food", "history", "art", "beaches"],
+  tagline: "Ancient Rome, perfect gelato and a coastline painted in every colour",
+  capital: "Rome", currency: "Euro", code: "EUR", language: "Italian",
+  bestTime: "Apr – Jun, Sep – Oct", plugs: "Types C, F, L · 230 V", timeDiff: "−3 h from UAE (−2 h in summer)",
+  emergency: "112 for everything", water: "Tap water and the public fountains are safe",
+  budget: { saver: 260, comfort: 420 }, hotel: { saver: 220, comfort: 400 },
+  intro: "Italy is a whole history book you can walk through: gladiators in Rome, Renaissance art in Florence, canals in Venice and fashion in Milan. Every region has its own food, and fast trains connect the big cities in just a few hours.",
+  places: [
+    { name: "Colosseum & Roman Forum", city: "Rome", cost: 18, costNote: "adult; under-18s usually free with ID", text: "The 2,000-year-old arena where gladiators fought, next to the ruins of ancient Rome's city centre.", tip: "Book a timed ticket online – the queue without one can take hours." },
+    { name: "Vatican Museums & Sistine Chapel", city: "Vatican City", cost: 20, costNote: "adult; reduced for students", text: "Miles of galleries ending at Michelangelo's famous painted ceiling.", tip: "Shoulders and knees must be covered or you can be turned away." },
+    { name: "Florence Duomo", city: "Florence", cost: 30, costNote: "climb pass", text: "Climb 463 steps inside Brunelleschi's giant dome for a view over red-tiled roofs.", tip: "Book your climb time well in advance in summer." },
+    { name: "Grand Canal by vaporetto", city: "Venice", cost: 9.5, costNote: "single ticket", text: "Water-bus line 1 floats past palaces for the whole length of the Grand Canal.", tip: "Check if Venice's day-tripper access fee applies on your date." },
+    { name: "Duomo di Milano rooftop", city: "Milan", cost: 16, costNote: "stairs; more by lift", text: "Walk among 135 spires on the roof of one of the world's biggest cathedrals.", tip: "Check the official site for opening times – don't trust old blogs (see my mistake!)." },
+    { name: "Cinque Terre", city: "Liguria", cost: 7.5, costNote: "trail card, day", text: "Five colourful cliff villages linked by hiking paths and a coastal train.", tip: "Some trails close after storms – check the national park site the day before." },
+    { name: "Pompeii", city: "Near Naples", cost: 22, costNote: "adult; under-18s usually free", text: "A whole Roman town frozen by Mount Vesuvius in 79 AD – streets, bakeries and all.", tip: "Bring water and a hat; there's little shade." }
+  ],
+  fun: [
+    "Do a gelato tasting crawl – choose shops with flat, covered metal tins, not neon mountains",
+    "Throw a coin into the Trevi Fountain over your left shoulder with your right hand",
+    "Cross Venice's Grand Canal on a traghetto (a standing gondola ferry) for €2",
+    "Take a pizza-making class in Naples or Rome",
+    "Ride the Frecciarossa high-speed train at up to 300 km/h",
+    "Tour the San Siro stadium in Milan"
+  ],
+  food: [
+    { name: "Pizza Napoletana", text: "Soft, charred crust from a wood oven – the original is in Naples." },
+    { name: "Cacio e pepe", text: "Rome's simple pasta of pecorino cheese and black pepper." },
+    { name: "Gelato", text: "Denser and less sweet than ice cream; pistachio is the test of a good shop." },
+    { name: "Supplì", text: "Fried rice balls with melted mozzarella inside – Rome's street snack." },
+    { name: "Risotto alla milanese", text: "Golden saffron rice from Milan." },
+    { name: "Focaccia", text: "Oily, salty flatbread – best warm from a Genoa bakery." }
+  ],
+  dos: [
+    "Say “buongiorno” when you walk into a shop or café",
+    "Cover shoulders and knees in churches and the Vatican",
+    "Expect a small “coperto” (cover charge) on restaurant bills – it's normal",
+    "Drink coffee standing at the bar – it's cheaper than sitting",
+    "Eat dinner later than at home – most restaurants open around 19:30"
+  ],
+  donts: [
+    "Don't sit or eat on Rome's Spanish Steps – you can be fined",
+    "Don't step or swim in fountains",
+    "Don't expect a cappuccino after lunch to look normal – locals drink it in the morning",
+    "Don't forget to validate paper regional train tickets before boarding",
+    "Don't be loud in churches, even when they're full of tourists"
+  ],
+  avoid: [
+    { title: "Trusting old opening times", text: "Small cafés and shops change their hours often. Check the official website or recent reviews, not an old blog." },
+    { title: "Eating right next to the big sights", text: "Menus with photos and waiters calling you in usually mean high prices. Walk two streets away." },
+    { title: "Pickpockets on busy transport", text: "Rome's bus 64 and the metro are famous for them. Wear your bag in front and zip it." }
+  ],
+  stay: [
+    { area: "Monti", city: "Rome", why: "Walk to the Colosseum; lots of local restaurants.", type: "Guesthouse or hotel" },
+    { area: "Near Santa Maria Novella", city: "Florence", why: "Next to the train station and the old centre.", type: "Family hotel" },
+    { area: "Cannaregio", city: "Venice", why: "Quieter and more local than San Marco.", type: "Apartment or hotel" },
+    { area: "Near Milano Centrale", city: "Milan", why: "Easy trains to Lake Como and the rest of Italy.", type: "Business hotel" }
+  ],
+  story: { kind: "Mistake I made", title: "The bakery that wasn't open", text: "In 2024 a random website told us that Princi, a famous bakery in Milan, would be open in the morning. My family planned our whole morning around it – but when we arrived it was closed. The website hadn't been updated in years, and we lost half a day of our trip.", lesson: "Check the official page or two up-to-date sources before you plan a day around one place." },
+  phrases: [
+    { en: "Good morning / hello", local: "Buongiorno", say: "bwon-JOR-no" },
+    { en: "Thank you", local: "Grazie", say: "GRAHT-see-eh" },
+    { en: "Please", local: "Per favore", say: "pair fah-VOR-eh" },
+    { en: "How much is it?", local: "Quanto costa?", say: "KWAN-toh KOS-tah" },
+    { en: "The bill, please", local: "Il conto, per favore", say: "eel KON-toh pair fah-VOR-eh" },
+    { en: "Excuse me", local: "Mi scusi", say: "mee SKOO-zee" }
+  ],
+  plan: [
+    { day: "Day 1 · Rome", text: "Colosseum at opening → Roman Forum → supplì lunch → Trevi Fountain and Pantheon in the evening." },
+    { day: "Day 2 · Rome", text: "Vatican Museums (covered shoulders!) → St Peter's Square → gelato crawl in Trastevere." },
+    { day: "Day 3 · Florence", text: "Fast train (1 h 30) → climb the Duomo → Ponte Vecchio → sunset at Piazzale Michelangelo." }
+  ],
+  checks: [
+    { date: "12 Oct", fact: "Shoulders and knees must be covered in the Vatican", s1: "Vatican Museums official website", s2: "Rick Steves' Italy (2024)", ok: true }
+  ],
+  links: [
+    { name: "Italia.it – official tourism site", url: "https://www.italia.it/en" },
+    { name: "Vatican Museums", url: "https://www.museivaticani.va" },
+    { name: "UK travel advice – Italy", url: "https://www.gov.uk/foreign-travel-advice/italy" }
+  ]
+},
+{
+  id: "turkiye", name: "Türkiye", local: "Türkiye", region: "Europe & Asia", tags: ["food", "history", "budget", "nature"],
+  tagline: "Where two continents meet – mosques, bazaars and balloons at sunrise",
+  capital: "Ankara", currency: "Turkish lira", code: "TRY", language: "Turkish",
+  bestTime: "Apr – May, Sep – Nov", plugs: "Types C, F · 230 V", timeDiff: "−1 h from UAE",
+  emergency: "112 for everything", water: "Drink bottled water",
+  budget: { saver: 140, comfort: 260 }, hotel: { saver: 120, comfort: 250 },
+  intro: "Istanbul sits on two continents, so you can have breakfast in Europe and lunch in Asia after a cheap ferry ride. Add the fairy-tale rock towers of Cappadocia and the white terraces of Pamukkale, and Türkiye is one of the best-value trips you can take from the UAE.",
+  places: [
+    { name: "Hagia Sophia", city: "Istanbul", cost: 25, costNote: "€25 for foreign visitors", costCur: "EUR", text: "A 1,500-year-old building that has been a church, a mosque and a museum, and is a mosque again today.", tip: "Visitors can't enter during prayer times, especially Friday midday." },
+    { name: "Blue Mosque (Sultan Ahmed)", city: "Istanbul", cost: 0, text: "Six minarets and over 20,000 blue tiles inside. Still a working mosque.", tip: "Scarves are provided for women at the door; everyone covers shoulders and knees." },
+    { name: "Grand Bazaar", city: "Istanbul", cost: 0, text: "One of the oldest covered markets in the world, with around 4,000 shops.", tip: "Closed on Sundays. Bargaining is expected – smile and start at about half." },
+    { name: "Bosphorus ferry", city: "Istanbul", cost: 40, costNote: "with Istanbulkart, approx.", text: "Public ferries cross between Europe and Asia for the price of a simit.", tip: "Use the public ferry, not a tour boat – same views for a fraction of the price. Watch your simit: the seagulls steal it!" },
+    { name: "Cappadocia balloons", city: "Göreme", cost: 200, costNote: "per person, approx.", costCur: "EUR", text: "Over 100 hot-air balloons rise over rock 'fairy chimneys' at sunrise.", tip: "Flights get cancelled in wind – book on your first morning so you can retry." },
+    { name: "Topkapı Palace", city: "Istanbul", cost: 50, costNote: "approx., check the official price", costCur: "EUR", text: "The Ottoman sultans' palace with treasure rooms and views over the sea.", tip: "Closed on Tuesdays." },
+    { name: "Pamukkale", city: "Denizli", cost: 30, costNote: "approx.", costCur: "EUR", text: "Bright white limestone terraces filled with warm blue pools.", tip: "You must walk barefoot on the terraces – bring a bag for your shoes." }
+  ],
+  fun: [
+    "Take the ferry from Europe to Asia and eat fish sandwiches by the water",
+    "Watch the Turkish ice-cream sellers do their dondurma tricks",
+    "Bargain for a lamp or a scarf in the Grand Bazaar",
+    "Drink tea from a tulip-shaped glass with a shop owner",
+    "Explore an underground city in Cappadocia (Derinkuyu)",
+    "Visit the Princes' Islands, where there are no cars"
+  ],
+  food: [
+    { name: "Simit", text: "A sesame bread ring sold from red carts – breakfast on the go." },
+    { name: "Kahvaltı", text: "A huge Turkish breakfast spread with cheese, olives, eggs and honey." },
+    { name: "Döner", text: "Meat cooked on a turning spit, served in bread or on rice." },
+    { name: "Lahmacun", text: "Thin, crispy flatbread with spiced meat – roll it with salad and lemon." },
+    { name: "Künefe", text: "Hot, crispy pastry with melted cheese and sweet syrup." },
+    { name: "Lokum", text: "Turkish delight – try a box with pistachios." }
+  ],
+  dos: [
+    "Take your shoes off before entering a mosque",
+    "Cover shoulders and knees; women cover their hair in mosques",
+    "Accept a glass of tea if you're offered one – it's a sign of welcome",
+    "Bargain politely in bazaars (but not in supermarkets or chain shops)",
+    "Say “merhaba” (hello) and “teşekkürler” (thanks)"
+  ],
+  donts: [
+    "Don't walk in front of people who are praying",
+    "Don't insult Atatürk or the Turkish flag – it is against the law",
+    "Don't visit mosques at Friday midday prayers",
+    "Don't point the soles of your feet at people",
+    "Don't assume prices on old websites are right – inflation changes them fast"
+  ],
+  avoid: [
+    { title: "The dropped shoe-brush trick", text: "A shoe-shiner 'drops' a brush; you return it and he insists on a paid shine. Just keep walking." },
+    { title: "Taxis without the meter", text: "Ask for the meter (taksimetre) or use the BiTaksi app so the price is clear." },
+    { title: "Old prices", text: "Lira prices change quickly. Use a currency converter and the official site for up-to-date prices." }
+  ],
+  stay: [
+    { area: "Sultanahmet", city: "Istanbul", why: "Walk to Hagia Sophia, the Blue Mosque and Topkapı.", type: "Boutique hotel" },
+    { area: "Karaköy / Galata", city: "Istanbul", why: "Cool cafés, tram and ferries right outside.", type: "Hotel" },
+    { area: "Kadıköy", city: "Istanbul", why: "The local side of the city on the Asian shore.", type: "Apartment" },
+    { area: "Göreme", city: "Cappadocia", why: "Sleep in a real cave hotel and see balloons from the roof.", type: "Cave hotel" }
+  ],
+  story: { kind: "Mistake to avoid", title: "Turning up at Friday prayers", text: "Many visitors walk to Hagia Sophia or the Blue Mosque on Friday around midday, only to find them closed to tourists for prayers. I checked this with two sources before writing it.", lesson: "Visit mosques in the morning, and never at Friday midday prayers." },
+  phrases: [
+    { en: "Hello", local: "Merhaba", say: "MEHR-hah-bah" },
+    { en: "Thank you", local: "Teşekkür ederim", say: "teh-shek-KOOR eh-deh-rim" },
+    { en: "Please", local: "Lütfen", say: "LOOT-fen" },
+    { en: "How much?", local: "Ne kadar?", say: "neh kah-DAHR" },
+    { en: "The bill, please", local: "Hesap, lütfen", say: "heh-SAHP LOOT-fen" },
+    { en: "Enjoy your meal", local: "Afiyet olsun", say: "ah-fee-YET ol-soon" }
+  ],
+  plan: [
+    { day: "Day 1 · Old Istanbul", text: "Hagia Sophia at opening → Blue Mosque → Basilica Cistern → Grand Bazaar (not on Sunday)." },
+    { day: "Day 2 · Two continents", text: "Galata Tower → ferry to Kadıköy for lunch in Asia → sunset Bosphorus ferry back." },
+    { day: "Day 3 · Cappadocia", text: "Fly to Kayseri or Nevşehir → Göreme Open-Air Museum → sunset at Love Valley; balloons next dawn." }
+  ],
+  checks: [
+    { date: "15 Oct", fact: "Hagia Sophia closes to tourists during Friday prayers", s1: "Türkiye official tourism portal", s2: "UK government travel advice", ok: true }
+  ],
+  links: [
+    { name: "Go Türkiye – official tourism site", url: "https://www.goturkiye.com" },
+    { name: "UK travel advice – Türkiye", url: "https://www.gov.uk/foreign-travel-advice/turkey" }
+  ]
+},
+{
+  id: "georgia", name: "Georgia", local: "საქართველო", region: "Caucasus", tags: ["mountains", "food", "budget", "nature"],
+  tagline: "Snowy mountains, ancient churches and cheese bread shaped like a boat",
+  capital: "Tbilisi", currency: "Georgian lari", code: "GEL", language: "Georgian",
+  bestTime: "May – Jun, Sep – Oct (Dec – Mar for skiing)", plugs: "Types C, F · 220 V", timeDiff: "Same time as UAE",
+  emergency: "112 for everything", water: "Tap water is usually fine in Tbilisi",
+  budget: { saver: 100, comfort: 190 }, hotel: { saver: 80, comfort: 170 },
+  intro: "Georgia is small, friendly and full of surprises: a capital with sulfur baths and a cable car, the huge Caucasus mountains three hours away, and a food culture built around enormous family feasts. It's also on the same time as the UAE, so there's no jet lag.",
+  places: [
+    { name: "Tbilisi Old Town & sulfur baths", city: "Tbilisi", cost: 60, costNote: "private bath room, per hour, approx.", text: "Domed bathhouses in Abanotubani sit over natural hot springs, below colourful wooden balconies.", tip: "Book a private room for the family – it's cheaper per person." },
+    { name: "Narikala Fortress by cable car", city: "Tbilisi", cost: 3, costNote: "approx.", text: "A cable car lifts you from Rike Park over the river to a 4th-century fortress.", tip: "Go at sunset and walk down through the old town." },
+    { name: "Gergeti Trinity Church", city: "Kazbegi", cost: 0, text: "A 14th-century church at 2,170 m, with Mount Kazbek's glacier behind it.", tip: "Hike up (about 1.5 hours) or take a 4x4 from Stepantsminda." },
+    { name: "Mtskheta", city: "Near Tbilisi", cost: 0, text: "Georgia's ancient capital and a UNESCO site, with Jvari Monastery high above two rivers.", tip: "Only 30 minutes from Tbilisi – an easy half-day trip." },
+    { name: "Sighnaghi", city: "Kakheti", cost: 0, text: "A hilltop town with city walls and views over the Alazani Valley.", tip: "Try fresh churchkhela from the street sellers." },
+    { name: "Batumi Boulevard", city: "Batumi", cost: 0, text: "A Black Sea seaside promenade with a moving statue and the Alphabet Tower.", tip: "Rent a bike for the boulevard – it's 7 km long." },
+    { name: "Prometheus Cave", city: "Near Kutaisi", cost: 23, costNote: "approx.", text: "Huge caverns full of stalactites, with an underground boat ride.", tip: "It stays around 14 °C inside – bring a jumper." }
+  ],
+  fun: [
+    "Drive the Georgian Military Road and stop at Ananuri Fortress by the lake",
+    "Make (and eat!) khinkali dumplings at a cooking class",
+    "Hunt for old Soviet badges and cameras at the Dry Bridge market",
+    "Watch the Bridge of Peace light up at night",
+    "Ski or snowboard in Gudauri in winter",
+    "See the giant Chronicles of Georgia monument above the Tbilisi Sea"
+  ],
+  food: [
+    { name: "Adjarian khachapuri", text: "Boat-shaped cheese bread with an egg and butter on top – stir it, then tear and dip." },
+    { name: "Khinkali", text: "Juicy dumplings: hold the top knot, sip the broth, then leave the knot on your plate." },
+    { name: "Churchkhela", text: "Walnuts on a string dipped in thick grape juice – 'Georgian Snickers'." },
+    { name: "Lobiani", text: "Bread stuffed with spiced beans." },
+    { name: "Badrijani", text: "Fried aubergine rolls filled with walnut paste." },
+    { name: "Tarkhuna lemonade", text: "Bright green tarragon soda from Lagidze Waters." }
+  ],
+  dos: [
+    "Women cover their hair and wear a skirt in churches (wraps are often at the door)",
+    "Men wear long trousers in churches",
+    "Accept hospitality – Georgians love feeding guests",
+    "At a feast (supra), wait for the tamada (toastmaster) before drinking your toast",
+    "Greet older people first"
+  ],
+  donts: [
+    "Don't eat khinkali with a knife and fork – locals use their hands",
+    "Don't call Georgia part of Russia – it's a sensitive topic",
+    "Don't wear shorts into churches",
+    "Don't take photos during church services",
+    "Don't plan Kazbegi as a quick trip – the road takes about 3 hours each way"
+  ],
+  avoid: [
+    { title: "Underestimating the mountains", text: "Kazbegi can be cold even in summer. Bring a warm layer and check the weather." },
+    { title: "Winter road closures", text: "The road to Kazbegi crosses the Jvari Pass, which can close in snow. Check before you set off." },
+    { title: "Wrong shoes", text: "Tbilisi's old town is steep and cobbled. Wear trainers, not sandals." }
+  ],
+  stay: [
+    { area: "Old Town / Sololaki", city: "Tbilisi", why: "Walk to the baths, the cable car and the restaurants.", type: "Guesthouse or hotel" },
+    { area: "Vake", city: "Tbilisi", why: "Calm, leafy and close to parks.", type: "Apartment" },
+    { area: "Stepantsminda", city: "Kazbegi", why: "Wake up to views of Mount Kazbek.", type: "Mountain guesthouse" },
+    { area: "Near the Boulevard", city: "Batumi", why: "Walk to the beach and the night lights.", type: "Seaside hotel" }
+  ],
+  story: { kind: "Mistake to avoid", title: "The 'quick' mountain trip", text: "Kazbegi looks close to Tbilisi on a map, but the mountain road takes about three hours each way, with stops you'll want to make. Visitors who plan it as a half day end up rushing past the best views.", lesson: "Give Kazbegi a full day, or better, stay one night." },
+  phrases: [
+    { en: "Hello", local: "Gamarjoba", say: "gah-mar-JOH-bah" },
+    { en: "Thank you", local: "Madloba", say: "mahd-LOH-bah" },
+    { en: "Yes / No", local: "Ki / Ara", say: "kee / AH-rah" },
+    { en: "How much?", local: "Ra ghirs?", say: "rah GHEERS" },
+    { en: "Delicious", local: "Gemrielia", say: "gem-ree-EH-lee-ah" },
+    { en: "Cheers / to victory", local: "Gaumarjos", say: "gow-mar-JOS" }
+  ],
+  plan: [
+    { day: "Day 1 · Tbilisi", text: "Old Town walk → cable car to Narikala → sulfur bath → khinkali dinner → Bridge of Peace at night." },
+    { day: "Day 2 · Kazbegi", text: "Military Road → Ananuri Fortress → Gudauri viewpoint → hike to Gergeti Trinity Church." },
+    { day: "Day 3 · Mtskheta", text: "Jvari Monastery → Svetitskhoveli Cathedral → back for the Dry Bridge market." }
+  ],
+  checks: [
+    { date: "17 Oct", fact: "Taxis in Tbilisi are cheapest through ride apps", s1: "Travel forum post (2021)", s2: "–", ok: false }
+  ],
+  links: [
+    { name: "Georgia Travel – official tourism site", url: "https://georgia.travel" },
+    { name: "UK travel advice – Georgia", url: "https://www.gov.uk/foreign-travel-advice/georgia" }
+  ]
+},
+{
+  id: "thailand", name: "Thailand", local: "ประเทศไทย", region: "Southeast Asia", tags: ["beaches", "food", "budget", "nature"],
+  tagline: "Golden temples, island boat trips and street food on every corner",
+  capital: "Bangkok", currency: "Thai baht", code: "THB", language: "Thai",
+  bestTime: "Nov – Feb (cool and dry)", plugs: "Types A, B, C, O · 220 V", timeDiff: "+3 h from UAE",
+  emergency: "191 police · 1669 ambulance · 1155 tourist police", water: "Drink bottled or filtered water",
+  budget: { saver: 110, comfort: 220 }, hotel: { saver: 80, comfort: 180 },
+  intro: "Thailand mixes busy Bangkok, calm temple towns in the north and some of the most beautiful islands in the world. It's warm all year, the food is cheap and amazing, and people are famously friendly – as long as you respect the temples and the royal family.",
+  places: [
+    { name: "Grand Palace & Wat Phra Kaew", city: "Bangkok", cost: 500, text: "The glittering former royal palace and the Temple of the Emerald Buddha.", tip: "Strict dress code: covered shoulders and long trousers or skirts." },
+    { name: "Wat Pho", city: "Bangkok", cost: 300, text: "Home of a 46-metre golden reclining Buddha – and the birthplace of Thai massage.", tip: "Go right after the Grand Palace; it's a 10-minute walk." },
+    { name: "Wat Arun", city: "Bangkok", cost: 200, text: "The 'Temple of Dawn', covered in coloured porcelain, right on the river.", tip: "Cross by the little river ferry for a few baht." },
+    { name: "Chatuchak Weekend Market", city: "Bangkok", cost: 0, text: "Around 15,000 stalls selling everything from clothes to coconut ice cream.", tip: "Saturday and Sunday only – go early before the heat." },
+    { name: "Doi Suthep", city: "Chiang Mai", cost: 30, text: "A golden mountain temple reached by a 306-step dragon staircase.", tip: "Go at sunset for the view over the city." },
+    { name: "Elephant Nature Park", city: "Chiang Mai", cost: 2500, costNote: "day visit, approx.", text: "An ethical sanctuary where rescued elephants live freely – no riding, no shows.", tip: "Book well ahead; it fills up quickly." },
+    { name: "Railay Beach", city: "Krabi", cost: 100, costNote: "longtail boat, approx.", text: "Turquoise water and giant limestone cliffs, reachable only by boat.", tip: "Go snorkelling on a 4-islands boat trip." }
+  ],
+  fun: [
+    "Ride a longtail boat to an island beach",
+    "Take a Thai cooking class in Chiang Mai and make your own curry paste",
+    "Eat your way around a night market",
+    "Ride the cheap orange-flag river boat along Bangkok's Chao Phraya",
+    "Watch a Muay Thai boxing match",
+    "Join a festival: Songkran water fight (April) or Loy Krathong lanterns (November)"
+  ],
+  food: [
+    { name: "Pad thai", text: "Stir-fried rice noodles with peanuts and lime." },
+    { name: "Mango sticky rice", text: "Sweet coconut rice with fresh mango – the best dessert." },
+    { name: "Som tam", text: "Spicy green papaya salad – say 'mai pet' if you want it mild." },
+    { name: "Khao soi", text: "Chiang Mai's creamy curry noodle soup with crispy noodles on top." },
+    { name: "Pad kra pao", text: "Holy-basil stir-fry with a fried egg on rice." },
+    { name: "Thai iced tea", text: "Bright orange, sweet and very cold." }
+  ],
+  dos: [
+    "Greet people with a wai – palms together and a small bow",
+    "Take your shoes off before entering temples and homes",
+    "Dress modestly at temples (shoulders and knees covered)",
+    "Stand for the royal anthem, which plays before films in cinemas",
+    "Stay calm and smile – losing your temper is seen as losing face"
+  ],
+  donts: [
+    "Don't touch anyone's head – it's the most respected part of the body",
+    "Don't point your feet at people or at Buddha images",
+    "Don't say anything disrespectful about the King or royal family – it's illegal",
+    "Women shouldn't touch monks or hand things directly to them",
+    "Don't climb on Buddha statues for photos"
+  ],
+  avoid: [
+    { title: "The 'palace is closed' scam", text: "A friendly stranger says the Grand Palace is closed today and offers a tuk-tuk tour – it ends at a gem shop. Check the official hours yourself." },
+    { title: "Elephant rides and tiger selfies", text: "These usually involve cruelty. Visit an ethical sanctuary with no riding instead." },
+    { title: "Jet-ski 'damage' charges", text: "Some rental operators claim you damaged the jet ski. Take photos first, or skip it." }
+  ],
+  stay: [
+    { area: "Sukhumvit or Silom", city: "Bangkok", why: "On the BTS Skytrain, so you avoid traffic.", type: "Hotel with pool" },
+    { area: "Riverside", city: "Bangkok", why: "Boat to the Grand Palace and Wat Arun.", type: "Hotel" },
+    { area: "Old City / Nimman", city: "Chiang Mai", why: "Temples, cafés and night markets on foot.", type: "Boutique hotel" },
+    { area: "Ao Nang", city: "Krabi", why: "Longtail boats to Railay and the islands leave from the beach.", type: "Beach resort" }
+  ],
+  story: { kind: "Mistake to avoid", title: "'The palace is closed today'", text: "One of the most common tricks in Bangkok: a polite man near the Grand Palace tells tourists it's closed for a ceremony and waves a tuk-tuk over. The 'tour' ends at expensive shops.", lesson: "Walk to the official entrance and check for yourself." },
+  phrases: [
+    { en: "Hello", local: "Sawasdee krab / ka", say: "sa-wat-DEE krap (boys) / kaa (girls)" },
+    { en: "Thank you", local: "Khop khun krab / ka", say: "kop-KOON krap / kaa" },
+    { en: "How much?", local: "Tao rai?", say: "tow RYE" },
+    { en: "Not spicy, please", local: "Mai pet", say: "my PET" },
+    { en: "No worries", local: "Mai pen rai", say: "my pen RYE" },
+    { en: "Delicious!", local: "Aroi!", say: "ah-ROY" }
+  ],
+  plan: [
+    { day: "Day 1 · Bangkok", text: "Grand Palace at opening → Wat Pho → ferry to Wat Arun → night market dinner." },
+    { day: "Day 2 · Bangkok", text: "Chatuchak (weekend) or a canal boat tour → mall break from the heat → Chinatown street food." },
+    { day: "Day 3 · Chiang Mai", text: "Fly north → Old City temples → cooking class → Doi Suthep at sunset." }
+  ],
+  checks: [
+  ],
+  links: [
+    { name: "Tourism Authority of Thailand", url: "https://www.tourismthailand.org" },
+    { name: "UK travel advice – Thailand", url: "https://www.gov.uk/foreign-travel-advice/thailand" }
+  ]
+}
+];
+
+const QUIZ = [
+  { q: "You loved your ramen in Tokyo. Should you leave a tip?", a: ["Yes, 10%", "Yes, round up", "No – tipping can cause confusion or offence"], c: 2, why: "In Japan good service is expected, so tipping can confuse or even offend." },
+  { q: "What must be covered to enter the Vatican Museums?", a: ["Only your head", "Shoulders and knees", "Nothing – there's no dress code"], c: 1, why: "Staff can turn you away if your shoulders or knees are showing." },
+  { q: "When should you NOT plan to visit Hagia Sophia?", a: ["Friday at midday", "Monday morning", "Saturday afternoon"], c: 0, why: "It closes to visitors during prayers, especially Friday midday prayers." },
+  { q: "How do you eat khinkali in Georgia?", a: ["Knife and fork", "With your hands, leaving the top knot", "Cut it in half with a spoon"], c: 1, why: "Hold the knot, bite, sip the broth, and leave the knot on the plate." },
+  { q: "In Thailand, which part of the body should you never touch on someone else?", a: ["Hand", "Shoulder", "Head"], c: 2, why: "The head is seen as the most respected part of the body." },
+  { q: "A man near Bangkok's Grand Palace says it's closed today. What do you do?", a: ["Take his tuk-tuk tour", "Check the official entrance yourself", "Go home"], c: 1, why: "It's a well-known scam that ends at expensive shops." },
+  { q: "Where should you eat your snack from a Kyoto street stall?", a: ["While walking to the next temple", "Standing next to the stall", "On the train"], c: 1, why: "Eating while walking is seen as impolite in Japan." },
+  { q: "Which day is Istanbul's Grand Bazaar closed?", a: ["Sunday", "Friday", "It never closes"], c: 0, why: "The Grand Bazaar is closed on Sundays." },
+  { q: "What should you do before boarding a regional train in Italy with a paper ticket?", a: ["Nothing", "Validate it in the machine", "Show it to the driver"], c: 1, why: "Unvalidated tickets can get you a fine." },
+  { q: "Why does Passport Notes check every fact with two sources?", a: ["Because it looks good", "Because travel information goes out of date and websites can be wrong", "Because teachers said so"], c: 1, why: "One old website cost my family half a day in Italy!" }
+];
+
+const PACKING = [
+  { group: "Documents & money", items: ["Passport (valid 6+ months)", "Visa or entry approval if needed", "Printed hotel & flight details", "Travel insurance details", "Some local cash", "Bank card with low foreign fees"] },
+  { group: "Clothes", items: ["Comfy walking trainers", "One modest outfit (shoulders & knees covered)", "Light scarf or shawl", "Light rain jacket", "Swimwear", "Sleepwear"] },
+  { group: "Tech", items: ["Phone & charger", "Power bank", "Plug adapter", "Headphones", "Offline maps downloaded", "Translation app with offline language"] },
+  { group: "Health & care", items: ["Sunscreen", "Reusable water bottle", "Hand sanitiser", "Any medicines you take", "Plasters", "Lip balm"] }
+];
+const EXTRAS = {
+  japan: ["Small towel (many toilets have no paper towels)", "Coin purse for yen coins", "Suica or ICOCA card app", "Socks without holes – you'll take shoes off a lot!"],
+  italy: ["Refillable bottle for the free fountains", "Anti-theft crossbody bag", "Sunhat for ruins", "Type L/C adapter"],
+  turkiye: ["Headscarf for mosques", "Istanbulkart transport card", "Slip-on shoes for mosque visits", "Bag for shoes at Pamukkale"],
+  georgia: ["Warm layer for the mountains", "Long skirt or wrap for churches", "Trainers with grip for cobbles", "Some cash – small places may not take cards"],
+  thailand: ["Light long trousers for temples", "Insect repellent", "Reef-safe sunscreen", "Dry bag for boat trips"]
+};
+
+/* Feedback from the prototype discussion (Criterion B, Figure 4) */
+const FEEDBACK = [
+  { said: "“Design B looks more like a travel magazine.” (4 of 5 peers)", did: "Used Design B as the template for every page" },
+  { said: "“The writing over the photos is hard to read.”", did: "Put white text boxes behind all text on pictures" },
+  { said: "“The Italy page has too much writing.”", did: "Turned long paragraphs into tip boxes and bullet points" },
+  { said: "“I'd use this more if it was on my phone.” (3 of 5 peers)", did: "Extended the book into this searchable website" }
+];
+
+/* ===== Added: who each place suits, extra kid places, family tips and hotels ===== */
+/* who: kids = great for children, family = good for a family day, adults = teens & adults */
+const MORE = {
+  japan: {
+    who: { "Fushimi Inari Taisha": ["family", "adults"], "Shibuya Crossing": ["family", "adults"], "Senso-ji Temple, Asakusa": ["kids", "family", "adults"], "Nara Park": ["kids", "family"], "Arashiyama Bamboo Grove": ["family", "adults"], "Hiroshima Peace Memorial Park": ["adults"], "teamLab Planets": ["kids", "family", "adults"] },
+    add: [
+      { name: "Tokyo DisneySea", city: "Tokyo", cost: 9400, costNote: "adult 1-day, price changes by date", text: "A Disney park found only in Japan, with a volcano, a mermaid lagoon and Fantasy Springs.", tip: "Buy tickets online before you go – they can sell out.", who: ["kids", "family"] },
+      { name: "Ghibli Museum", city: "Mitaka, Tokyo", cost: 1000, costNote: "adult; less for children", text: "A magical museum by the studio behind Totoro and Spirited Away, with a giant Catbus for little kids.", tip: "Tickets are sold only in advance, for a set date and time.", who: ["kids", "family"] }
+    ],
+    kids: ["Children under 6 usually ride trains free with an adult; ages 6–11 pay half fare.", "Avoid trains at rush hour (about 7:30–9:30) with a stroller – they are packed.", "Convenience stores are life-savers: clean toilets, onigiri, fruit and kids' snacks 24/7."],
+    hotels: [
+      { name: "APA Hotel Shinjuku Kabukicho Tower", city: "Tokyo", tier: "Budget", price: [350, 600], good: "Cheap, clean and central. Rooms are tiny – best for one or two people." },
+      { name: "Hotel Gracery Shinjuku", city: "Tokyo", tier: "Mid-range", price: [600, 1000], good: "A giant Godzilla head on the roof. Kids love it." },
+      { name: "Tokyo Disney Resort Toy Story Hotel", city: "Urayasu", tier: "Family", price: [1300, 2200], good: "Toy Story-themed rooms right next to the Disney parks." },
+      { name: "Hotel Granvia Kyoto", city: "Kyoto", tier: "Comfort", price: [900, 1600], good: "Inside Kyoto Station, so day trips are easy." }
+    ]
+  },
+  italy: {
+    who: { "Colosseum & Roman Forum": ["kids", "family", "adults"], "Vatican Museums & Sistine Chapel": ["adults"], "Florence Duomo": ["adults"], "Grand Canal by vaporetto": ["kids", "family"], "Duomo di Milano rooftop": ["family", "adults"], "Cinque Terre": ["adults"], "Pompeii": ["kids", "family", "adults"] },
+    add: [
+      { name: "Gardaland", city: "Lake Garda", cost: 45, costNote: "online price, approx.", text: "Italy's biggest theme park, with rides for little kids and big rollercoasters for teens.", tip: "Online tickets are cheaper than at the gate.", who: ["kids", "family"] },
+      { name: "Leonardo da Vinci Science Museum", city: "Milan", cost: 10, costNote: "adult, approx.", text: "Models of Leonardo's inventions, a real submarine and hands-on labs.", tip: "Book a lab session for kids on the official site.", who: ["kids", "family"] }
+    ],
+    kids: ["Under-18s usually get free entry to Italy's state museums and sites – bring ID.", "Ask for “pasta in bianco” (plain pasta with butter or oil) for fussy eaters.", "In smaller towns many shops close for a few hours after lunch – plan a rest then."],
+    hotels: [
+      { name: "Generator Rome", city: "Rome", tier: "Budget", price: [300, 600], good: "Modern hostel with private family rooms near Termini station." },
+      { name: "Hotel Artemide", city: "Rome", tier: "Mid-range", price: [800, 1400], good: "Classic hotel on Via Nazionale, walking distance to the sights." },
+      { name: "Gardaland Hotel", city: "Lake Garda", tier: "Family", price: [900, 1800], good: "Themed rooms next to the Gardaland theme park." },
+      { name: "Hotel Danieli", city: "Venice", tier: "Luxury", price: [3000, 6000], good: "A famous palace hotel on the lagoon, next to St Mark's." }
+    ]
+  },
+  turkiye: {
+    who: { "Hagia Sophia": ["family", "adults"], "Blue Mosque (Sultan Ahmed)": ["family", "adults"], "Grand Bazaar": ["family", "adults"], "Bosphorus ferry": ["kids", "family", "adults"], "Cappadocia balloons": ["family", "adults"], "Topkapı Palace": ["family", "adults"], "Pamukkale": ["kids", "family"] },
+    add: [
+      { name: "Miniatürk", city: "Istanbul", cost: null, costNote: "Small fee – check the official site", text: "A park of tiny models of Türkiye's famous buildings, from Hagia Sophia to Cappadocia.", tip: "Great for kids who are tired of real mosques and palaces!", who: ["kids", "family"] }
+    ],
+    kids: ["People in Türkiye love children – don't be surprised if strangers give them sweets.", "Istanbul's old streets are steep and cobbled; a baby carrier is easier than a stroller.", "Balloon companies have age limits for young children – check before you book."],
+    hotels: [
+      { name: "Cheers Hostel", city: "Istanbul", tier: "Budget", price: [150, 350], good: "Friendly hostel with private rooms, close to Hagia Sophia." },
+      { name: "Sirkeci Mansion", city: "Istanbul", tier: "Family", price: [500, 900], good: "Well known for family rooms and a short walk to the old city sights." },
+      { name: "Kelebek Special Cave Hotel", city: "Göreme", tier: "Mid-range", price: [500, 1000], good: "Sleep in a real cave room and watch balloons from the terrace." },
+      { name: "Four Seasons Hotel Istanbul at Sultanahmet", city: "Istanbul", tier: "Luxury", price: [2500, 4500], good: "A luxury hotel steps from Hagia Sophia." }
+    ]
+  },
+  georgia: {
+    who: { "Tbilisi Old Town & sulfur baths": ["family", "adults"], "Narikala Fortress by cable car": ["kids", "family", "adults"], "Gergeti Trinity Church": ["family", "adults"], "Mtskheta": ["family", "adults"], "Sighnaghi": ["adults"], "Batumi Boulevard": ["kids", "family"], "Prometheus Cave": ["kids", "family"] },
+    add: [
+      { name: "Mtatsminda Park", city: "Tbilisi", cost: 5, costNote: "funicular + rides, approx.", text: "A hilltop fun park with a Ferris wheel and rides, reached by an old funicular railway.", tip: "Go in the evening for the city lights below.", who: ["kids", "family"] }
+    ],
+    kids: ["Georgians are very family-focused – children are welcome in restaurants late in the evening.", "Mountain roads are twisty; bring travel-sickness tablets for the Kazbegi drive.", "Khachapuri and lobiani are simple, cheesy or bean breads most kids enjoy."],
+    hotels: [
+      { name: "Fabrika Tbilisi", city: "Tbilisi", tier: "Budget", price: [150, 350], good: "A cool converted factory with cafés in the courtyard." },
+      { name: "Stamba Hotel", city: "Tbilisi", tier: "Comfort", price: [900, 1500], good: "Stylish design hotel in a former printing house." },
+      { name: "Rooms Hotel Kazbegi", city: "Stepantsminda", tier: "Mid-range", price: [600, 1200], good: "Famous terrace with a view of Gergeti Church and Mount Kazbek." },
+      { name: "Sheraton Batumi Hotel", city: "Batumi", tier: "Family", price: [500, 1000], good: "Seaside hotel with pools, on the Black Sea." }
+    ]
+  },
+  thailand: {
+    who: { "Grand Palace & Wat Phra Kaew": ["family", "adults"], "Wat Pho": ["family", "adults"], "Wat Arun": ["family", "adults"], "Chatuchak Weekend Market": ["adults"], "Doi Suthep": ["family", "adults"], "Elephant Nature Park": ["kids", "family"], "Railay Beach": ["kids", "family", "adults"] },
+    add: [
+      { name: "SEA LIFE Bangkok Ocean World", city: "Bangkok", cost: 1000, costNote: "online, approx.", text: "A huge aquarium under Siam Paragon mall with a shark tunnel and penguins.", tip: "A perfect escape from the midday heat.", who: ["kids", "family"] }
+    ],
+    kids: ["Plan indoor time from 12:00 to 15:00 – malls and aquariums have strong air-con.", "Ask for “mai pet” (not spicy) – fried rice and chicken skewers are easy kid meals.", "Carry water and rehydration salts; the heat is stronger than in the UAE's winter."],
+    hotels: [
+      { name: "ibis Bangkok Riverside", city: "Bangkok", tier: "Budget", price: [150, 280], good: "Good value by the river with a free shuttle boat." },
+      { name: "Shangri-La Bangkok", city: "Bangkok", tier: "Family", price: [700, 1200], good: "Riverside pools and big family rooms." },
+      { name: "Holiday Inn Resort Krabi Ao Nang Beach", city: "Krabi", tier: "Mid-range", price: [450, 800], good: "On the beach where boats leave for Railay and the islands." },
+      { name: "Mandarin Oriental Bangkok", city: "Bangkok", tier: "Luxury", price: [2000, 4000], good: "One of Asia's most famous hotels, on the river." }
+    ]
+  }
+};
+COUNTRIES.forEach(c => {
+  const m = MORE[c.id];
+  c.places.forEach(p => p.who = m.who[p.name] || ["family", "adults"]);
+  c.places.push(...m.add);
+  c.kids = m.kids; c.hotels = m.hotels;
+});
+
+/* Illustrated postcard scenes for each country (used in place of photos).
+   scene(id, uid) returns an SVG string 800x500 that fills its box. */
+function scene(id, uid) {
+  const u = id + (uid || "");
+  const grad = (gid, a, b, x2, y2) => `<linearGradient id="${u}${gid}" x1="0" y1="0" x2="${x2 || 0}" y2="${y2 === undefined ? 1 : y2}"><stop offset="0" stop-color="${a}"/><stop offset="1" stop-color="${b}"/></linearGradient>`;
+  const f = gid => `url(#${u}${gid})`;
+  const wrap = (defs, body) => `<svg viewBox="0 0 800 500" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Illustration of ${id}"><defs>${defs}</defs>${body}</svg>`;
+  let s = "";
+
+  if (id === "japan") {
+    let petals = "";
+    for (let i = 0; i < 26; i++) { const x = 40 + (i * 53) % 260, y = 40 + (i * 37) % 120; petals += `<circle cx="${x}" cy="${y}" r="${10 + (i % 4) * 4}" fill="${i % 3 ? "#ffc2d1" : "#ff9fb7"}" opacity=".9"/>`; }
+    s = wrap(grad("sky", "#ffb08a", "#ffe9d6") + grad("mt", "#4a6b8a", "#2c4560") + grad("gr", "#2f5d50", "#1d3b33"),
+      `<rect width="800" height="500" fill="${f("sky")}"/>
+      <circle cx="560" cy="170" r="82" fill="#ff5a36" opacity=".9"/>
+      <path d="M90 420 L400 120 L720 420Z" fill="${f("mt")}"/>
+      <path d="M400 120 L470 188 L445 182 L425 200 L402 184 L380 204 L358 182 L330 188Z" fill="#fff"/>
+      <path d="M400 120 L720 420 L560 420Z" fill="#000" opacity=".12"/>
+      <path d="M0 380 Q200 340 400 390 T800 370 V500 H0Z" fill="${f("gr")}"/>
+      <g transform="translate(560 250)"><rect x="18" y="40" width="16" height="190" fill="#c81e3a"/><rect x="146" y="40" width="16" height="190" fill="#c81e3a"/>
+      <path d="M-14 8 Q90 -14 194 8 L190 28 Q90 10 -10 28Z" fill="#d7263d"/><rect x="-6" y="28" width="192" height="8" fill="#2b1b1b"/><rect x="6" y="58" width="168" height="12" fill="#d7263d"/><rect x="84" y="36" width="12" height="22" fill="#d7263d"/></g>
+      <path d="M0 0 H330 Q300 120 0 190Z" fill="#7a4b3a" opacity=".0"/>
+      <path d="M-10 20 Q120 60 230 170" stroke="#5b3a2e" stroke-width="10" fill="none"/>${petals}`);
+  }
+
+  if (id === "italy") {
+    let arches = "";
+    for (let r = 0; r < 3; r++) for (let i = 0; i < 9; i++) {
+      const x = 222 + i * 40, y = 250 + r * 62;
+      if (r === 0 && i > 6) continue;
+      arches += `<path d="M${x} ${y + 44} V${y + 14} Q${x + 13} ${y} ${x + 26} ${y + 14} V${y + 44}Z" fill="#7a4a2b" opacity=".75"/>`;
+    }
+    let cyp = "";
+    [[90, 1], [140, .8], [690, 1.1], [740, .85]].forEach(([x, k]) => { cyp += `<ellipse cx="${x}" cy="${420 - 95 * k}" rx="${20 * k}" ry="${100 * k}" fill="#2f5a3a"/><ellipse cx="${x - 5}" cy="${420 - 95 * k}" rx="${8 * k}" ry="${90 * k}" fill="#3d7a4c"/>`; });
+    s = wrap(grad("sky", "#ffcf7a", "#fff3dc") + grad("wall", "#f0b87d", "#cf8d55"),
+      `<rect width="800" height="500" fill="${f("sky")}"/>
+      <circle cx="610" cy="140" r="70" fill="#ff5a36" opacity=".85"/>
+      <path d="M0 330 Q200 290 420 320 T800 300 V500 H0Z" fill="#b9c98a"/>
+      <path d="M200 440 V240 Q410 200 600 224 V176 L560 160 L520 196 L500 182 L480 210 V440Z" fill="${f("wall")}"/>
+      <path d="M200 240 Q400 205 600 224" stroke="#a96b3c" stroke-width="5" fill="none"/>
+      <path d="M200 302 H600 M200 364 H600" stroke="#a96b3c" stroke-width="4"/>${arches}
+      <path d="M0 420 Q400 390 800 420 V500 H0Z" fill="#8fa85e"/>${cyp}`);
+  }
+
+  if (id === "turkiye") {
+    const balloon = (x, y, k, a, b) => `<g transform="translate(${x} ${y}) scale(${k})"><path d="M0 -60 C45 -60 55 -10 30 25 L12 45 H-12 L-30 25 C-55 -10 -45 -60 0 -60Z" fill="${a}"/><path d="M0 -60 C15 -60 18 -10 10 25 L4 45 H-4 L-10 25 C-18 -10 -15 -60 0 -60Z" fill="${b}"/><rect x="-9" y="52" width="18" height="14" rx="2" fill="#6b3f22"/><path d="M-12 45 L-9 52 M12 45 L9 52" stroke="#6b3f22" stroke-width="2"/></g>`;
+    let minar = "";
+    [180, 270, 530, 620].forEach((x, i) => { const h = i === 1 || i === 2 ? 230 : 200; minar += `<rect x="${x - 7}" y="${430 - h}" width="14" height="${h}" fill="#2b2140"/><path d="M${x - 9} ${430 - h} L${x} ${370 - h} L${x + 9} ${430 - h}Z" fill="#2b2140"/><rect x="${x - 12}" y="${470 - h}" width="24" height="6" fill="#2b2140"/>`; });
+    s = wrap(grad("sky", "#5f4a9e", "#ffa26b") + grad("sea", "#2d6a8a", "#173b52"),
+      `<rect width="800" height="500" fill="${f("sky")}"/>
+      <circle cx="400" cy="300" r="120" fill="#ffd08a" opacity=".55"/>
+      ${balloon(120, 120, 1, "#ff5a36", "#ffd166")}${balloon(660, 90, .8, "#06a77d", "#f4f1de")}${balloon(470, 70, .55, "#ffd166", "#ef476f")}${balloon(260, 60, .45, "#118ab2", "#ffd166")}
+      <path d="M260 430 V330 H540 V430Z" fill="#2b2140"/>
+      <path d="M300 330 Q400 210 500 330Z" fill="#2b2140"/><rect x="396" y="226" width="8" height="24" fill="#2b2140"/>
+      <path d="M240 360 Q280 312 320 360Z M480 360 Q520 312 560 360Z" fill="#2b2140"/>${minar}
+      <rect y="430" width="800" height="70" fill="${f("sea")}"/>
+      <path d="M0 450 H800" stroke="#ffd08a" stroke-width="3" stroke-dasharray="30 40" opacity=".6"/>`);
+  }
+
+  if (id === "georgia") {
+    s = wrap(grad("sky", "#8fcff3", "#e9f7ff") + grad("far", "#7c94b8", "#5a7198") + grad("hill", "#4f9a5a", "#2e6b3c"),
+      `<rect width="800" height="500" fill="${f("sky")}"/>
+      <circle cx="140" cy="110" r="50" fill="#fff6cf"/>
+      <path d="M0 330 L150 170 L260 260 L420 70 L560 230 L660 150 L800 290 V500 H0Z" fill="${f("far")}"/>
+      <path d="M420 70 L470 128 L450 122 L432 140 L412 120 L392 134 L380 112Z M150 170 L182 204 L160 198 L142 212 L126 196Z M660 150 L700 192 L676 186 L658 200 L640 180Z" fill="#fff"/>
+      <path d="M0 390 Q180 300 360 330 Q480 260 600 300 Q700 330 800 320 V500 H0Z" fill="${f("hill")}"/>
+      <g transform="translate(480 222)"><rect x="0" y="40" width="90" height="46" fill="#c9b79a"/><rect x="58" y="14" width="26" height="40" fill="#bba88a"/><path d="M54 16 L71 -14 L88 16Z" fill="#6a5a48"/><path d="M-4 42 L45 18 L94 42Z" fill="#7d6a55"/><rect x="40" y="58" width="10" height="28" fill="#5a4a3a"/><rect x="64" y="26" width="6" height="12" fill="#5a4a3a"/></g>
+      <path d="M0 440 Q300 400 800 450 V500 H0Z" fill="#2a5a33"/>`);
+  }
+
+  if (id === "thailand") {
+    const karst = (x, w, h, c) => `<path d="M${x} 360 C${x} ${360 - h} ${x + w * .2} ${360 - h - 20} ${x + w * .5} ${360 - h} C${x + w * .8} ${360 - h - 10} ${x + w} ${360 - h * .6} ${x + w} 360Z" fill="${c}"/>`;
+    let fronds = "";
+    for (let i = 0; i < 7; i++) { const a = -150 + i * 35; fronds += `<path d="M0 0 Q${60 * Math.cos(a * Math.PI / 180)} ${60 * Math.sin(a * Math.PI / 180) - 30} ${120 * Math.cos(a * Math.PI / 180)} ${120 * Math.sin(a * Math.PI / 180) + 10}" stroke="#1f6b3a" stroke-width="16" fill="none" stroke-linecap="round"/>`; }
+    s = wrap(grad("sky", "#5fd0e0", "#fff4c8") + grad("sea", "#17b3b0", "#0a6e7a"),
+      `<rect width="800" height="500" fill="${f("sky")}"/>
+      <circle cx="600" cy="130" r="60" fill="#ffd166"/>
+      ${karst(330, 160, 210, "#2f7d5a")}${karst(470, 120, 150, "#3c9a6c")}${karst(590, 190, 250, "#28694b")}
+      <rect y="350" width="800" height="150" fill="${f("sea")}"/>
+      <path d="M0 380 Q60 372 120 380 T240 380 T360 380 T480 380 T600 380 T720 380 T840 380" stroke="#bff3ee" stroke-width="3" fill="none" opacity=".6"/>
+      <g transform="translate(380 410)"><path d="M-110 0 Q0 30 120 -6 L140 -40 L120 -10 Q0 14 -110 0Z" fill="#7a4a2b"/><path d="M-110 0 Q0 30 120 -6 L118 4 Q0 40 -108 8Z" fill="#5b3520"/><path d="M134 -38 l14 -18" stroke="#ff5a36" stroke-width="6"/><path d="M136 -42 l-6 -14 M140 -40 l6 -16" stroke="#ffd166" stroke-width="5"/><rect x="-40" y="-30" width="70" height="20" rx="4" fill="#ff5a36"/></g>
+      <path d="M130 500 Q140 330 200 200" stroke="#7a5230" stroke-width="16" fill="none"/>
+      <g transform="translate(200 200)">${fronds}</g>
+      <path d="M0 470 Q200 440 330 500 H0Z" fill="#f3d9a4"/>`);
+  }
+  return s;
+}
+</script>
+<script>
+{
+const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)], app = $("#app");
+const SYM = { JPY: "¥", EUR: "€", TRY: "₺", GEL: "₾", THB: "฿" };
+const aed = (n, cur) => Math.round(n * RATES[cur]);
+const fmt = n => n.toLocaleString("en");
+const byId = id => COUNTRIES.find(c => c.id === id);
+const esc = s => String(s).replace(/[&<>"']/g, m => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[m]);
+const norm = s => String(s).toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/ı/g, "i");
+const booking = q => "https://www.booking.com/searchresults.html?ss=" + encodeURIComponent(q);
+const maps = q => "https://www.google.com/maps/search/?api=1&query=" + encodeURIComponent(q);
+const store = { get(k, d) { try { return JSON.parse(localStorage.getItem(k)) ?? d } catch (e) { return d } }, set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)) } catch (e) {} } };
+const WHO = { all: "Everyone", kids: "Kids", family: "Families", adults: "Teens & adults" };
+const badge = w => `<span class="badge b-${w}">${WHO[w]}</span>`;
+const NAV = [["home", "Destinations"], ["hotels", "Hotels"], ["budget", "Budget"], ["compare", "Compare"], ["packing", "Packing"], ["quiz", "Quiz"], ["about", "About"]];
+$("#nav").innerHTML = NAV.map(([id, n]) => `<a href="#${id}" data-v="${id}">${n}</a>`).join("");
+$("#fc").innerHTML = COUNTRIES.map(c => `<a href="#${c.id}">${c.name}</a>`).join("");
+const ALL = COUNTRIES.flatMap(c => c.places.map(p => ({ ...p, c })));
+const HOTELS = COUNTRIES.flatMap(c => c.hotels.map(h => ({ ...h, c })));
+let who = store.get("pn-who", "all"), pending = null;
+if (!WHO[who]) who = "all";
+
+const priceHTML = (p, c) => {
+  const cur = p.costCur || c.code;
+  if (p.cost === null) return `<div class="price"><b>Varies</b><small>${p.costNote}</small></div>`;
+  if (!p.cost) return `<div class="price"><b style="color:var(--ok)">Free</b></div>`;
+  return `<div class="price"><b>${aed(p.cost, cur)} AED</b><small>${SYM[cur]}${fmt(p.cost)}${p.costNote ? " · " + p.costNote : ""}</small></div>`;
+};
+const placeCard = (p, showCountry) => `<article class="place"><div class="top2"><div><h3>${p.name}</h3><div class="loc">${p.city}${showCountry ? ", " + p.c.name : ""}</div></div>${priceHTML(p, p.c)}</div>
+  <div class="tags">${p.who.map(badge).join("")}</div><p style="margin:0">${p.text}</p><div class="tip"><b>Tip:</b> ${p.tip}</div>
+  <div class="acts">${showCountry ? `<a class="btn sm" href="#${p.c.id}">See ${p.c.name}</a>` : ""}<a class="btn sm line" href="${maps(p.name + " " + p.city + " " + p.c.name)}" target="_blank" rel="noopener">Map</a><a class="btn sm line" href="${booking(p.city + ", " + p.c.name)}" target="_blank" rel="noopener">Hotels nearby</a></div></article>`;
+const hotelCard = (h, showCountry) => `<article class="hotel"><div class="scene">${scene(h.c.id, "ht")}</div><div class="in"><span class="tier">${h.tier}</span><h3>${h.name}</h3><div class="loc">${h.city}${showCountry ? ", " + h.c.name : ""}</div><p style="margin:0;font-size:15px">${h.good}</p>
+  <div class="ppn">${fmt(h.price[0])}–${fmt(h.price[1])} <small>AED / night</small></div><span class="small muted">Typical room price – check the live price</span>
+  <div class="acts"><a class="btn sm" href="${booking(h.name + ", " + h.city)}" target="_blank" rel="noopener">Check prices & book</a><a class="btn sm line" href="${maps(h.name + " " + h.city)}" target="_blank" rel="noopener">Map</a></div></div></article>`;
+
+/* ---------- home ---------- */
+const spots = [[0, 4, -6], [42, 0, 5], [4, 46, 4], [44, 44, -4], [22, 24, -1]];
+function home() {
+  return `<section class="hero"><div class="wrap">
+    <div><h1>Where are you going next?</h1>
+      <p class="lead">Search a country, city, place or food. See the best places for kids, families and adults, what they cost in AED, and hotels you can book.</p>
+      <div class="bigs" role="search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg><input id="hq" type="search" placeholder="Try “Japan”, “Kyoto”, “beach” or “pizza”" autocomplete="off" aria-label="Search countries"></div>
+      <div class="who"><span>Travelling with:</span>${Object.entries(WHO).map(([k, v]) => `<button class="chip${who === k ? " on" : ""}" data-w="${k}">${v}</button>`).join("")}</div></div>
+    <div class="stack5" aria-hidden="true">${COUNTRIES.map((c, i) => `<a class="pc" tabindex="-1" href="#${c.id}" style="left:${spots[i][0]}%;top:${spots[i][1]}%;transform:rotate(${spots[i][2]}deg);z-index:${i === 4 ? 5 : i}"><div class="scene">${scene(c.id, "h")}</div><b>${c.name}</b></a>`).join("")}</div>
+  </div></section>
+  <section class="wrap band" id="dest"><div class="head"><div><h2 id="dtitle">Destinations</h2><p id="dsub"></p></div></div><div class="grid" id="cards"></div></section>
+  <section class="soft"><div class="wrap band"><div class="head"><div><h2 id="ptitle"></h2><p>Places to go across all five countries, with prices.</p></div><div class="chips">${Object.entries(WHO).map(([k, v]) => `<button class="chip${who === k ? " on" : ""}" data-w="${k}">${v}</button>`).join("")}</div></div><div class="places" id="picks"></div></div></section>
+  <section class="wrap band"><div class="head"><div><h2>Hotels you can book</h2><p>A family favourite in each country – see all ${HOTELS.length} on the Hotels page.</p></div><a class="btn line" href="#hotels">All hotels</a></div>
+    <div class="hotels">${COUNTRIES.map(c => hotelCard({ ...(c.hotels.find(h => h.tier === "Family") || c.hotels[0]), c }, true)).join("")}</div></section>
+  <section class="soft"><div class="wrap band"><div class="head"><div><h2>Plan the trip</h2><p>Free tools that work on your phone.</p></div></div>
+    <div class="tools">${[["budget", "AED", "Budget planner", "Trip cost for any country, days and travellers."], ["compare", "⇄", "Compare", "Best time, costs and time difference side by side."], ["packing", "✓", "Packing list", "Tick items off – it remembers you."], ["phrases", "Aa", "Phrasebook", "Hello and thank you, with how to say them."], ["quiz", "?", "Etiquette quiz", "Ten questions – would you offend anyone?"]].map(([h, i, t, d]) => `<a class="tool" href="#${h}"><span class="ic">${i}</span><b class="disp" style="font-size:21px">${t}</b><span class="small muted">${d}</span></a>`).join("")}</div></div></section>
+  <section class="wrap band"><div class="two wide"><div><h2>Why you can trust it</h2><p style="margin-top:14px;font-size:18px">An out-of-date website once cost my family half a day in Milan. So every fact here was checked with <b>two reliable sources</b> – official tourism boards, government travel advice or guidebooks – and prices were re-checked before publishing.</p><a class="btn line" href="#about">How this guide was made</a></div>
+    <div class="story"><div class="k">Mistake I made</div><h3>${byId("italy").story.title}</h3><p>${byId("italy").story.text}</p></div></div></section>`;
+}
+function scoreCountry(c, q) {
+  if (!q) return { ok: true, hits: [] };
+  const words = q.split(/\s+/);
+  const hay = [[c.name, c.local, c.region, c.capital, c.tagline, ...c.tags].join(" "), ...c.places.map(p => p.name + " " + p.city + " " + p.text), ...c.food.map(f => f.name + " " + f.text), ...c.hotels.map(h => h.name + " " + h.city), ...c.stay.map(s => s.area + " " + s.city)].map(norm);
+  const labels = [null, ...c.places.map(p => p.name), ...c.food.map(f => f.name), ...c.hotels.map(h => h.name), ...c.stay.map(s => s.area)];
+  if (!words.every(w => hay.some(h => h.includes(w)))) return { ok: false };
+  const hits = labels.filter((l, i) => l && words.some(w => hay[i].includes(w)));
+  return { ok: true, hits: [...new Set(hits)].slice(0, 4), main: hay[0].includes(q) };
+}
+function drawCards(raw) {
+  const q = norm((raw || "").trim()), list = COUNTRIES.map(c => ({ c, r: scoreCountry(c, q) })).filter(x => x.r.ok).sort((a, b) => (b.r.main ? 1 : 0) - (a.r.main ? 1 : 0));
+  $("#dtitle").textContent = q ? `${list.length} ${list.length === 1 ? "country matches" : "countries match"} “${raw.trim()}”` : "Destinations";
+  $("#dsub").textContent = q ? "Open a country to see places, prices and hotels." : "Five countries, each fact checked with two sources.";
+  $("#cards").innerHTML = list.length ? list.map(({ c, r }) => { const n = c.places.filter(p => who === "all" || p.who.includes(who)).length, hmin = Math.min(...c.hotels.map(h => h.price[0]));
+    return `<a class="cc" href="#${c.id}"><div class="scene">${scene(c.id, "c")}</div><div class="in"><span class="small muted">${c.region}</span><h3>${c.name}</h3><span>${c.tagline}</span>
+    ${r.hits && r.hits.length ? `<div class="match">Matches: <b>${r.hits.map(esc).join(" · ")}</b></div>` : ""}
+    <div class="stats"><div><small>Daily budget</small><b>${c.budget.saver}+ AED</b></div><div><small>Hotels from</small><b>${hmin} AED</b></div><div><small>${who === "all" ? "Places" : "For " + WHO[who].toLowerCase()}</small><b>${n} places</b></div></div></div></a>`; }).join("")
+    : `<div class="empty" style="grid-column:1/-1"><h3>No country matches “${esc(raw.trim())}”</h3><p class="muted" style="margin-top:8px">This guide covers Japan, Italy, Türkiye, Georgia and Thailand. Try a city like “Rome” or a food like “ramen”.</p><div class="chips" style="justify-content:center">${COUNTRIES.map(c => `<a class="chip" style="display:inline-flex;align-items:center;text-decoration:none" href="#${c.id}">${c.name}</a>`).join("")}</div></div>`;
+}
+function drawPicks() {
+  const order = ["Fushimi Inari Taisha", "Colosseum & Roman Forum", "Bosphorus ferry", "Narikala Fortress by cable car", "Railay Beach", "Tokyo DisneySea", "Gardaland", "Nara Park", "Pamukkale", "Elephant Nature Park", "Mtatsminda Park", "Pompeii", "Gergeti Trinity Church", "Cappadocia balloons", "Vatican Museums & Sistine Chapel", "Hiroshima Peace Memorial Park", "Sighnaghi", "Chatuchak Weekend Market", "teamLab Planets", "SEA LIFE Bangkok Ocean World", "Grand Palace & Wat Phra Kaew"];
+  const rank = n => { const i = order.indexOf(n); return i < 0 ? 99 : i; };
+  const list = ALL.filter(p => who === "all" || p.who.includes(who)).sort((a, b) => rank(a.name) - rank(b.name)).slice(0, 9);
+  $("#ptitle").textContent = who === "all" ? "Top picks for everyone" : `Top picks for ${WHO[who].toLowerCase()}`;
+  $("#picks").innerHTML = list.map(p => placeCard(p, true)).join("");
+}
+function bindHome() {
+  const hq = $("#hq"); hq.value = $("#q").value || ""; drawCards(hq.value); drawPicks();
+  hq.addEventListener("input", () => drawCards(hq.value));
+  hq.addEventListener("keydown", e => { if (e.key === "Enter") { e.preventDefault(); $("#dest").scrollIntoView(); } });
+  app.querySelectorAll("[data-w]").forEach(b => b.onclick = () => { who = b.dataset.w; store.set("pn-who", who); $$("[data-w]").forEach(x => x.classList.toggle("on", x.dataset.w === who)); drawCards(hq.value); drawPicks(); });
+}
+
+/* ---------- country ---------- */
+const SECS = [["places", "Places to go"], ["hotels", "Hotels"], ["tips", "Tips"], ["food", "Food"], ["etiquette", "Etiquette"], ["fun", "Fun things"], ["plan", "3-day plan"], ["phrases", "Phrases"], ["checked", "Checked facts"]];
+let cw = "all";
+function country(c) {
+  const i = COUNTRIES.indexOf(c), prev = COUNTRIES[(i + 4) % 5], next = COUNTRIES[(i + 1) % 5];
+  return `<section class="chero scene">${scene(c.id, "x")}<a class="crumb" href="#home">← All destinations</a><div class="box"><div class="k">${c.region} · ${c.local}</div><h1>${c.name}</h1><p style="font-size:18px;margin:8px 0 0">${c.tagline}</p></div></section>
+  <div class="wrap"><div class="facts">${[["Daily budget", `${c.budget.saver}–${c.budget.comfort} AED per person`], ["Hotels", `from ${Math.min(...c.hotels.map(h => h.price[0]))} AED / night`], ["Best time", c.bestTime], ["Money", `${c.currency} · 1 ${c.code} ≈ ${RATES[c.code]} AED`], ["Language", c.language], ["Time", c.timeDiff], ["Plugs", c.plugs], ["Emergency", c.emergency]].map(([a, b]) => `<div><small>${a}</small><b>${b}</b></div>`).join("")}</div></div>
+  <nav class="tabs" aria-label="On this page"><div class="wrap scroll">${SECS.map(([id, n]) => `<a href="#${c.id}" data-go="${id}">${n}</a>`).join("")}</div></nav>
+  <div class="wrap">
+  <section class="sec"><p style="font-size:20px;max-width:46em">${c.intro}</p></section>
+  <section class="sec" id="s-places"><div class="head"><div><h2>Places to go</h2><p>${c.places.length} places with prices in AED (and local money).</p></div><div class="chips" id="cw">${Object.entries(WHO).map(([k, v]) => `<button class="chip" data-cw="${k}">${v}</button>`).join("")}</div></div><div class="places" id="cplaces"></div></section>
+  <section class="sec" id="s-hotels"><div class="head"><div><h2>Hotels you can book</h2><p>Typical room prices per night. Buttons open the live price on Booking.com.</p></div></div>
+    <div class="hotels">${c.hotels.map(h => hotelCard({ ...h, c })).join("")}</div>
+    <h3 style="margin:34px 0 14px">Best areas to stay</h3><div class="hotels">${c.stay.map(s => `<div class="panel" style="padding:18px;display:flex;flex-direction:column;gap:4px"><span class="tier">${s.type}</span><h3>${s.area}</h3><div class="loc">${s.city}</div><p style="margin:4px 0 10px;font-size:15px">${s.why}</p><a class="btn sm line" style="margin-top:auto;align-self:start" href="${booking(s.area + ", " + s.city)}" target="_blank" rel="noopener">See hotels here</a></div>`).join("")}</div></section>
+  <section class="sec" id="s-tips"><h2 style="margin-bottom:22px">Tips</h2><div class="two">
+    <div class="kidbox"><h3>Travelling with kids</h3><ul class="list">${c.kids.map(x => `<li>${x}</li>`).join("")}</ul></div>
+    <div class="story"><div class="k">${c.story.kind}</div><h3>${c.story.title}</h3><p>${c.story.text}</p><b>Lesson: ${c.story.lesson}</b></div></div>
+    <h3 style="margin:30px 0 12px">Things to avoid</h3><div class="two" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr))">${c.avoid.map(a => `<div class="tip warn"><b>${a.title}.</b> ${a.text}</div>`).join("")}</div></section>
+  <section class="sec" id="s-food"><h2 style="margin-bottom:22px">Food to try</h2><div class="foods">${c.food.map(f => `<div class="food"><b>${f.name}</b>${f.text}</div>`).join("")}</div></section>
+  <section class="sec" id="s-etiquette"><h2 style="margin-bottom:22px">Etiquette</h2><div class="two">
+    <div class="panel"><h3 style="color:var(--ok);margin-bottom:6px">Do</h3><ul class="list do">${c.dos.map(x => `<li>${x}</li>`).join("")}</ul></div>
+    <div class="panel"><h3 style="color:var(--coralt);margin-bottom:6px">Don't</h3><ul class="list dont">${c.donts.map(x => `<li>${x}</li>`).join("")}</ul></div></div></section>
+  <section class="sec" id="s-fun"><h2 style="margin-bottom:16px">Fun things to do</h2><ul class="list" style="columns:2 320px;column-gap:40px">${c.fun.map(x => `<li style="break-inside:avoid">${x}</li>`).join("")}</ul></section>
+  <section class="sec" id="s-plan"><h2 style="margin-bottom:10px">Your first 3 days</h2><div class="plan">${c.plan.map(d => `<div><b>${d.day}</b><span>${d.text}</span></div>`).join("")}</div></section>
+  <section class="sec" id="s-phrases"><h2 style="margin-bottom:22px">Say it like a local</h2><div class="phr">${c.phrases.map(p => `<div><small>${p.en}</small><b>${p.local}</b><i>${p.say}</i></div>`).join("")}</div></section>
+  <section class="sec" id="s-checked"><h2 style="margin-bottom:10px">Checked facts</h2>
+    ${c.checks.length ? `<table class="stack"><thead><tr><th>Date</th><th>Fact</th><th>Source 1</th><th>Source 2</th><th>Used?</th></tr></thead><tbody>${c.checks.map(k => `<tr><td>${k.date}</td><td>${k.fact}</td><td>${k.s1}</td><td>${k.s2}</td><td class="${k.ok ? "yes" : "no"}">${k.ok ? "Yes – verified" : "No – not verified"}</td></tr>`).join("")}</tbody></table>` : `<p class="muted">Facts on this page follow the two-source rule.</p>`}
+    <p style="margin-top:16px"><b>Check before you go:</b> ${c.links.map(l => `<a href="${l.url}" target="_blank" rel="noopener">${l.name}</a>`).join(" · ")}</p></section>
+  <div class="pn"><a class="btn line" href="#${prev.id}">← ${prev.name}</a><a class="btn" href="#${next.id}">${next.name} →</a></div></div>`;
+}
+function drawCountryPlaces(c) {
+  $$("[data-cw]").forEach(b => b.classList.toggle("on", b.dataset.cw === cw));
+  const list = c.places.filter(p => cw === "all" || p.who.includes(cw));
+  $("#cplaces").innerHTML = list.map(p => placeCard({ ...p, c })).join("") || `<p class="muted">No places tagged for that group yet.</p>`;
+}
+function bindCountry(c) {
+  cw = who; drawCountryPlaces(c);
+  $("#cw").onclick = e => { const k = e.target.dataset.cw; if (!k) return; cw = k; drawCountryPlaces(c); };
+}
+
+/* ---------- hotels ---------- */
+let HF = { c: "all", t: "all" };
+function hotels() {
+  return `<div class="wrap band"><div class="head"><div><h1>Hotels</h1><p>${HOTELS.length} hand-picked hotels across five countries. Prices are typical per room per night – open a hotel to see the live price and book.</p></div></div>
+  <div class="chips" style="margin-bottom:10px">${[["all", "All countries"], ...COUNTRIES.map(c => [c.id, c.name])].map(([k, v]) => `<button class="chip" data-hc="${k}">${v}</button>`).join("")}</div>
+  <div class="chips" style="margin-bottom:28px">${["all", "Budget", "Mid-range", "Family", "Comfort", "Luxury"].map(k => `<button class="chip" data-ht="${k}">${k === "all" ? "Any style" : k}</button>`).join("")}</div>
+  <div class="hotels" id="hl"></div></div>`;
+}
+function drawHotels() {
+  const list = HOTELS.filter(h => (HF.c === "all" || h.c.id === HF.c) && (HF.t === "all" || h.tier === HF.t)).sort((a, b) => a.price[0] - b.price[0]);
+  $("#hl").innerHTML = list.map(h => hotelCard(h, true)).join("") || `<div class="empty" style="grid-column:1/-1"><p>No hotels match – try another style.</p></div>`;
+  $$("[data-hc]").forEach(b => b.classList.toggle("on", b.dataset.hc === HF.c)); $$("[data-ht]").forEach(b => b.classList.toggle("on", b.dataset.ht === HF.t));
+}
+function bindHotels() { drawHotels(); app.querySelectorAll("[data-hc],[data-ht]").forEach(b => b.onclick = () => { if (b.dataset.hc) HF.c = b.dataset.hc; if (b.dataset.ht) HF.t = b.dataset.ht; drawHotels(); }); }
+
+/* ---------- compare ---------- */
+function compare() {
+  const rows = [["Best time", c => c.bestTime], ["Daily budget", c => `${c.budget.saver}–${c.budget.comfort} AED`], ["Hotels from", c => `${Math.min(...c.hotels.map(h => h.price[0]))} AED / night`], ["Places for kids", c => c.places.filter(p => p.who.includes("kids")).length], ["Currency", c => c.currency], ["Language", c => c.language], ["Time vs UAE", c => c.timeDiff], ["Plugs", c => c.plugs], ["Emergency", c => c.emergency], ["Water", c => c.water]];
+  const max = Math.max(...COUNTRIES.map(c => c.budget.comfort));
+  return `<div class="wrap band"><div class="head"><div><h1>Compare countries</h1><p>Everything important, side by side.</p></div></div>
+  <div class="panel bars" style="margin-bottom:28px"><h3>Daily budget per person (AED)</h3><p class="small muted">Coral = saver · teal = comfort. Cheapest first.</p>${[...COUNTRIES].sort((a, b) => a.budget.saver - b.budget.saver).map(c => `<div class="r"><a href="#${c.id}" style="font-weight:700">${c.name}</a><div><div class="bar"><i style="width:${c.budget.saver / max * 100}%"></i></div><div class="bar" style="margin-top:4px"><i style="width:${c.budget.comfort / max * 100}%;background:var(--tealt)"></i></div></div><span class="num">${c.budget.saver}–${c.budget.comfort}</span></div>`).join("")}</div>
+  <div class="panel" style="overflow-x:auto;padding:8px 12px"><table style="min-width:880px"><thead><tr><th></th>${COUNTRIES.map(c => `<th><a href="#${c.id}">${c.name}</a></th>`).join("")}</tr></thead><tbody>${rows.map(([l, f]) => `<tr><td><b>${l}</b></td>${COUNTRIES.map(c => `<td>${f(c)}</td>`).join("")}</tr>`).join("")}</tbody></table></div></div>`;
+}
+
+/* ---------- budget ---------- */
+let B = store.get("pn-budget", { id: "japan", days: 5, style: "saver", hotel: true, people: 2 });
+if (!byId(B.id)) B.id = "japan";
+function budget() {
+  return `<div class="wrap band"><div class="head"><div><h1>Budget planner</h1><p>Estimate your trip in AED. Your choices are remembered on this device.</p></div></div>
+  <div class="two" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr))"><div class="panel">
+    <label class="fld">Country<select id="bc">${COUNTRIES.map(c => `<option value="${c.id}">${c.name}</option>`).join("")}</select></label>
+    <label class="fld">Days: <span id="bdv"></span><input type="range" id="bd" min="1" max="21"></label>
+    <label class="fld">Travellers<input type="number" id="bp" min="1" max="10" inputmode="numeric"></label>
+    <div class="fld">Travel style<div class="seg" id="bs"><button data-s="saver">Saver</button><button data-s="comfort">Comfort</button></div></div>
+    <div class="chk"><label style="border:0"><input type="checkbox" id="bh"><span style="text-decoration:none;color:inherit">Include hotel</span></label></div></div>
+  <div class="panel" id="bout" aria-live="polite"></div></div>
+  <p class="small muted" style="margin-top:18px">Estimates based on typical 2026 prices and the rates ${Object.entries(RATES).map(([k, v]) => `1 ${k} ≈ ${v} AED`).join(", ")}. Flights not included. Hotel = typical room price from this guide, one room per two travellers.</p></div>`;
+}
+function drawBudget() {
+  const c = byId(B.id), d = B.days, n = B.people, day = c.budget[B.style];
+  const hs = c.hotels.map(h => (h.price[0] + h.price[1]) / 2).sort((a, b) => a - b), room = B.style === "saver" ? hs[0] : hs[Math.floor(hs.length / 2)];
+  const hotel = B.hotel ? Math.round(room * Math.ceil(n / 2) * d) : 0;
+  const parts = [["Food", day * .4 * d * n], ["Transport", day * .25 * d * n], ["Activities", day * .25 * d * n], ["Extras", day * .1 * d * n], ["Hotel", hotel]].map(([a, v]) => [a, Math.round(v)]).filter(p => p[1] > 0);
+  const tot = parts.reduce((s, p) => s + p[1], 0), mx = Math.max(...parts.map(p => p[1]));
+  $("#bdv").textContent = d + (d === 1 ? " day" : " days");
+  $("#bout").innerHTML = `<span class="small muted">${c.name} · ${d} days · ${n} ${n === 1 ? "traveller" : "travellers"} · ${B.style}</span><div class="total" style="margin:8px 0">${fmt(tot)} AED</div>
+    <p>≈ ${SYM[c.code]}${fmt(Math.round(tot / RATES[c.code]))} · about ${fmt(Math.round(tot / d / n))} AED per person per day</p>
+    <div class="bars">${parts.map(([a, v]) => `<div class="r"><span>${a}</span><div class="bar"><i style="width:${v / mx * 100}%;${a === "Hotel" ? "background:var(--tealt)" : ""}"></i></div><span class="num">${fmt(v)}</span></div>`).join("")}</div>
+    <a class="btn sm line" style="margin-top:14px" href="#${c.id}">See ${c.name} hotels and places</a>`;
+  store.set("pn-budget", B);
+}
+function bindBudget() {
+  $("#bc").value = B.id; $("#bd").value = B.days; $("#bp").value = B.people; $("#bh").checked = B.hotel;
+  const seg = () => $$("#bs button").forEach(b => b.classList.toggle("on", b.dataset.s === B.style));
+  seg(); drawBudget();
+  $("#bc").onchange = e => { B.id = e.target.value; drawBudget() };
+  $("#bd").oninput = e => { B.days = +e.target.value; drawBudget() };
+  $("#bp").oninput = e => { B.people = Math.min(10, Math.max(1, Math.round(+e.target.value) || 1)); drawBudget() };
+  $("#bh").onchange = e => { B.hotel = e.target.checked; drawBudget() };
+  $("#bs").onclick = e => { const s = e.target.dataset.s; if (s) { B.style = s; seg(); drawBudget() } };
+}
+
+/* ---------- quiz ---------- */
+let Q = { i: 0, score: 0, done: false, picked: null };
+function quiz() { return `<div class="wrap band" style="max-width:820px"><div class="head"><div><h1>Etiquette quiz</h1><p>Ten questions from the guide. Would you offend anyone?</p></div></div><div class="panel" id="qz"></div></div>`; }
+function drawQuiz() {
+  const el = $("#qz");
+  if (Q.done) { const r = Q.score >= 9 ? "Culture expert – you're ready to go." : Q.score >= 6 ? "Good traveller – reread the etiquette sections." : "Tourist alert! Read the country pages first."; el.innerHTML = `<span class="small muted">Your score</span><div class="total">${Q.score}/10</div><p style="font-size:19px">${r}</p><button class="btn" id="qr">Try again</button>`; $("#qr").onclick = () => { Q = { i: 0, score: 0, done: false, picked: null }; drawQuiz() }; return; }
+  const q = QUIZ[Q.i];
+  el.innerHTML = `<div style="display:flex;justify-content:space-between"><span class="small muted">Question ${Q.i + 1} of ${QUIZ.length}</span><span class="small muted">Score ${Q.score}</span></div><div class="progress"><i style="width:${Q.i / QUIZ.length * 100}%"></i></div>
+    <div class="q">${q.q}</div><div class="opts">${q.a.map((a, k) => `<button class="opt${Q.picked === null ? "" : k === q.c ? " right" : k === Q.picked ? " wrong" : ""}" data-k="${k}" ${Q.picked !== null ? "disabled" : ""}>${a}</button>`).join("")}</div>
+    ${Q.picked !== null ? `<div class="tip${Q.picked === q.c ? "" : " warn"}" style="margin-top:16px"><b>${Q.picked === q.c ? "Correct!" : "Not quite."}</b> ${q.why}</div><button class="btn" id="qn" style="margin-top:16px">${Q.i === QUIZ.length - 1 ? "See my score" : "Next question"}</button>` : ""}`;
+  el.querySelectorAll(".opt").forEach(b => b.onclick = () => { Q.picked = +b.dataset.k; if (Q.picked === q.c) Q.score++; drawQuiz() });
+  if ($("#qn")) { $("#qn").onclick = () => { Q.picked = null; if (++Q.i >= QUIZ.length) Q.done = true; drawQuiz() }; $("#qn").focus({ preventScroll: true }); }
+}
+
+/* ---------- packing ---------- */
+let P = store.get("pn-pack", { id: "japan", done: {} });
+if (!byId(P.id)) P.id = "japan";
+function packing() { return `<div class="wrap band"><div class="head"><div><h1>Packing list</h1><p>Tick things off as you pack. Your ticks are saved on this device.</p></div></div>
+  <div class="panel"><div style="display:flex;gap:16px;flex-wrap:wrap;align-items:end;justify-content:space-between"><label class="fld" style="margin:0;flex:0 1 260px">Extras for<select id="pc">${COUNTRIES.map(c => `<option value="${c.id}">${c.name}</option>`).join("")}</select></label>
+  <div style="flex:1 1 240px"><span id="pct" class="small muted"></span><div class="progress"><i id="pbar"></i></div></div><button class="btn line" id="preset">Untick everything</button></div></div>
+  <div class="pk" id="plist" style="margin-top:28px"></div></div>`; }
+function drawPack() {
+  const groups = [...PACKING, { group: byId(P.id).name + " extras", items: EXTRAS[P.id] }];
+  $("#plist").innerHTML = groups.map(g => `<div class="chk"><h3 style="margin-bottom:6px">${g.group}</h3>${g.items.map(it => `<label><input type="checkbox" data-it="${esc(it)}" ${P.done[it] ? "checked" : ""}><span>${it}</span></label>`).join("")}</div>`).join("");
+  const all = groups.flatMap(g => g.items), d = all.filter(x => P.done[x]).length;
+  $("#pct").textContent = `${d} of ${all.length} packed`; $("#pbar").style.width = (d / all.length * 100) + "%";
+  $("#plist").querySelectorAll("input").forEach(i => i.onchange = () => { P.done[i.dataset.it] = i.checked; store.set("pn-pack", P); drawPack() });
+}
+function bindPack() { $("#pc").value = P.id; $("#pc").onchange = e => { P.id = e.target.value; store.set("pn-pack", P); drawPack() }; $("#preset").onclick = () => { P.done = {}; store.set("pn-pack", P); drawPack() }; drawPack(); }
+
+/* ---------- phrases ---------- */
+function phrases() {
+  return `<div class="wrap band"><div class="head"><div><h1>Phrasebook</h1><p>Six useful phrases for every country, with how to say them.</p></div></div>
+  ${COUNTRIES.map(c => `<section style="margin-bottom:40px"><div style="display:flex;align-items:baseline;gap:12px;margin-bottom:14px"><h2>${c.name}</h2><span class="muted">${c.language}</span></div><div class="phr">${c.phrases.map(p => `<div><small>${p.en}</small><b>${p.local}</b><i>${p.say}</i></div>`).join("")}</div></section>`).join("")}</div>`;
+}
+
+/* ---------- about ---------- */
+function about() {
+  return `<div class="wrap band"><div class="two wide"><div><h1>About Passport Notes</h1><p style="font-size:19px;margin-top:16px">${SITE.about}</p>
+    <p>It started as a 15-page printed travel book. When I showed prototype pages to five classmates, three said they'd use it more on their phones – so I turned it into this searchable website, with every country organised the same way.</p></div>
+    <div class="story"><div class="k">The mistake that started it</div><h3>${byId("italy").story.title}</h3><p>${byId("italy").story.text}</p><b>${byId("italy").story.lesson}</b></div></div>
+  <h2 style="margin-top:56px">How feedback shaped this site</h2><p class="muted" style="margin:6px 0 16px">From my prototype discussion with five peers.</p>
+  <div class="panel" style="padding:8px 16px"><table class="stack"><thead><tr><th>What peers said</th><th>What I changed</th></tr></thead><tbody>${FEEDBACK.map(f => `<tr><td>${f.said}</td><td>${f.did}</td></tr>`).join("")}</tbody></table></div>
+  <h2 style="margin-top:56px">Official sources to check</h2><p class="muted" style="margin:6px 0 16px">Use these to confirm prices and opening times before you travel.</p>
+  <div class="tools">${COUNTRIES.map(c => `<div class="tool"><b class="disp" style="font-size:21px">${c.name}</b>${c.links.map(l => `<a href="${l.url}" target="_blank" rel="noopener">${l.name}</a>`).join("")}</div>`).join("")}<div class="tool"><b class="disp" style="font-size:21px">Money</b><a href="https://www.xe.com" target="_blank" rel="noopener">XE currency converter</a><span class="small muted">Rates in this guide are approximate.</span></div></div></div>`;
+}
+
+/* ---------- router ---------- */
+const VIEWS = { home, hotels, compare, budget, quiz, packing, phrases, about };
+const BINDS = { home: bindHome, hotels: bindHotels, budget: bindBudget, quiz: drawQuiz, packing: bindPack };
+function route() {
+  let h = location.hash.slice(1) || "home"; const c = byId(h);
+  if (!c && !VIEWS[h]) h = "home";
+  app.innerHTML = c ? country(c) : VIEWS[h]();
+  document.body.classList.toggle("home", h === "home");
+  const label = (NAV.find(v => v[0] === h) || [0, h === "phrases" ? "Phrasebook" : ""])[1];
+  document.title = (c ? c.name + " – " : h !== "home" ? label + " – " : "") + "Passport Notes";
+  $$("#nav a").forEach(a => a.classList.toggle("on", a.dataset.v === h));
+  if (c) bindCountry(c); else if (BINDS[h]) BINDS[h]();
+  if (pending) { const el = document.getElementById("s-" + pending); pending = null; if (el) requestAnimationFrame(() => el.scrollIntoView()); } else window.scrollTo({ top: 0, behavior: "instant" });
+}
+app.addEventListener("click", e => { const g = e.target.closest("[data-go]"); if (g) { e.preventDefault(); const el = document.getElementById("s-" + g.dataset.go); if (el) el.scrollIntoView(); } });
+
+/* ---------- header search ---------- */
+const IDX = [];
+COUNTRIES.forEach(c => {
+  IDX.push({ t: c.name, s: c.region + " · country", c: c.id, sec: null, k: [c.local, c.capital, c.tagline, ...c.tags].join(" "), r: 0 });
+  c.places.forEach(p => IDX.push({ t: p.name, s: `${p.city}, ${c.name} · place`, c: c.id, sec: "places", k: p.city + " " + p.text + " " + p.who.join(" "), r: 1 }));
+  c.hotels.forEach(h => IDX.push({ t: h.name, s: `${h.city}, ${c.name} · hotel from ${h.price[0]} AED`, c: c.id, sec: "hotels", k: h.city + " hotel " + h.tier, r: 2 }));
+  c.food.forEach(f => IDX.push({ t: f.name, s: `${c.name} · food`, c: c.id, sec: "food", k: f.text, r: 3 }));
+  c.stay.forEach(s => IDX.push({ t: s.area, s: `${s.city}, ${c.name} · area to stay`, c: c.id, sec: "hotels", k: s.city + " hotel stay", r: 3 }));
+});
+NAV.slice(1).concat([["phrases", "Phrasebook"]]).forEach(([h, t]) => IDX.push({ t, s: "Tool", c: h, sec: null, k: h, r: 4 }));
+let hits = [], act = -1;
+function search(v) {
+  const res = $("#res"), q = norm(v.trim());
+  if (!q) { res.classList.remove("show"); return; }
+  const words = q.split(/\s+/);
+  hits = IDX.filter(x => { const k = norm(x.t + " " + x.k); return words.every(w => k.includes(w)); }).sort((a, b) => (norm(a.t).startsWith(q) ? 0 : 1) - (norm(b.t).startsWith(q) ? 0 : 1) || a.r - b.r).slice(0, 10);
+  act = -1;
+  res.innerHTML = hits.length ? hits.map((x, i) => `<a href="#${x.c}" data-i="${i}">${byId(x.c) ? `<span class="th scene">${scene(x.c, "s" + i)}</span>` : ""}<span><b>${esc(x.t)}</b><small>${esc(x.s)}</small></span></a>`).join("") : `<div class="none">Nothing found for “${esc(v.trim())}”. Try a country, city or dish.</div>`;
+  res.classList.add("show");
+}
+function go(i) { const x = hits[i]; if (!x) return; pending = x.sec; $("#res").classList.remove("show"); $("#q").blur(); if (location.hash === "#" + x.c) route(); else location.hash = x.c; }
+$("#q").addEventListener("input", e => search(e.target.value));
+$("#q").addEventListener("focus", e => e.target.value && search(e.target.value));
+$("#q").addEventListener("keydown", e => {
+  const items = $$("#res a");
+  if (e.key === "ArrowDown" || e.key === "ArrowUp") { e.preventDefault(); act = Math.max(0, Math.min(items.length - 1, act + (e.key === "ArrowDown" ? 1 : -1))); items.forEach((a, i) => a.classList.toggle("act", i === act)); }
+  if (e.key === "Enter") { e.preventDefault(); go(act < 0 ? 0 : act); }
+  if (e.key === "Escape") $("#res").classList.remove("show");
+});
+$("#res").addEventListener("click", e => { const a = e.target.closest("a[data-i]"); if (a) { e.preventDefault(); go(+a.dataset.i); } });
+document.addEventListener("click", e => { if (!e.target.closest(".srch")) $("#res").classList.remove("show"); });
+document.addEventListener("keydown", e => { if (e.key === "/" && !/INPUT|SELECT|TEXTAREA/.test(document.activeElement.tagName)) { e.preventDefault(); (document.body.classList.contains("home") ? $("#hq") : $("#q")).focus(); } });
+window.addEventListener("hashchange", route);
+route();
+}
+</script></body></html>
