@@ -1,11 +1,11 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Passport Notes</title>
-<meta name="description" content="Search five countries – Japan, Italy, Türkiye, Georgia and Thailand – for places to go with kids, families or adults, prices in AED, tips, etiquette and hotels you can book.">
-<meta name="claude:search" content="A clean, searchable family travel guide for Japan, Italy, Türkiye, Georgia and Thailand. Visitors search countries on the home page, filter places for kids, families or adults with prices in AED, read tips and etiquette, and open bookable hotels. Includes a budget planner, comparison table, packing list and etiquette quiz; illustrated postcard scenes in teal, white and coral.">
+<title>Travel Guide</title>
+<meta name="description" content="Travel Guide: 16 countries with places for kids, families and adults, prices in AED, tips, etiquette and hotels you can book. A green check marks the countries I've visited myself.">
+<meta name="claude:search" content="Travel Guide – a clean, searchable family travel guide to 16 countries, with a green Been here check on the 11 the author has visited. Visitors search countries on the home page, filter places for kids, families or adults with prices in AED, read tips and etiquette, and open bookable hotels. Includes a budget planner, comparison table, packing list and etiquette quiz; illustrated postcard scenes in teal, white and coral.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,600..900&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,600..900&family=Figtree:wght@400;500;600;700&family=Caveat:wght@600;700&display=swap" rel="stylesheet">
 <style>
 /* VOICE: calm, helpful travel magazine – short tips, clear prices, lots of air.
    IDEA: a stack of postcards; every country is a postcard you step into.
@@ -171,7 +171,7 @@ td{padding:12px;border-bottom:1px solid var(--line);vertical-align:top}
 .seg button.on{background:var(--teal);color:#fff}
 input[type=range]{width:100%;accent-color:var(--coral);min-height:30px}
 .total{font:800 clamp(46px,7vw,76px)/1 Archivo;font-stretch:80%;color:var(--coralt);white-space:nowrap}
-.bars .r{display:grid;grid-template-columns:100px 1fr 80px;gap:12px;align-items:center;margin:9px 0;font-size:15px}
+.bars .r{display:grid;grid-template-columns:118px 1fr 80px;gap:12px;align-items:center;margin:9px 0;font-size:15px}
 .bar{height:12px;background:var(--soft);border-radius:99px;overflow:hidden}.bar i{display:block;height:100%;background:var(--coral);border-radius:99px}
 .q{font:800 clamp(24px,3vw,32px)/1.15 Archivo;font-stretch:80%;margin:8px 0 18px}
 .opts{display:grid;gap:10px}
@@ -185,26 +185,100 @@ input[type=range]{width:100%;accent-color:var(--coral);min-height:30px}
 .chk input:checked+span{text-decoration:line-through;color:var(--mute)}
 .pk{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),1fr));gap:24px}
 footer{background:var(--teal);color:#cfe6e8;margin-top:80px}
-footer .wrap{display:grid;grid-template-columns:2fr 1fr 1fr;gap:30px;padding-top:48px;padding-bottom:48px}
+footer .wrap{display:grid;grid-template-columns:1.6fr 1.5fr 1fr;gap:30px;padding-top:48px;padding-bottom:48px}
 footer a{color:#fff;display:block;padding:4px 0;text-decoration:none}footer a:hover{text-decoration:underline}
 footer .logo{color:#fff;margin-bottom:12px}
 footer small{display:block;margin-top:14px;opacity:.75}
 @media(max-width:700px){footer .wrap{grid-template-columns:1fr 1fr}footer .wrap>div:first-child{grid-column:1/-1}}
 @media(max-width:600px){table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:7.5em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7em;margin-inline-start:-7.5em;white-space:normal;font-weight:700;color:var(--mute)}.stack td:empty{display:none}.chero .box{padding:18px;bottom:16px}.bars .r{grid-template-columns:76px 1fr 64px}.stats b{font-size:14px}}
+
+/* ===== Travel Guide v3 ===== */
+.ok-badge{display:inline-flex;align-items:center;gap:5px;font-size:12px;font-weight:800;letter-spacing:.04em;text-transform:uppercase;padding:4px 11px 4px 7px;border-radius:999px;background:#1f9d63;color:#fff;white-space:nowrap;line-height:1.2}
+.ok-badge svg{width:15px;height:15px;flex:none}
+.cc .scene{position:relative}
+.cc .ok-badge{position:absolute;top:12px;left:12px;box-shadow:0 4px 14px rgba(0,0,0,.25)}
+.cc .scene>svg,.post .scene>svg,.hotel .scene>svg{transition:transform .6s ease}
+.cc:hover .scene>svg,.post:hover .scene>svg{transform:scale(1.06)}
+.cc{border-radius:22px}.cc h3{display:flex;align-items:center;gap:8px}
+.lm{position:absolute;bottom:10px;right:12px;font-size:12px;font-weight:600;color:#fff;background:rgba(10,30,36,.45);padding:3px 10px;border-radius:999px;-webkit-backdrop-filter:blur(4px);backdrop-filter:blur(4px)}
+.tick{display:inline-grid;place-items:center;width:24px;height:24px;border-radius:50%;background:#1f9d63;color:#fff;flex:none}.tick svg{width:15px;height:15px}
+/* hero slideshow */
+.hero2{position:relative;min-height:clamp(600px,90vh,800px);color:#fff;display:flex;align-items:flex-end;overflow:hidden;background:#0b2a33}
+.hero2 .slides{position:absolute;inset:0}
+.hero2 .slide{position:absolute;inset:0;opacity:0;transition:opacity 1.4s ease}
+.hero2 .slide.on{opacity:1}
+.hero2 .slide>svg{position:absolute;inset:0;width:100%;height:100%}
+.hero2 .slide.on>svg{animation:kb 7s ease-out both}
+@keyframes kb{from{transform:scale(1.1)}to{transform:scale(1)}}
+@media(prefers-reduced-motion:reduce){.hero2 .slide.on>svg{animation:none}}
+.hero2::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(6,24,30,.05) 0%,rgba(6,24,30,.3) 40%,rgba(6,24,30,.9) 100%);pointer-events:none}
+.hero2 .wrap{position:relative;z-index:2;width:100%;padding-top:150px;padding-bottom:clamp(30px,5vw,54px)}
+.hero2 h1{font-size:clamp(46px,7.6vw,96px);max-width:10.5em;text-shadow:0 2px 30px rgba(0,0,0,.3)}
+.hero2 h1 em{font-style:normal;color:var(--sun)}
+.hero2 .lead{font-size:clamp(17px,1.6vw,20px);color:#e4f1f1;max-width:36em;margin-top:16px}
+.kick{display:inline-flex;gap:8px;align-items:center;font-weight:800;font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:#fff;background:rgba(255,255,255,.16);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);padding:7px 14px;border-radius:999px;margin-bottom:18px}
+.cap{position:absolute;z-index:3;right:max(4vw,18px);top:22px;display:flex;align-items:center;gap:10px;background:rgba(255,255,255,.94);color:#13222a;padding:6px 7px 6px 16px;border-radius:999px;font-size:14px;font-weight:600;text-decoration:none;box-shadow:0 10px 30px rgba(0,0,0,.25);max-width:calc(100% - 36px)}
+.cap>span:first-child{padding-right:8px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.hfoot{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap;margin-top:30px;padding-top:22px;border-top:1px solid rgba(255,255,255,.18)}
+.hstats{display:flex;gap:clamp(20px,4vw,52px);flex-wrap:wrap}
+.hstats b{display:block;font:800 clamp(30px,3.6vw,44px)/1 Archivo;font-stretch:80%}
+.hstats span{font-size:13px;color:#cfe6e8;font-weight:600}
+.hstats .g b{color:#7be0ad}
+.dots{display:flex;gap:6px;flex-wrap:wrap;max-width:360px}
+.dots button{width:9px;height:9px;border-radius:99px;border:0;padding:0;background:rgba(255,255,255,.4);transition:width .3s,background .3s}
+.dots button.on{width:28px;background:#fff}
+.dots button.v{background:rgba(123,224,173,.6)}.dots button.v.on{background:#7be0ad}
+/* been-to carousel */
+.been-sec{background:linear-gradient(180deg,var(--soft),var(--bg));overflow:hidden}
+.car{display:grid;grid-auto-flow:column;grid-auto-columns:min(78%,290px);gap:26px;overflow-x:auto;scroll-snap-type:x mandatory;padding:14px 6px 26px;scrollbar-width:none;margin:0 -6px}
+.car::-webkit-scrollbar{display:none}
+.post{scroll-snap-align:start;background:#fff;color:#13222a;border-radius:6px;padding:10px 10px 16px;box-shadow:0 12px 32px rgba(16,40,46,.16);text-decoration:none;transition:transform .25s;position:relative;display:block}
+.post:nth-child(odd){transform:rotate(-1.6deg)}.post:nth-child(even){transform:rotate(1.4deg)}
+.post:hover{transform:rotate(0) translateY(-6px)}
+.post .scene{aspect-ratio:4/3;border-radius:3px}
+.post b{display:block;font:800 26px/1.05 Archivo;font-stretch:80%;margin:14px 4px 3px}
+.post small{display:block;color:#5c6e73;font-size:13.5px;margin:0 4px}
+.post .note{display:inline-block;margin:8px 4px 0;font:700 19px/1 Caveat,cursive;color:#c4391a}
+.stamp{position:absolute;top:-10px;right:-10px;width:74px;height:74px;border-radius:50%;border:3px double #1f9d63;color:#1f9d63;display:grid;place-content:center;text-align:center;font:800 12px/1.05 Archivo;font-stretch:85%;letter-spacing:.08em;text-transform:uppercase;transform:rotate(-14deg);background:rgba(255,255,255,.95);box-shadow:0 6px 16px rgba(0,0,0,.18);z-index:2}
+.stamp svg{width:24px;height:24px;display:block;margin:0 auto 1px}
+.carnav{display:flex;gap:8px}
+.carnav button{width:46px;height:46px;border-radius:50%;border:1.5px solid var(--line);background:var(--card);font-size:19px;font-weight:800;display:grid;place-items:center}
+.carnav button:hover{border-color:var(--tealt)}
+/* filters */
+.filters{display:flex;gap:10px 14px;flex-wrap:wrap;align-items:center;justify-content:space-between;margin-bottom:26px;padding:12px;border-radius:20px;background:var(--soft)}
+.filters .chip{background:var(--card)}.filters .chip.on{background:var(--teal)}
+.tog{display:inline-flex;align-items:center;gap:8px;min-height:40px;padding:0 16px 0 12px;border-radius:999px;border:1.5px solid #1f9d63;background:var(--card);color:light-dark(#17694a,#7be0ad);font-weight:700;font-size:15px}
+.tog svg{width:17px;height:17px}
+.tog.on{background:#1f9d63;color:#fff}
+/* country page extras */
+.chero{height:clamp(360px,58vh,560px)}
+.chero .box{border-radius:22px}
+.chero .box .stamp{top:-34px;right:-26px;width:92px;height:92px;font-size:14px}
+.chero .box .stamp svg{width:30px;height:30px}
+.exp{position:relative;max-width:860px;background-color:light-dark(#fffdf5,#16261f);background-image:repeating-linear-gradient(180deg,transparent 0 33px,light-dark(#dfe9f2,#234036) 33px 34px);border:1px solid var(--line);border-radius:6px;padding:30px clamp(20px,4vw,40px) 26px clamp(56px,8vw,84px);box-shadow:0 14px 40px rgba(16,40,46,.1)}
+.exp::before{content:"";position:absolute;left:clamp(40px,6vw,62px);top:0;bottom:0;width:2px;background:#ff8f8f;opacity:.55}
+.exp .tape{position:absolute;top:-13px;left:50%;width:120px;height:26px;transform:translateX(-50%) rotate(-3deg);background:rgba(255,209,102,.75)}
+.exp .hand{font:700 clamp(32px,4vw,42px)/1.05 Caveat,cursive;color:var(--tealt);margin:10px 0 4px}
+.exp p{font-size:18px;line-height:34px;margin:0}
+.exp .sig{font:700 24px/1 Caveat,cursive;color:var(--coralt);margin-top:10px;text-align:right}
+.exp .k{font-size:13px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--mute)}
+.cmp td:first-child a{font-weight:700;text-decoration:none;color:var(--ink);display:inline-flex;align-items:center;gap:8px}
+@media(min-width:601px){.cmp{min-width:1000px}}
+@media(max-width:600px){.chero .box .stamp{top:-30px;right:-6px;width:74px;height:74px;font-size:12px}.hfoot{display:block}.dots{margin-top:16px}.cap{top:14px;font-size:13px}.hero2 .wrap{padding-top:110px}}
 </style>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 </head><body>
 <header class="top"><div class="wrap">
-  <a class="logo" href="#home" aria-label="Passport Notes home"><svg viewBox="0 0 40 40" aria-hidden="true"><rect x="6" y="3" width="28" height="34" rx="5" fill="#0f4c5c"/><circle cx="20" cy="17" r="7" fill="none" stroke="#fff" stroke-width="2.4"/><path d="M13 17h14M20 10c3 4 3 10 0 14M20 10c-3 4-3 10 0 14" stroke="#fff" stroke-width="1.5" fill="none"/><rect x="12" y="28" width="16" height="3" rx="1.5" fill="#ff5a36"/></svg>Passport Notes</a>
+  <a class="logo" href="#home" aria-label="Travel Guide home"><svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="18" fill="#0f4c5c"/><circle cx="20" cy="20" r="13" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width="1.5"/><path d="M20 7 L24 20 L20 33 L16 20Z" fill="#fff"/><path d="M20 7 L24 20 H16Z" fill="#ff5a36"/><circle cx="20" cy="20" r="2.2" fill="#0f4c5c"/></svg><span>Travel<span style="color:var(--coralt)">Guide</span></span></a>
   <nav class="nav scroll" id="nav" aria-label="Main"></nav>
   <div class="srch" role="search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>
     <input id="q" type="search" placeholder="Search countries, places…" autocomplete="off" aria-label="Search the guide">
     <div class="res" id="res"></div></div>
 </div></header>
-<main id="app"><div class="wrap band"><h1>Passport Notes</h1><p>Loading the guide…</p></div></main>
+<main id="app"><div class="wrap band"><h1>Travel Guide</h1><p>Loading the guide…</p></div></main>
 <footer><div class="wrap">
-  <div><div class="logo">Passport Notes</div><p>A family travel guide to Japan, Italy, Türkiye, Georgia and Thailand – places for kids, families and adults, prices in AED, and hotels you can book.</p><small>Prices are typical estimates and change often. Always check the official website or the live price before you book. Made as an MYP Personal Project.</small></div>
-  <div id="fc"></div>
+  <div><div class="logo">Travel Guide</div><p>A family travel guide to 16 countries – places for kids, families and adults, prices in AED, and hotels you can book. The green check marks the 11 countries I've been to myself.</p><small>Prices are typical estimates and change often. Always check the official website or the live price before you book. Made as an MYP Personal Project.</small></div>
+  <div id="fc" style="display:grid;grid-template-columns:1fr 1fr;column-gap:18px;align-content:start"></div>
   <div><a href="#hotels">Hotels</a><a href="#budget">Budget planner</a><a href="#compare">Compare countries</a><a href="#packing">Packing list</a><a href="#phrases">Phrasebook</a><a href="#quiz">Etiquette quiz</a><a href="#about">About & sources</a></div>
 </div></footer>
 <script>/* Passport Notes – shared data for the book and the website.
@@ -736,9 +810,729 @@ COUNTRIES.forEach(c => {
   c.kids = m.kids; c.hotels = m.hotels;
 });
 
+/* ===== Travel Guide: extra countries, regions and "been here" ticks =====
+   been: true  -> shows the "Been here" check mark.
+   experience  -> your own story for that country (leave text "" to hide the box).
+   Prices are approximate 2026 estimates – check before you go. */
+
+Object.assign(RATES, { CHF: 4.4, JOD: 5.18, EGP: 0.075, USD: 3.6725, LKR: 0.0122, JMD: 0.023, MXN: 0.19, KES: 0.0284 });
+
+const REGION = { japan: "asia", italy: "europe", turkiye: "europe", georgia: "europe", thailand: "asia" };
+const LANDMARK = { japan: "Mount Fuji", italy: "The Colosseum, Rome", turkiye: "Istanbul at sunset", georgia: "Gergeti Trinity Church", thailand: "Railay, Krabi" };
+COUNTRIES.forEach(c => { c.area = REGION[c.id]; c.landmark = LANDMARK[c.id]; c.been = false; c.experience = { title: "", text: "" }; });
+/* Italy and Japan: my real stories are already in their "story" box (from my research log),
+   so the site shows those as "My experience". Add text below to replace them. */
+["italy", "japan"].forEach(id => COUNTRIES.find(c => c.id === id).been = true);
+
+const W = (...a) => a; /* who: kids, family, adults */
+
+COUNTRIES.push(
+{
+  id: "switzerland", name: "Switzerland", local: "Schweiz · Suisse · Svizzera", region: "Western Europe", area: "europe", been: true, landmark: "The Matterhorn, Zermatt",
+  tags: ["mountains", "nature", "cities"], tagline: "Snowy peaks, red mountain trains, lakes and the best chocolate",
+  capital: "Bern", currency: "Swiss franc", code: "CHF", language: "German, French, Italian, Romansh",
+  bestTime: "Jun – Sep (hiking), Dec – Mar (snow)", plugs: "Type J (C also fits) · 230 V", timeDiff: "−3 h from UAE (−2 h in summer)",
+  emergency: "112 · 117 police · 144 ambulance", water: "Tap and fountain water is excellent",
+  budget: { saver: 380, comfort: 600 }, hotel: { saver: 450, comfort: 900 },
+  intro: "Switzerland looks like a postcard everywhere you point your camera: glaciers, turquoise lakes, wooden chalets and trains that climb straight up mountains. It's expensive, but it's also one of the safest, cleanest and easiest countries to travel around as a family.",
+  places: [
+    { name: "Jungfraujoch – Top of Europe", city: "Bernese Oberland", cost: 230, costNote: "return from Interlaken, approx.", text: "A cog railway climbs through the Eiger to Europe's highest railway station at 3,454 m, with an ice palace and snow all year.", tip: "Check the live webcam before you buy – cloudy days mean no view.", who: W("kids", "family", "adults") },
+    { name: "Chapel Bridge", city: "Lucerne", cost: 0, text: "A 14th-century covered wooden bridge with painted panels, crossing a lake-blue river.", tip: "Walk it at sunset, then follow the old town walls.", who: W("kids", "family", "adults") },
+    { name: "Gornergrat & the Matterhorn", city: "Zermatt", cost: 110, costNote: "Gornergrat railway return, approx.", text: "A mountain train climbs to 3,089 m for the classic view of the Matterhorn and 29 other peaks.", tip: "Zermatt is car-free – arrive by train from Täsch.", who: W("family", "adults") },
+    { name: "Swiss Museum of Transport", city: "Lucerne", cost: 35, costNote: "adult, approx.", text: "Trains, planes, rockets and simulators – the most visited museum in Switzerland.", tip: "Perfect plan B for a rainy day.", who: W("kids", "family") },
+    { name: "Lindt Home of Chocolate", city: "Kilchberg, Zurich", cost: 17, costNote: "adult, approx.", text: "A chocolate museum with a 9-metre chocolate fountain and tastings.", tip: "Book a time slot online in school holidays.", who: W("kids", "family") },
+    { name: "Chillon Castle", city: "Montreux", cost: 15, costNote: "adult, approx.", text: "A fairy-tale castle on a rock in Lake Geneva, with dungeons and towers to explore.", tip: "Walk there along the lakeside path from Montreux.", who: W("kids", "family", "adults") },
+    { name: "Rhine Falls", city: "Schaffhausen", cost: 0, costNote: "free to view; boats extra", text: "Europe's most powerful waterfall – you can take a boat right up to the rock in the middle.", tip: "Go in June or July when the water is strongest.", who: W("kids", "family", "adults") }
+  ],
+  fun: ["Ride the GoldenPass or Glacier Express panoramic trains", "Eat fondue in a mountain hut", "Swim in Lake Zurich or Lake Lucerne in summer", "Go sledging at Grindelwald in winter", "Take a paddle steamer across Lake Lucerne", "Picnic with bread and cheese from Coop or Migros"],
+  food: [
+    { name: "Cheese fondue", text: "Melted cheese in a shared pot – dip bread on long forks." },
+    { name: "Raclette", text: "Melted cheese scraped onto potatoes and pickles." },
+    { name: "Rösti", text: "A crispy golden potato pancake." },
+    { name: "Swiss chocolate", text: "Try Lindt, Cailler and small local chocolatiers." },
+    { name: "Älplermagronen", text: "'Alpine macaroni' with potatoes, cheese and apple sauce." }
+  ],
+  dos: ["Be on time – trains leave to the second", "Say “Grüezi” (or “Bonjour”) when you enter a shop", "Recycle properly – bottles, paper and PET are separated", "Say hello to other hikers on mountain paths", "Keep quiet in the train's quiet zones"],
+  donts: ["Don't make loud noise on Sundays – it's a rest day", "Don't jaywalk – people wait for the green light", "Don't expect shops to be open on Sundays (except at stations)", "Don't leave rubbish in the mountains", "Don't tip big – service is included; rounding up is fine"],
+  avoid: [
+    { title: "Paying full price for every train", text: "If you travel a lot, a Swiss Travel Pass or Half Fare Card can save hundreds of francs." },
+    { title: "Going up a mountain on a cloudy day", text: "Summit trips are expensive. Check the live webcams first and keep a flexible day." },
+    { title: "Eating every meal in restaurants", text: "Supermarket picnics are normal in Switzerland and save a lot of money." }
+  ],
+  stay: [
+    { area: "Interlaken", city: "Bernese Oberland", why: "The base for Jungfraujoch, Grindelwald and lake boats.", type: "Hotel or hostel" },
+    { area: "Old Town", city: "Lucerne", why: "Walk to Chapel Bridge, the lake and the museums.", type: "Hotel" },
+    { area: "Zermatt village", city: "Zermatt", why: "Car-free streets with Matterhorn views.", type: "Chalet hotel" }
+  ],
+  hotels: [
+    { name: "Backpackers Villa Sonnenhof", city: "Interlaken", tier: "Budget", price: [350, 700], good: "Friendly hostel with family rooms and mountain views." },
+    { name: "Swiss Holiday Park", city: "Morschach", tier: "Family", price: [900, 1800], good: "Huge family resort with pools and play areas above Lake Lucerne." },
+    { name: "Hotel Schweizerhof Luzern", city: "Lucerne", tier: "Mid-range", price: [1500, 3000], good: "Classic lakefront hotel in the centre of Lucerne." },
+    { name: "Victoria-Jungfrau Grand Hotel & Spa", city: "Interlaken", tier: "Luxury", price: [2500, 5000], good: "A grand palace hotel facing the Jungfrau." }
+  ],
+  kids: ["Children under 6 travel free on trains; older kids can travel free with a parent using a Junior Travelcard (small yearly fee).", "Many mountain stations have playgrounds and short themed trails for kids.", "Pack layers – it can be 25 °C in the valley and snowing at the top."],
+  story: { kind: "Mistake to avoid", title: "Paying for a view of a cloud", text: "Mountain trips like Jungfraujoch cost a lot, and in bad weather you see nothing but white. Many visitors book a fixed date weeks ahead and lose the view.", lesson: "Keep one flexible day and check the webcams that morning." },
+  phrases: [
+    { en: "Hello (Swiss German)", local: "Grüezi", say: "GREW-et-see" },
+    { en: "Thank you", local: "Merci / Danke vielmal", say: "MAIR-see / DAHN-keh FEEL-mahl" },
+    { en: "Hello (French part)", local: "Bonjour", say: "bon-ZHOOR" },
+    { en: "How much is it?", local: "Wie viel kostet das?", say: "vee feel KOS-tet dass" },
+    { en: "Goodbye", local: "Uf Widerluege", say: "oof VEE-der-loo-eh-geh" },
+    { en: "Cheers!", local: "Proscht!", say: "prosht" }
+  ],
+  plan: [
+    { day: "Day 1 · Zurich", text: "Old town and lake walk → Lindt Home of Chocolate → evening on Lake Zurich." },
+    { day: "Day 2 · Lucerne", text: "Chapel Bridge → Swiss Museum of Transport → paddle steamer on the lake." },
+    { day: "Day 3 · Interlaken", text: "Train to Interlaken → Jungfraujoch (if clear) or Grindelwald First cliff walk." }
+  ],
+  checks: [],
+  links: [{ name: "MySwitzerland – official tourism", url: "https://www.myswitzerland.com" }, { name: "SBB Swiss trains", url: "https://www.sbb.ch/en" }, { name: "UK travel advice – Switzerland", url: "https://www.gov.uk/foreign-travel-advice/switzerland" }],
+  experience: { title: "", text: "" }
+},
+{
+  id: "jordan", name: "Jordan", local: "الأردن", region: "Middle East", area: "mideast", been: true, landmark: "The Treasury, Petra",
+  tags: ["history", "nature", "food"], tagline: "A rose-red city in the rocks, a desert like Mars and a sea you float on",
+  capital: "Amman", currency: "Jordanian dinar", code: "JOD", language: "Arabic",
+  bestTime: "Mar – May, Sep – Nov", plugs: "Types C, D, F, G, J · 230 V", timeDiff: "−1 h from UAE",
+  emergency: "911 for everything", water: "Drink bottled water",
+  budget: { saver: 180, comfort: 320 }, hotel: { saver: 200, comfort: 450 },
+  intro: "Jordan packs a lot into a small country and is a short flight from the UAE. You can walk through a canyon to the 2,000-year-old Treasury at Petra, sleep in a desert camp in Wadi Rum and float on the salty Dead Sea – all in one trip.",
+  places: [
+    { name: "Petra", city: "Wadi Musa", cost: 50, costNote: "1 day if you stay a night in Jordan; included in the Jordan Pass", text: "Walk through the narrow Siq to the Treasury, then on to tombs, a theatre and the Monastery – 800 steps up.", tip: "Arrive at 6:00 when it opens – the Siq is empty and cool.", who: W("family", "adults") },
+    { name: "Wadi Rum", city: "Aqaba region", cost: 5, costNote: "protected-area fee; jeep tours extra", text: "Red sand, giant rock arches and Bedouin camps – the desert where many 'Mars' films were shot.", tip: "Stay overnight – the stars are incredible.", who: W("kids", "family", "adults") },
+    { name: "Dead Sea", city: "Sweimeh", cost: 30, costNote: "resort or beach day pass, approx.", text: "The lowest place on Earth. The water is so salty you float without trying.", tip: "Don't shave that day, and keep the water out of your eyes!", who: W("kids", "family", "adults") },
+    { name: "Jerash", city: "Near Amman", cost: 10, text: "One of the best-preserved Roman cities outside Italy, with columns, theatres and a chariot track.", tip: "Go in the morning and bring a hat.", who: W("family", "adults") },
+    { name: "Amman Citadel", city: "Amman", cost: 3, text: "Roman and Umayyad ruins on a hill with the best view over the capital.", tip: "Then eat knafeh downtown at Habibah.", who: W("family", "adults") },
+    { name: "Aqaba Red Sea", city: "Aqaba", cost: 0, costNote: "free beaches; snorkel trips extra", text: "Coral reefs and colourful fish just off the beach.", tip: "Bring water shoes – some reefs are sharp.", who: W("kids", "family") }
+  ],
+  fun: ["Ride a jeep across Wadi Rum and watch sunset from a dune", "Float and cover yourself in Dead Sea mud", "See Petra by Night when the Siq is lit by candles", "Eat zarb – meat and rice cooked under the desert sand", "Snorkel in the Red Sea at Aqaba", "Hike the Siq Trail in Wadi Mujib (in summer, with a guide)"],
+  food: [
+    { name: "Mansaf", text: "The national dish: lamb on rice with a warm yoghurt sauce." },
+    { name: "Knafeh", text: "Hot cheese pastry soaked in syrup." },
+    { name: "Falafel & hummus", text: "Cheap, fresh and everywhere." },
+    { name: "Maqluba", text: "'Upside-down' rice, vegetables and chicken, flipped at the table." },
+    { name: "Zarb", text: "Bedouin barbecue cooked in a pit under the sand." }
+  ],
+  dos: ["Dress modestly – cover shoulders and knees", "Accept tea or coffee when it's offered – it's hospitality", "Use your right hand to eat and to pass things", "Say “marhaba” (hello) and “shukran” (thank you)", "Check if the Jordan Pass suits you before you fly"],
+  donts: ["Don't photograph people without asking", "Don't rush Petra in a few hours", "Don't drink tap water", "Don't climb on fragile ruins", "Don't show public affection"],
+  avoid: [
+    { title: "Petra as a day trip", text: "It's about 3 hours each way from Amman. Sleep in Wadi Musa and give Petra a full day." },
+    { title: "Dead Sea mistakes", text: "Don't swim face down or splash – salt in your eyes really hurts. Float on your back." },
+    { title: "Cold desert nights", text: "Wadi Rum gets cold after sunset, even when the day was hot. Bring a warm layer." }
+  ],
+  stay: [
+    { area: "Wadi Musa", city: "Petra", why: "Walk to the Petra gate before the crowds.", type: "Hotel" },
+    { area: "Desert camp", city: "Wadi Rum", why: "Sleep under the stars in a Bedouin tent or dome.", type: "Camp" },
+    { area: "Dead Sea resorts", city: "Sweimeh", why: "Private beaches with fresh-water showers.", type: "Resort" }
+  ],
+  hotels: [
+    { name: "Petra Moon Hotel", city: "Wadi Musa", tier: "Budget", price: [250, 450], good: "Simple, friendly and a few minutes from the Petra entrance." },
+    { name: "Mövenpick Resort Petra", city: "Wadi Musa", tier: "Mid-range", price: [700, 1300], good: "Right next to the Petra gate." },
+    { name: "Sun City Camp", city: "Wadi Rum", tier: "Family", price: [400, 900], good: "Famous 'Martian' bubble tents in the desert." },
+    { name: "Kempinski Hotel Ishtar Dead Sea", city: "Dead Sea", tier: "Luxury", price: [1200, 2500], good: "Big pools and a private Dead Sea beach." }
+  ],
+  kids: ["Petra involves a lot of walking in the sun – start early, bring water and plan rest stops.", "Floating in the Dead Sea is fun for older kids; keep dips short and faces dry.", "Jordanians are very welcoming to children – expect smiles and sweets."],
+  story: { kind: "Mistake to avoid", title: "Doing Petra in half a day", text: "Many visitors arrive at Petra late in the morning on a day trip, only see the Treasury in the midday heat and leave. They miss the Monastery and the quiet early light.", lesson: "Sleep nearby and walk in at opening time." },
+  phrases: [
+    { en: "Hello", local: "Marhaba", say: "MAR-ha-ba" },
+    { en: "Thank you", local: "Shukran", say: "SHOOK-ran" },
+    { en: "Please", local: "Min fadlak / fadlik", say: "min FAD-lak (to a man) / FAD-lik (to a woman)" },
+    { en: "How much?", local: "Bikam?", say: "BEE-kam" },
+    { en: "No, thank you", local: "La, shukran", say: "la SHOOK-ran" },
+    { en: "Let's go!", local: "Yalla!", say: "YAL-la" }
+  ],
+  plan: [
+    { day: "Day 1 · Amman", text: "Amman Citadel → Roman Theatre → Rainbow Street → knafeh for dessert." },
+    { day: "Day 2 · Petra", text: "Siq at 6:00 → Treasury → Royal Tombs → climb to the Monastery." },
+    { day: "Day 3 · Wadi Rum", text: "Jeep tour → sunset on a dune → zarb dinner and a night in a desert camp." }
+  ],
+  checks: [],
+  links: [{ name: "Visit Jordan – official tourism", url: "https://international.visitjordan.com" }, { name: "Jordan Pass", url: "https://www.jordanpass.jo" }, { name: "UK travel advice – Jordan", url: "https://www.gov.uk/foreign-travel-advice/jordan" }],
+  experience: { title: "", text: "" }
+},
+{
+  id: "egypt", name: "Egypt", local: "مصر", region: "North Africa", area: "mideast", been: true, landmark: "The Pyramids of Giza",
+  tags: ["history", "beaches", "budget"], tagline: "Pyramids, pharaohs, Nile sailboats and Red Sea reefs",
+  capital: "Cairo", currency: "Egyptian pound", code: "EGP", language: "Arabic",
+  bestTime: "Oct – Apr", plugs: "Types C, F · 220 V", timeDiff: "−2 h from UAE (−1 h in summer)",
+  emergency: "122 police · 123 ambulance · 126 tourist police", water: "Drink bottled water",
+  budget: { saver: 120, comfort: 250 }, hotel: { saver: 150, comfort: 400 },
+  intro: "Egypt is history on a giant scale: the last surviving wonder of the ancient world, temples carved for pharaohs and tombs still bright with paint after 3,000 years. Add a Nile sailboat and a Red Sea beach, and it's a trip you never forget.",
+  places: [
+    { name: "Pyramids of Giza & the Sphinx", city: "Giza", cost: 700, costNote: "site entry for foreign adults, approx.", text: "The Great Pyramid is 4,500 years old and was the tallest building on Earth for almost 4,000 years.", tip: "Go at opening time and agree any camel-ride price before you get on.", who: W("kids", "family", "adults") },
+    { name: "Grand Egyptian Museum", city: "Giza", cost: 1200, costNote: "foreign adult, approx.", text: "The world's biggest archaeology museum, with Tutankhamun's treasures all in one place.", tip: "Book online and give it at least half a day.", who: W("kids", "family", "adults") },
+    { name: "Karnak Temple", city: "Luxor", cost: 600, costNote: "approx.", text: "A forest of 134 giant columns in the Great Hypostyle Hall.", tip: "Visit early – Luxor is very hot by midday.", who: W("family", "adults") },
+    { name: "Valley of the Kings", city: "Luxor West Bank", cost: 750, costNote: "includes 3 tombs, approx.", text: "Painted tombs of the pharaohs cut deep into the desert hills.", tip: "Photos may need an extra ticket – check at the gate.", who: W("family", "adults") },
+    { name: "Felucca on the Nile", city: "Aswan or Luxor", cost: 300, costNote: "per boat per hour, approx. – agree first", text: "A slow sail in a traditional wooden boat at sunset.", tip: "Aswan's islands and granite rocks are the prettiest.", who: W("kids", "family", "adults") },
+    { name: "Red Sea snorkelling", city: "Hurghada or Sharm El Sheikh", cost: 1500, costNote: "boat trip, approx.", text: "Some of the most colourful coral reefs in the world.", tip: "Use reef-safe sunscreen and never stand on coral.", who: W("kids", "family", "adults") }
+  ],
+  fun: ["Watch the Pyramids light up at the Sound and Light show", "Bargain for souvenirs in Khan el-Khalili bazaar", "Take a sunrise hot-air balloon over Luxor", "Sail a felucca at sunset", "Snorkel with turtles in the Red Sea", "Visit Abu Simbel's giant statues of Ramses II"],
+  food: [
+    { name: "Koshari", text: "Rice, lentils, pasta, crispy onions and tomato sauce – Egypt's favourite cheap meal." },
+    { name: "Ta'ameya", text: "Egyptian falafel made from fava beans – bright green inside." },
+    { name: "Ful medames", text: "Slow-cooked fava beans, the classic breakfast." },
+    { name: "Feteer", text: "Flaky layered pastry, sweet or savoury." },
+    { name: "Om Ali", text: "Warm bread pudding with milk and nuts." }
+  ],
+  dos: ["Dress modestly, especially in mosques and old Cairo", "Agree the price before any ride or tour", "Carry small notes for tips – tipping (baksheesh) is expected", "Use Uber or Careem in Cairo", "Drink lots of water and wear a hat"],
+  donts: ["Don't drink tap water", "Don't climb on monuments", "Don't photograph police or military sites", "Don't accept 'free' gifts – they usually aren't", "Don't visit Luxor sites at midday in summer"],
+  avoid: [
+    { title: "Camel and horse rides at the Pyramids", text: "Agree the exact price, time and route first – and only pay at the end." },
+    { title: "'It's closed today' touts", text: "Someone may say a site is closed and offer another trip. Go to the official gate yourself." },
+    { title: "Too much sun", text: "Desert sites have little shade. Start at sunrise and rest in the afternoon." }
+  ],
+  stay: [
+    { area: "Giza", city: "Cairo", why: "Wake up with a view of the Pyramids.", type: "Hotel" },
+    { area: "Zamalek", city: "Cairo", why: "A calm, leafy island on the Nile with good cafés.", type: "Hotel" },
+    { area: "East Bank", city: "Luxor", why: "Walk to Luxor Temple and the Nile corniche.", type: "Hotel" }
+  ],
+  hotels: [
+    { name: "Pyramids View Inn", city: "Giza", tier: "Budget", price: [150, 300], good: "Small guesthouse with a rooftop facing the Pyramids." },
+    { name: "Steigenberger Aqua Magic", city: "Hurghada", tier: "Family", price: [600, 1200], good: "Red Sea resort with a big water park." },
+    { name: "Sofitel Winter Palace Luxor", city: "Luxor", tier: "Mid-range", price: [1000, 2000], good: "A historic palace hotel on the Nile." },
+    { name: "Marriott Mena House", city: "Giza", tier: "Luxury", price: [1200, 2500], good: "A famous hotel right below the Great Pyramid." }
+  ],
+  kids: ["Kids love the Grand Egyptian Museum – go early when it's quieter.", "Red Sea resorts have shallow beaches, pools and kids' clubs.", "Pack hats, sunscreen and rehydration salts."],
+  story: { kind: "Mistake to avoid", title: "The camel ride that cost triple", text: "A very common story at the Pyramids: a rider offers a 'cheap' photo on a camel, then asks for much more to let you get down.", lesson: "Agree price, time and route first, and pay at the end." },
+  phrases: [
+    { en: "Hello", local: "Ahlan", say: "AH-lan" },
+    { en: "Thank you", local: "Shukran", say: "SHOOK-ran" },
+    { en: "How much?", local: "Bikam?", say: "BEE-kam" },
+    { en: "No, thank you", local: "La, shukran", say: "la SHOOK-ran" },
+    { en: "Please", local: "Min fadlak", say: "min FAD-lak" },
+    { en: "God willing / maybe", local: "Inshallah", say: "in-SHAL-lah" }
+  ],
+  plan: [
+    { day: "Day 1 · Giza", text: "Pyramids at opening → Sphinx → afternoon at the Grand Egyptian Museum." },
+    { day: "Day 2 · Cairo", text: "Islamic Cairo and the Citadel → Khan el-Khalili bazaar → koshari dinner." },
+    { day: "Day 3 · Luxor", text: "Fly to Luxor → Karnak Temple → Luxor Temple lit up at night." }
+  ],
+  checks: [],
+  links: [{ name: "Experience Egypt – official tourism", url: "https://www.experienceegypt.eg" }, { name: "UK travel advice – Egypt", url: "https://www.gov.uk/foreign-travel-advice/egypt" }],
+  experience: { title: "", text: "" }
+},
+{
+  id: "usa", name: "USA", local: "United States", region: "North America", area: "americas", been: true, landmark: "New York City",
+  tags: ["cities", "nature", "food"], tagline: "Big cities, giant national parks and the world's best theme parks",
+  capital: "Washington, D.C.", currency: "US dollar", code: "USD", language: "English",
+  bestTime: "Apr – Jun, Sep – Oct (depends on the region)", plugs: "Types A, B · 120 V", timeDiff: "−8 h (New York) to −11 h (Los Angeles) from UAE",
+  emergency: "911 for everything", water: "Tap water is safe to drink",
+  budget: { saver: 450, comfort: 750 }, hotel: { saver: 600, comfort: 1200 },
+  intro: "The USA is huge – more like many countries in one. New York's skyline, Florida's theme parks, California's beaches and canyons so big they look painted. Distances are long, so pick one or two regions per trip.",
+  places: [
+    { name: "Statue of Liberty & Ellis Island", city: "New York", cost: 25, costNote: "ferry ticket, approx.", text: "Ferry across the harbour to Lady Liberty and the immigration museum.", tip: "Book crown or pedestal tickets months ahead – only on the official ferry site.", who: W("kids", "family", "adults") },
+    { name: "Central Park & Times Square", city: "New York", cost: 0, text: "Rowing boats, the zoo and playgrounds by day; giant screens by night.", tip: "Ignore costumed characters who ask for money for photos.", who: W("kids", "family", "adults") },
+    { name: "Walt Disney World", city: "Orlando", cost: 150, costNote: "1-day ticket, price varies by date", text: "Four huge theme parks, from Magic Kingdom to Star Wars: Galaxy's Edge.", tip: "Plan rides in the app and arrive at opening.", who: W("kids", "family") },
+    { name: "Grand Canyon", city: "Arizona", cost: 35, costNote: "per car, 7 days", text: "A canyon 1.8 km deep and 446 km long – you have to see it to believe it.", tip: "Watch sunset at Hopi Point on the South Rim.", who: W("family", "adults") },
+    { name: "Golden Gate Bridge", city: "San Francisco", cost: 0, text: "Walk or cycle across the famous red bridge.", tip: "Bring a jacket – San Francisco is often cold and foggy.", who: W("kids", "family", "adults") },
+    { name: "Smithsonian museums", city: "Washington, D.C.", cost: 0, text: "Free museums with space rockets, dinosaurs and the Hope Diamond.", tip: "The Air and Space Museum needs a free timed pass.", who: W("kids", "family", "adults") },
+    { name: "Universal Studios Hollywood", city: "Los Angeles", cost: 110, costNote: "from, price varies by date", text: "A working film studio with rides, including the Wizarding World of Harry Potter.", tip: "The Studio Tour is the highlight – do it early.", who: W("kids", "family", "adults") }
+  ],
+  fun: ["Eat a giant slice of New York pizza", "Ride the subway to Coney Island", "Watch an NBA or baseball game", "Do a road trip along California's Highway 1", "Become a Junior Ranger in a national park", "See a Broadway show"],
+  food: [
+    { name: "New York pizza", text: "Huge thin slices – fold them in half to eat." },
+    { name: "Burgers", text: "From In-N-Out in California to Shake Shack in New York." },
+    { name: "Texas BBQ", text: "Smoked brisket and ribs." },
+    { name: "Tacos", text: "Los Angeles has some of the best taco trucks in the world." },
+    { name: "Pancakes", text: "Big breakfast stacks with maple syrup." },
+    { name: "Bagels", text: "New York's chewy breakfast bread with cream cheese." }
+  ],
+  dos: ["Tip 15–20% in restaurants – it's part of the wage", "Check visa rules early (ESTA or visa) before booking", "Expect sales tax to be added at the till", "Carry ID", "Be friendly – small talk is normal"],
+  donts: ["Don't forget tax and tip when budgeting", "Don't jaywalk in big cities", "Don't hike in desert parks without lots of water", "Don't feed wildlife in national parks", "Don't underestimate distances – Los Angeles to New York is a 5-hour flight"],
+  avoid: [
+    { title: "Trying to see everything", text: "The USA is enormous. Pick one coast or region per trip." },
+    { title: "Theme park queues", text: "Arrive at opening and use the park apps and paid express passes for the busiest rides." },
+    { title: "Paying for photos in Times Square", text: "Costumed characters expect money after a photo. Just say no thanks." }
+  ],
+  stay: [
+    { area: "Midtown Manhattan", city: "New York", why: "Walk to Times Square, Central Park and Broadway.", type: "Hotel" },
+    { area: "Disney resort area", city: "Orlando", why: "Free buses to the parks.", type: "Family resort" },
+    { area: "Fisherman's Wharf", city: "San Francisco", why: "Sea lions, cable cars and the Bay.", type: "Hotel" }
+  ],
+  hotels: [
+    { name: "Pod Times Square", city: "New York", tier: "Budget", price: [500, 900], good: "Small, smart rooms a few blocks from Times Square." },
+    { name: "Disney's Art of Animation Resort", city: "Orlando", tier: "Family", price: [700, 1400], good: "Family suites themed on Disney films." },
+    { name: "Hotel Zephyr", city: "San Francisco", tier: "Mid-range", price: [700, 1200], good: "Fun nautical-themed hotel at Fisherman's Wharf." },
+    { name: "The Plaza", city: "New York", tier: "Luxury", price: [3000, 6000], good: "The famous hotel on the corner of Central Park." }
+  ],
+  kids: ["National parks run a free Junior Ranger programme with badges for kids.", "Restaurants almost always have kids' menus, crayons and high chairs.", "Car seats are required by law – rent them with your car."],
+  story: { kind: "Mistake to avoid", title: "The bill that was 30% bigger", text: "Prices in the USA usually don't include sales tax, and tips of 15–20% are expected in restaurants. Visitors who budget with menu prices run out of money fast.", lesson: "Add about 30% to restaurant prices when you plan." },
+  phrases: [
+    { en: "Toilet", local: "Restroom", say: "" },
+    { en: "The bill", local: "The check", say: "" },
+    { en: "Chips", local: "Fries", say: "" },
+    { en: "Crisps", local: "Chips", say: "" },
+    { en: "Lift", local: "Elevator", say: "" },
+    { en: "Petrol", local: "Gas", say: "" }
+  ],
+  plan: [
+    { day: "Day 1 · New York", text: "Statue of Liberty ferry → 9/11 Memorial → pizza → Times Square at night." },
+    { day: "Day 2 · New York", text: "Central Park and the zoo → Metropolitan Museum → Top of the Rock at sunset." },
+    { day: "Day 3 · New York", text: "Walk the Brooklyn Bridge → DUMBO → American Museum of Natural History." }
+  ],
+  checks: [],
+  links: [{ name: "Visit The USA – official tourism", url: "https://www.visittheusa.com" }, { name: "US National Park Service", url: "https://www.nps.gov" }, { name: "US visa information", url: "https://travel.state.gov" }],
+  experience: { title: "", text: "" }
+},
+{
+  id: "spain", name: "Spain", local: "España", region: "Southern Europe", area: "europe", been: true, landmark: "Sagrada Família, Barcelona",
+  tags: ["beaches", "food", "cities", "art"], tagline: "Gaudí's buildings, tapas, beaches and dinner at 9 pm",
+  capital: "Madrid", currency: "Euro", code: "EUR", language: "Spanish (plus Catalan, Basque and Galician)",
+  bestTime: "Apr – Jun, Sep – Oct", plugs: "Types C, F · 230 V", timeDiff: "−3 h from UAE (−2 h in summer)",
+  emergency: "112 for everything", water: "Tap water is safe in most cities",
+  budget: { saver: 230, comfort: 380 }, hotel: { saver: 300, comfort: 600 },
+  intro: "Spain is sunshine, football and food. Barcelona has Gaudí's wild buildings and a city beach, Madrid has world-class art and parks, and Andalusia has Moorish palaces and flamenco. Everything happens late – lunch at 2, dinner at 9.",
+  places: [
+    { name: "Sagrada Família", city: "Barcelona", cost: 26, costNote: "basic adult ticket, approx.", text: "Gaudí's giant basilica, under construction since 1882, with forest-like columns and rainbow windows.", tip: "Book a timed ticket weeks ahead and go in the morning light.", who: W("kids", "family", "adults") },
+    { name: "Park Güell", city: "Barcelona", cost: 18, text: "Gaudí's colourful mosaic park with the famous dragon and city views.", tip: "Tickets are timed – book online.", who: W("kids", "family", "adults") },
+    { name: "Alhambra", city: "Granada", cost: 19, costNote: "general ticket, approx.", text: "A Moorish palace of carved arches, fountains and gardens.", tip: "It often sells out – book as soon as your dates are fixed.", who: W("family", "adults") },
+    { name: "Prado Museum", city: "Madrid", cost: 15, costNote: "free for under-18s and in the last 2 hours", text: "One of the world's greatest art museums – Velázquez, Goya and El Greco.", tip: "Use the free last two hours each evening.", who: W("family", "adults") },
+    { name: "Plaza de España", city: "Seville", cost: 0, text: "A huge semicircular plaza with tiled alcoves for every Spanish province and a canal with rowing boats.", tip: "Rent a rowing boat and find your favourite tiled province.", who: W("kids", "family", "adults") },
+    { name: "Santiago Bernabéu tour", city: "Madrid", cost: 30, costNote: "approx.", text: "Tour Real Madrid's stadium, trophy room and pitch-side.", tip: "Book online on non-match days.", who: W("kids", "family", "adults") },
+    { name: "PortAventura World", city: "Salou", cost: 60, costNote: "1-day ticket, approx.", text: "A big theme park with record-breaking rollercoasters and a Ferrari Land.", tip: "Buy online for cheaper tickets.", who: W("kids", "family") }
+  ],
+  fun: ["Eat churros with thick hot chocolate", "Go to a tapas bar and share lots of small plates", "Watch a flamenco show in Seville", "Swim at Barceloneta beach", "Watch a La Liga football match", "Ride the cable car up Montjuïc"],
+  food: [
+    { name: "Paella", text: "Saffron rice with seafood or chicken – from Valencia." },
+    { name: "Tapas", text: "Small shared plates like patatas bravas and croquetas." },
+    { name: "Churros con chocolate", text: "Fried dough sticks dipped in thick hot chocolate." },
+    { name: "Tortilla española", text: "A thick potato omelette." },
+    { name: "Gazpacho", text: "Cold tomato soup – perfect in summer." }
+  ],
+  dos: ["Eat late – lunch around 14:00, dinner after 20:30", "Say “hola” when you enter shops", "Try the 'menú del día' – a cheap set lunch", "Book big sights weeks ahead", "Expect small shops to close in the afternoon"],
+  donts: ["Don't walk around cities in swimwear – Barcelona can fine you", "Don't keep your phone on café tables in busy areas", "Don't expect big tips – rounding up is fine", "Don't order paella at a tourist trap with photo menus", "Don't plan sightseeing at 15:00 in summer – it's very hot"],
+  avoid: [
+    { title: "Pickpockets on Las Ramblas", text: "Barcelona's busiest street and metro are known for pickpockets. Keep bags zipped and in front." },
+    { title: "Sold-out Alhambra", text: "Tickets go weeks ahead in season. Book on the official site only." },
+    { title: "Missing the menú del día", text: "A 3-course weekday lunch with a drink for a great price – much cheaper than dinner." }
+  ],
+  stay: [
+    { area: "Eixample", city: "Barcelona", why: "Gaudí buildings, wide streets and the metro.", type: "Hotel" },
+    { area: "Sol / Retiro", city: "Madrid", why: "Walk to the Prado and Retiro Park.", type: "Hotel" },
+    { area: "Santa Cruz", city: "Seville", why: "Old Jewish quarter next to the Cathedral and Alcázar.", type: "Boutique hotel" }
+  ],
+  hotels: [
+    { name: "Generator Barcelona", city: "Barcelona", tier: "Budget", price: [300, 600], good: "Modern hostel with private family rooms in Gràcia." },
+    { name: "PortAventura Hotel Caribe", city: "Salou", tier: "Family", price: [700, 1300], good: "Caribbean-style resort with park access." },
+    { name: "Room Mate Alicia", city: "Madrid", tier: "Mid-range", price: [600, 1000], good: "Bright design hotel near the Prado." },
+    { name: "Hotel Arts Barcelona", city: "Barcelona", tier: "Luxury", price: [1800, 3500], good: "Beachfront tower with sea views." }
+  ],
+  kids: ["Spanish kids stay up late, so restaurants welcome children in the evening.", "Children usually get free or reduced entry to museums – bring passports.", "Beaches use flags: green is safe, yellow careful, red no swimming."],
+  story: { kind: "Mistake to avoid", title: "Dinner at 6 pm", text: "Visitors who look for dinner at 18:00 find empty or closed restaurants, or tourist traps. Spanish dinner starts around 21:00.", lesson: "Have a late snack (merienda) and eat dinner when the locals do." },
+  phrases: [
+    { en: "Hello", local: "Hola", say: "OH-la" },
+    { en: "Thank you", local: "Gracias", say: "GRAH-thee-as" },
+    { en: "Please", local: "Por favor", say: "por fa-VOR" },
+    { en: "How much is it?", local: "¿Cuánto cuesta?", say: "KWAN-toh KWES-ta" },
+    { en: "The bill, please", local: "La cuenta, por favor", say: "la KWEN-ta por fa-VOR" },
+    { en: "Delicious!", local: "¡Qué rico!", say: "keh REE-koh" }
+  ],
+  plan: [
+    { day: "Day 1 · Barcelona", text: "Sagrada Família → Casa Batlló → sunset at Barceloneta beach." },
+    { day: "Day 2 · Barcelona", text: "Park Güell → Gothic Quarter → La Boqueria market → Magic Fountain show." },
+    { day: "Day 3 · Madrid", text: "Fast train (2 h 30) → Prado Museum → rowing boats in Retiro Park → churros." }
+  ],
+  checks: [],
+  links: [{ name: "Spain.info – official tourism", url: "https://www.spain.info" }, { name: "UK travel advice – Spain", url: "https://www.gov.uk/foreign-travel-advice/spain" }],
+  experience: { title: "", text: "" }
+},
+{
+  id: "srilanka", name: "Sri Lanka", local: "ශ්‍රී ලංකා", region: "South Asia", area: "asia", been: true, landmark: "Sigiriya & the hill-country train",
+  tags: ["nature", "beaches", "budget", "history"], tagline: "Tea hills, ancient rock fortresses, leopards and golden beaches",
+  capital: "Sri Jayawardenepura Kotte (Colombo is the main city)", currency: "Sri Lankan rupee", code: "LKR", language: "Sinhala, Tamil (English widely spoken)",
+  bestTime: "Dec – Apr (west & south), May – Sep (east)", plugs: "Types D, G, M · 230 V", timeDiff: "+1 h 30 min from UAE",
+  emergency: "119 police · 1990 ambulance", water: "Drink bottled or filtered water",
+  budget: { saver: 100, comfort: 200 }, hotel: { saver: 120, comfort: 350 },
+  intro: "Sri Lanka is small, but every few hours the scenery changes: ancient cities, misty tea plantations, jungle safaris and palm-lined beaches. The blue hill-country train is one of the most beautiful rides in the world, and the people are famously kind.",
+  places: [
+    { name: "Sigiriya Rock Fortress", city: "Sigiriya", cost: 35, costCur: "USD", costNote: "foreign adult, approx.", text: "A 5th-century palace on top of a 200 m rock, guarded by giant lion paws.", tip: "Climb at 7:00 before the heat and the crowds.", who: W("family", "adults") },
+    { name: "Kandy to Ella train", city: "Hill country", cost: 2000, costNote: "reserved seat, approx.", text: "A slow blue train through tea plantations, waterfalls and tunnels.", tip: "Reserved seats sell out – book early, sit on the right side.", who: W("kids", "family", "adults") },
+    { name: "Nine Arch Bridge", city: "Ella", cost: 0, text: "A stone viaduct in the jungle – wait for a train to cross.", tip: "Check local train times and arrive 20 minutes early.", who: W("kids", "family", "adults") },
+    { name: "Temple of the Tooth", city: "Kandy", cost: 2000, costNote: "foreign visitor, approx.", text: "The island's most sacred Buddhist temple, said to hold a tooth of the Buddha.", tip: "Wear white or modest clothes and go for the evening ceremony.", who: W("family", "adults") },
+    { name: "Yala National Park", city: "South-east coast", cost: 60, costCur: "USD", costNote: "jeep safari incl. fees, approx.", text: "One of the best places in the world to see leopards, plus elephants and crocodiles.", tip: "Morning safaris have the best chance of leopards.", who: W("kids", "family", "adults") },
+    { name: "Galle Fort", city: "Galle", cost: 0, text: "A walled colonial town by the sea with cafés, lighthouse and ramparts.", tip: "Walk the walls at sunset.", who: W("kids", "family", "adults") },
+    { name: "Whale watching", city: "Mirissa", cost: 50, costCur: "USD", costNote: "boat trip, approx.", text: "Blue whales and dolphins off the south coast.", tip: "Season is roughly December to April – go with a responsible operator.", who: W("family", "adults") }
+  ],
+  fun: ["Hike Little Adam's Peak at sunrise", "Pick tea and taste it fresh at a plantation", "Eat kottu roti while it's chopped on the grill", "Ride a tuk-tuk along the south coast", "Watch stilt fishermen near Koggala", "See elephants gather at Minneriya (Aug – Sep)"],
+  food: [
+    { name: "Rice and curry", text: "Rice with lots of small curries – dhal, coconut and vegetables." },
+    { name: "Kottu roti", text: "Chopped flatbread stir-fried with vegetables and egg." },
+    { name: "Hoppers", text: "Bowl-shaped crispy pancakes – try one with an egg inside." },
+    { name: "Coconut sambol", text: "Fresh coconut with chilli and lime." },
+    { name: "Ceylon tea", text: "Some of the world's best tea, grown in the hills." }
+  ],
+  dos: ["Take shoes and hats off at temples", "Wear modest or white clothes at temples", "Use your right hand to eat and give things", "Say “Ayubowan” with palms together", "Use the PickMe app or metered tuk-tuks"],
+  donts: ["Don't pose with your back to a Buddha statue for photos", "Don't point your feet at Buddha images", "Don't show Buddha tattoos – visitors have been refused entry", "Don't touch monks", "Don't swim at beaches with red flags or strong currents"],
+  avoid: [
+    { title: "Unreserved train seats in peak season", text: "The famous train gets packed. Book a reserved seat as early as you can." },
+    { title: "Planning too much", text: "Roads are slow and winding. 2–3 bases are better than moving every day." },
+    { title: "Forgetting the ETA", text: "Most visitors need an electronic travel authorisation before arriving – check the official site." }
+  ],
+  stay: [
+    { area: "Ella", city: "Hill country", why: "Walk to Nine Arch Bridge and Little Adam's Peak.", type: "Guesthouse or resort" },
+    { area: "Sigiriya / Dambulla", city: "Cultural Triangle", why: "Base for the rock fortress and cave temples.", type: "Jungle hotel" },
+    { area: "Galle Fort", city: "South coast", why: "Historic streets and beaches nearby.", type: "Boutique hotel" }
+  ],
+  hotels: [
+    { name: "Clock Inn Colombo", city: "Colombo", tier: "Budget", price: [100, 200], good: "Clean, central hostel with private rooms." },
+    { name: "Cinnamon Bentota Beach", city: "Bentota", tier: "Family", price: [500, 1000], good: "Beach resort with pools between the river and the sea." },
+    { name: "98 Acres Resort & Spa", city: "Ella", tier: "Mid-range", price: [700, 1300], good: "Chalets in a tea estate with views of Little Adam's Peak." },
+    { name: "Heritance Kandalama", city: "Dambulla", tier: "Mid-range", price: [600, 1200], good: "Famous jungle hotel by Geoffrey Bawa, near Sigiriya." }
+  ],
+  kids: ["Safaris in Yala or Minneriya are a highlight for kids – bring binoculars.", "Ask for “less spicy” – many curries can be made milder.", "Choose calm beaches in season; currents can be strong."],
+  story: { kind: "Mistake to avoid", title: "Standing on the train for 6 hours", text: "In peak season the Kandy–Ella train is packed, and travellers without reserved seats often stand the whole way.", lesson: "Reserve early, or travel a shorter section." },
+  phrases: [
+    { en: "Hello / long life", local: "Ayubowan", say: "ah-YOO-boh-wan" },
+    { en: "Thank you", local: "Sthuthi", say: "STOO-tee" },
+    { en: "How are you?", local: "Kohomada?", say: "KOH-ho-mah-da" },
+    { en: "How much?", local: "Meeka kiyada?", say: "MEE-kah KEE-ya-da" },
+    { en: "Okay", local: "Hari", say: "HA-ree" },
+    { en: "Hello (Tamil)", local: "Vanakkam", say: "va-NAK-kam" }
+  ],
+  plan: [
+    { day: "Day 1 · Sigiriya", text: "Climb Sigiriya at 7:00 → Dambulla cave temple → village lunch." },
+    { day: "Day 2 · Kandy", text: "Temple of the Tooth → botanical gardens → evening Kandyan dance show." },
+    { day: "Day 3 · Ella", text: "Train to Ella → Nine Arch Bridge → sunset at Little Adam's Peak." }
+  ],
+  checks: [],
+  links: [{ name: "Sri Lanka Travel – official tourism", url: "https://www.srilanka.travel" }, { name: "UK travel advice – Sri Lanka", url: "https://www.gov.uk/foreign-travel-advice/sri-lanka" }],
+  experience: { title: "", text: "" }
+},
+{
+  id: "jamaica", name: "Jamaica", local: "Jamaica", region: "Caribbean", area: "americas", been: true, landmark: "Negril coast",
+  tags: ["beaches", "nature", "food"], tagline: "Reggae, waterfalls you can climb and seven miles of white sand",
+  capital: "Kingston", currency: "Jamaican dollar (US dollars widely accepted)", code: "JMD", language: "English and Jamaican Patois",
+  bestTime: "Dec – Apr (dry season)", plugs: "Types A, B · 110 V", timeDiff: "−9 h from UAE",
+  emergency: "119 police · 110 ambulance & fire", water: "Treated in main areas; bottled is safer",
+  budget: { saver: 250, comfort: 450 }, hotel: { saver: 400, comfort: 900 },
+  intro: "Jamaica is the home of reggae, jerk chicken and some of the Caribbean's best beaches. You can climb a waterfall, swim in a glowing lagoon at night and watch the sunset from Negril's cliffs. Warm people, warm sea and a relaxed 'no problem' attitude.",
+  places: [
+    { name: "Dunn's River Falls", city: "Ocho Rios", cost: 25, costCur: "USD", costNote: "approx.", text: "Climb 180 m up a terraced waterfall, holding hands in a human chain.", tip: "Wear water shoes and go early, before cruise ships arrive.", who: W("kids", "family", "adults") },
+    { name: "Seven Mile Beach", city: "Negril", cost: 0, text: "A long white beach with calm turquoise water and sunset views.", tip: "Walk to the cliffs in the West End for sunset.", who: W("kids", "family", "adults") },
+    { name: "Luminous Lagoon", city: "Falmouth", cost: 30, costCur: "USD", costNote: "night boat trip, approx.", text: "Tiny glowing organisms make the water sparkle when you move.", tip: "Go on a dark night with little moonlight.", who: W("kids", "family", "adults") },
+    { name: "Bob Marley Museum", city: "Kingston", cost: 25, costCur: "USD", costNote: "approx.", text: "The reggae legend's home and studio, with guided tours.", tip: "Combine it with Devon House ice cream.", who: W("family", "adults") },
+    { name: "Blue Hole", city: "Ocho Rios", cost: 20, costCur: "USD", costNote: "approx.", text: "Turquoise pools and rope swings in the rainforest.", tip: "Go with a licensed guide.", who: W("family", "adults") },
+    { name: "Mystic Mountain", city: "Ocho Rios", cost: 90, costCur: "USD", costNote: "bobsled + chairlift, approx.", text: "A Jamaican bobsled ride through the rainforest – inspired by the famous Olympic team.", tip: "Book online for discounts.", who: W("kids", "family") }
+  ],
+  fun: ["Climb Dunn's River Falls in a human chain", "Raft down the Martha Brae river on bamboo", "Watch cliff divers at sunset in Negril", "Try jerk chicken at a roadside jerk centre", "Snorkel the reefs off Montego Bay", "Visit a Blue Mountains coffee farm"],
+  food: [
+    { name: "Jerk chicken", text: "Spicy, smoky chicken grilled over pimento wood." },
+    { name: "Ackee and saltfish", text: "The national dish – a buttery fruit cooked with salted fish." },
+    { name: "Beef patty", text: "Flaky golden pastry with spicy filling." },
+    { name: "Festival", text: "Sweet fried dumplings – perfect with jerk." },
+    { name: "Rice and peas", text: "Rice cooked with kidney beans and coconut milk." }
+  ],
+  dos: ["Greet people – “good morning” matters a lot", "Ask before taking photos of people", "Use licensed taxis (red PPV number plates)", "Wear water shoes at waterfalls", "Use plenty of reef-safe sunscreen"],
+  donts: ["Don't walk alone at night in unfamiliar areas", "Don't flash expensive jewellery or phones", "Don't swim where red flags are up", "Don't feel pressured by pushy vendors – a polite 'no thanks' is fine", "Don't stay only inside your resort"],
+  avoid: [
+    { title: "Unlicensed taxis", text: "Use JUTA or other licensed taxis with red PPV plates, and agree the fare first." },
+    { title: "Cruise-ship crowds", text: "Dunn's River gets very busy when ships dock. Go at opening." },
+    { title: "Never leaving the resort", text: "All-inclusives are easy, but you miss the real Jamaica. Book at least one guided day out." }
+  ],
+  stay: [
+    { area: "Seven Mile Beach", city: "Negril", why: "The best beach and sunsets.", type: "Resort" },
+    { area: "Ocho Rios", city: "North coast", why: "Close to the waterfalls and adventure parks.", type: "Resort" },
+    { area: "New Kingston", city: "Kingston", why: "Culture, museums and music.", type: "Hotel" }
+  ],
+  hotels: [
+    { name: "Altamont Court", city: "Kingston", tier: "Budget", price: [400, 700], good: "Simple, friendly hotel in New Kingston." },
+    { name: "Beaches Negril", city: "Negril", tier: "Family", price: [2000, 4000], good: "All-inclusive family resort with water park and kids' clubs." },
+    { name: "Rockhouse Hotel", city: "Negril", tier: "Mid-range", price: [700, 1400], good: "Cliff-top villas with sea ladders into the water." },
+    { name: "Jamaica Inn", city: "Ocho Rios", tier: "Luxury", price: [2000, 4000], good: "A classic hotel on a private cove." }
+  ],
+  kids: ["Kids can climb Dunn's River Falls with a guide – they love it.", "Family resorts like Beaches have kids' clubs and water parks.", "The sun is strong – hats, rash vests and shade."],
+  story: { kind: "Mistake to avoid", title: "The taxi with no price", text: "Visitors who jump into any car offering a ride often pay far more than they should.", lesson: "Use licensed red-plate taxis and agree the fare first." },
+  phrases: [
+    { en: "What's up?", local: "Wah gwaan?", say: "wah GWAHN" },
+    { en: "I'm fine", local: "Mi deh yah", say: "mee deh YAH" },
+    { en: "Everything is good", local: "Irie", say: "EYE-ree" },
+    { en: "Thanks / greeting", local: "Respect", say: "ree-SPEK" },
+    { en: "See you later", local: "Likkle more", say: "LIK-ul MOR" },
+    { en: "No problem", local: "Ya mon", say: "yah MON" }
+  ],
+  plan: [
+    { day: "Day 1 · Montego Bay", text: "Doctor's Cave Beach → jerk lunch → Luminous Lagoon at night." },
+    { day: "Day 2 · Ocho Rios", text: "Dunn's River Falls at opening → Blue Hole → Mystic Mountain bobsled." },
+    { day: "Day 3 · Negril", text: "Seven Mile Beach → snorkelling → sunset at the West End cliffs." }
+  ],
+  checks: [],
+  links: [{ name: "Visit Jamaica – official tourism", url: "https://www.visitjamaica.com" }, { name: "UK travel advice – Jamaica", url: "https://www.gov.uk/foreign-travel-advice/jamaica" }],
+  experience: { title: "", text: "" }
+},
+{
+  id: "mexico", name: "Mexico", local: "México", region: "North America", area: "americas", been: true, landmark: "Chichén Itzá",
+  tags: ["history", "beaches", "food", "budget"], tagline: "Maya pyramids, swimming in cenotes and the best tacos on Earth",
+  capital: "Mexico City", currency: "Mexican peso", code: "MXN", language: "Spanish",
+  bestTime: "Nov – Apr (dry season)", plugs: "Types A, B · 127 V", timeDiff: "−10 h from UAE (Mexico City)",
+  emergency: "911 for everything", water: "Drink bottled water",
+  budget: { saver: 180, comfort: 340 }, hotel: { saver: 200, comfort: 500 },
+  intro: "Mexico has ancient pyramids, colourful cities and the Caribbean beaches of the Yucatán. Swim in cenotes – crystal-clear underground pools – explore Maya ruins in the jungle and eat tacos for every meal. Mexico City alone has more museums than almost any city on Earth.",
+  places: [
+    { name: "Chichén Itzá", city: "Yucatán", cost: 650, costNote: "combined entry fees, approx.", text: "The Maya pyramid of El Castillo – one of the New Seven Wonders of the World.", tip: "Arrive at 8:00 opening; by noon it's hot and crowded.", who: W("kids", "family", "adults") },
+    { name: "Cenotes", city: "Near Tulum & Valladolid", cost: 250, costNote: "per cenote, approx.", text: "Natural sinkhole pools with clear water, roots and light beams.", tip: "Shower before swimming and don't use sunscreen – it harms the water.", who: W("kids", "family", "adults") },
+    { name: "Teotihuacan", city: "Near Mexico City", cost: 100, costNote: "approx.", text: "The giant Pyramids of the Sun and Moon along the Avenue of the Dead.", tip: "Try a sunrise hot-air balloon over the pyramids.", who: W("kids", "family", "adults") },
+    { name: "Tulum ruins", city: "Tulum", cost: 100, costNote: "approx.", text: "Maya ruins on a cliff above a turquoise beach.", tip: "Bring swimwear – there's a beach below the ruins.", who: W("family", "adults") },
+    { name: "Xcaret Park", city: "Playa del Carmen", cost: 130, costCur: "USD", costNote: "from, approx.", text: "An eco-park with underground rivers, animals and a huge evening show.", tip: "Stay for the night show – it's the highlight.", who: W("kids", "family") },
+    { name: "Frida Kahlo Museum", city: "Mexico City", cost: 320, costNote: "foreign adult, approx.", text: "The famous Blue House where the artist lived and painted.", tip: "Tickets are timed and sell out – book online.", who: W("family", "adults") }
+  ],
+  fun: ["Swim in a cenote", "Eat tacos al pastor from a street stand", "Ride a colourful trajinera boat in Xochimilco", "Watch lucha libre wrestling in Mexico City", "Snorkel with turtles in Akumal", "See Day of the Dead celebrations (early November)"],
+  food: [
+    { name: "Tacos al pastor", text: "Spit-roasted pork with pineapple on small corn tortillas." },
+    { name: "Guacamole", text: "Mashed avocado with lime, chilli and coriander." },
+    { name: "Elote", text: "Grilled corn with mayo, cheese and chilli." },
+    { name: "Churros", text: "Crispy sugary dough sticks." },
+    { name: "Tamales", text: "Corn dough steamed in a leaf with a filling." }
+  ],
+  dos: ["Say “buenos días” – greetings matter", "Tip around 10–15% in restaurants", "Use Uber or official taxis in cities", "Say “provecho” to people eating", "Take it easy on day 1 in Mexico City – it's 2,240 m high"],
+  donts: ["Don't drink tap water or ice from street stalls", "Don't wear sunscreen in cenotes", "Don't climb the pyramids where it's banned", "Don't flash valuables", "Don't accept 'free' tours at the airport – they're timeshare sales"],
+  avoid: [
+    { title: "Airport timeshare pitches", text: "At Cancún airport, people offer 'free' transport or tours. It's usually a sales trick – walk straight past." },
+    { title: "Seaweed season", text: "Sargassum seaweed can cover Caribbean beaches around May – October. Check before booking a beach trip." },
+    { title: "Altitude headaches", text: "Mexico City is high. Drink water and plan an easy first day." }
+  ],
+  stay: [
+    { area: "Roma / Condesa", city: "Mexico City", why: "Leafy, safe-feeling areas with parks and food.", type: "Boutique hotel" },
+    { area: "Hotel Zone", city: "Cancún", why: "Beach resorts on a long strip of sand.", type: "Resort" },
+    { area: "Playa del Carmen", city: "Riviera Maya", why: "Between Cancún and Tulum, near the parks and cenotes.", type: "Hotel" }
+  ],
+  hotels: [
+    { name: "Hostel Mundo Joven Catedral", city: "Mexico City", tier: "Budget", price: [120, 300], good: "Rooftop hostel next to the cathedral and Zócalo." },
+    { name: "Grand Fiesta Americana Coral Beach", city: "Cancún", tier: "Family", price: [1200, 2500], good: "Big beach resort with pools and a kids' club." },
+    { name: "Hotel Carlota", city: "Mexico City", tier: "Mid-range", price: [600, 1000], good: "Stylish design hotel with a courtyard pool." },
+    { name: "Hotel Xcaret Mexico", city: "Playa del Carmen", tier: "Luxury", price: [2500, 5000], good: "All-inclusive with entry to the Xcaret parks." }
+  ],
+  kids: ["Theme parks like Xcaret and Xel-Há are made for families.", "Cenotes with shallow areas and life jackets are great for kids.", "Ask for “sin chile” (no chilli) for little ones."],
+  story: { kind: "Mistake to avoid", title: "The 'free' airport tour", text: "Many visitors at Cancún airport accept a 'free' ride or tour, and end up in a long timeshare sales talk.", lesson: "Book your transfer in advance and walk past the stands." },
+  phrases: [
+    { en: "Good morning", local: "Buenos días", say: "BWEH-nos DEE-as" },
+    { en: "Thank you", local: "Gracias", say: "GRAH-see-as" },
+    { en: "Please", local: "Por favor", say: "por fa-VOR" },
+    { en: "How much is it?", local: "¿Cuánto cuesta?", say: "KWAN-toh KWES-ta" },
+    { en: "Enjoy your meal", local: "Provecho", say: "pro-VEH-cho" },
+    { en: "Cool!", local: "¡Qué padre!", say: "keh PAH-dreh" }
+  ],
+  plan: [
+    { day: "Day 1 · Mexico City", text: "Zócalo and Templo Mayor → Palacio de Bellas Artes → tacos al pastor." },
+    { day: "Day 2 · Teotihuacan", text: "Sunrise at the pyramids → Frida Kahlo Museum → Coyoacán market." },
+    { day: "Day 3 · Yucatán", text: "Fly to Cancún → Chichén Itzá → swim in a cenote near Valladolid." }
+  ],
+  checks: [],
+  links: [{ name: "Visit Mexico – official tourism", url: "https://www.visitmexico.com" }, { name: "UK travel advice – Mexico", url: "https://www.gov.uk/foreign-travel-advice/mexico" }],
+  experience: { title: "", text: "" }
+},
+{
+  id: "kenya", name: "Kenya", local: "Kenya", region: "East Africa", area: "mideast", been: true, landmark: "Maasai Mara at sunset",
+  tags: ["nature", "wildlife", "beaches"], tagline: "Lions, giraffes and the Great Migration on the African savanna",
+  capital: "Nairobi", currency: "Kenyan shilling", code: "KES", language: "English and Swahili",
+  bestTime: "Jul – Oct (Great Migration), Jan – Feb", plugs: "Type G · 240 V", timeDiff: "−1 h from UAE",
+  emergency: "999 or 112", water: "Drink bottled water",
+  budget: { saver: 220, comfort: 450 }, hotel: { saver: 300, comfort: 1200 },
+  intro: "Kenya is the classic safari country. In the Maasai Mara you can see lions, elephants, cheetahs and – from July to October – millions of wildebeest crossing the rivers. Nairobi has giraffes you can feed by hand, and the coast has white Indian Ocean beaches.",
+  places: [
+    { name: "Maasai Mara National Reserve", city: "Narok", cost: 200, costCur: "USD", costNote: "park fee per adult per day, peak season, approx.", text: "Open savanna full of the 'Big Five' and the Great Migration river crossings.", tip: "Book with a licensed operator; game drives at dawn and dusk are best.", who: W("kids", "family", "adults") },
+    { name: "Giraffe Centre", city: "Nairobi", cost: 1500, costNote: "non-resident adult, approx.", text: "Feed endangered Rothschild's giraffes from a raised platform.", tip: "Hold the pellet between your lips if you're brave!", who: W("kids", "family", "adults") },
+    { name: "Sheldrick Elephant Orphanage", city: "Nairobi", cost: 2000, costNote: "visit, approx. – book ahead", text: "Watch rescued baby elephants being fed and playing in the mud.", tip: "Visiting slots are limited – book online.", who: W("kids", "family") },
+    { name: "Amboseli National Park", city: "Southern Kenya", cost: 80, costCur: "USD", costNote: "park fee, approx.", text: "Big elephant herds with Mount Kilimanjaro behind them.", tip: "The mountain is clearest early in the morning.", who: W("family", "adults") },
+    { name: "Nairobi National Park", city: "Nairobi", cost: 80, costCur: "USD", costNote: "park fee, approx.", text: "Lions and rhinos with city skyscrapers in the background.", tip: "Great if you only have one free day.", who: W("kids", "family", "adults") },
+    { name: "Diani Beach", city: "South coast", cost: 0, text: "White sand, palm trees and warm Indian Ocean water.", tip: "Look out for colobus monkeys in the trees.", who: W("kids", "family", "adults") }
+  ],
+  fun: ["Do a sunrise hot-air balloon over the Mara", "Feed a giraffe in Nairobi", "Visit a Maasai village with a respectful guide", "See flamingos and rhinos at Lake Nakuru", "Snorkel at Watamu marine park", "Watch the Great Migration (Jul – Oct)"],
+  food: [
+    { name: "Nyama choma", text: "Grilled meat – Kenya's favourite celebration food." },
+    { name: "Ugali", text: "Thick maize porridge eaten with your hands." },
+    { name: "Chapati", text: "Soft, flaky flatbread." },
+    { name: "Sukuma wiki", text: "Spiced greens served with ugali." },
+    { name: "Mandazi", text: "Sweet fried dough – great with chai." }
+  ],
+  dos: ["Greet people with “Jambo” or “Habari”", "Ask before photographing people, especially Maasai", "Stay in the vehicle on game drives", "Tip your safari guide", "Check vaccination and malaria advice with a doctor"],
+  donts: ["Don't bring plastic bags – they are banned", "Don't feed wild animals", "Don't stand up or get out near animals unless your guide says so", "Don't book with unlicensed safari sellers", "Don't walk alone at night in cities"],
+  avoid: [
+    { title: "Plastic bags", text: "Kenya banned plastic bags, and they can be taken at the airport. Use fabric bags." },
+    { title: "Cheap unlicensed safaris", text: "Book with a registered operator with good reviews – your safety depends on the driver." },
+    { title: "Forgetting health checks", text: "Ask a doctor about malaria prevention and vaccines weeks before you travel." }
+  ],
+  stay: [
+    { area: "Maasai Mara camps", city: "Narok", why: "Wake up to animals outside your tent.", type: "Safari camp" },
+    { area: "Karen / Langata", city: "Nairobi", why: "Close to the Giraffe Centre and elephant orphanage.", type: "Hotel" },
+    { area: "Diani Beach", city: "South coast", why: "Relax by the sea after safari.", type: "Beach resort" }
+  ],
+  hotels: [
+    { name: "Wildebeest Eco Camp", city: "Nairobi", tier: "Budget", price: [200, 450], good: "Garden tents and rooms in leafy Karen." },
+    { name: "Swahili Beach Resort", city: "Diani", tier: "Family", price: [600, 1200], good: "Big pools on Diani's white beach." },
+    { name: "Mara Serena Safari Lodge", city: "Maasai Mara", tier: "Mid-range", price: [1500, 3000], good: "Lodge on a hill with views over the Mara River." },
+    { name: "Giraffe Manor", city: "Nairobi", tier: "Luxury", price: [4000, 8000], good: "Giraffes put their heads through the windows at breakfast." }
+  ],
+  kids: ["Many safari lodges have minimum ages for children – check before booking.", "Kids love the Giraffe Centre and elephant orphanage in Nairobi.", "Ask a doctor about vaccines and malaria tablets for children."],
+  story: { kind: "Mistake to avoid", title: "The plastic bag at the airport", text: "Kenya has one of the strictest plastic-bag bans in the world, and travellers have had bags taken at arrival.", lesson: "Pack with fabric or zip pouches instead." },
+  phrases: [
+    { en: "Hello", local: "Jambo", say: "JAHM-boh" },
+    { en: "Thank you", local: "Asante", say: "ah-SAHN-teh" },
+    { en: "No problem", local: "Hakuna matata", say: "ha-KOO-na ma-TA-ta" },
+    { en: "How much?", local: "Bei gani?", say: "bay GAH-nee" },
+    { en: "Welcome", local: "Karibu", say: "ka-REE-boo" },
+    { en: "Slowly", local: "Pole pole", say: "POH-leh POH-leh" }
+  ],
+  plan: [
+    { day: "Day 1 · Nairobi", text: "Elephant orphanage at 11:00 → Giraffe Centre → nyama choma dinner." },
+    { day: "Day 2 · Maasai Mara", text: "Fly or drive to the Mara → afternoon game drive → sundowner." },
+    { day: "Day 3 · Maasai Mara", text: "Dawn balloon or game drive → river crossings (in season) → Maasai village visit." }
+  ],
+  checks: [],
+  links: [{ name: "Magical Kenya – official tourism", url: "https://magicalkenya.com" }, { name: "Kenya Wildlife Service", url: "https://www.kws.go.ke" }, { name: "UK travel advice – Kenya", url: "https://www.gov.uk/foreign-travel-advice/kenya" }],
+  experience: { title: "", text: "" }
+},
+{
+  id: "france", name: "France", local: "France", region: "Western Europe", area: "europe", been: false, landmark: "The Eiffel Tower, Paris",
+  tags: ["cities", "art", "food"], tagline: "The Eiffel Tower, Disneyland, croissants and castles",
+  capital: "Paris", currency: "Euro", code: "EUR", language: "French",
+  bestTime: "Apr – Jun, Sep – Oct", plugs: "Types C, E · 230 V", timeDiff: "−3 h from UAE (−2 h in summer)",
+  emergency: "112 for everything", water: "Tap water is safe to drink",
+  budget: { saver: 280, comfort: 450 }, hotel: { saver: 400, comfort: 800 },
+  intro: "France is the most visited country in the world. Paris has the Eiffel Tower, the Louvre and Notre-Dame, there's Disneyland just outside the city, and the rest of the country has castles, lavender fields and Mediterranean beaches.",
+  places: [
+    { name: "Eiffel Tower", city: "Paris", cost: 35, costNote: "lift to the top, approx.", text: "Ride to the top of Paris' iron icon for views over the whole city.", tip: "Book online and watch it sparkle on the hour after dark.", who: W("kids", "family", "adults") },
+    { name: "Louvre Museum", city: "Paris", cost: 22, costNote: "adult; free for under-18s", text: "The world's biggest museum, home of the Mona Lisa.", tip: "Book a time slot; it's closed on Tuesdays.", who: W("family", "adults") },
+    { name: "Disneyland Paris", city: "Marne-la-Vallée", cost: 90, costNote: "1-day ticket, varies by date", text: "Two parks with Sleeping Beauty's castle and Marvel Avengers Campus.", tip: "Weekdays outside school holidays are much quieter.", who: W("kids", "family") },
+    { name: "Palace of Versailles", city: "Versailles", cost: 21, costNote: "palace ticket, approx.", text: "The Hall of Mirrors and huge royal gardens with fountain shows.", tip: "Closed on Mondays – go early.", who: W("family", "adults") },
+    { name: "Notre-Dame de Paris", city: "Paris", cost: 0, text: "The Gothic cathedral, beautifully restored and reopened after the 2019 fire.", tip: "Free entry – reserve a slot online to skip the queue.", who: W("family", "adults") },
+    { name: "Mont-Saint-Michel", city: "Normandy", cost: 13, costNote: "abbey, approx.", text: "An abbey on a rocky island that the tide surrounds.", tip: "Check the tide times for the most dramatic view.", who: W("kids", "family", "adults") }
+  ],
+  fun: ["Eat crêpes from a street stand", "Take a boat on the Seine at sunset", "Picnic under the Eiffel Tower", "Ride the carousel in Montmartre", "Climb the Arc de Triomphe", "Cycle the gardens of Versailles"],
+  food: [
+    { name: "Croissant", text: "Buttery and flaky – best from a local boulangerie." },
+    { name: "Crêpes", text: "Thin pancakes with Nutella, sugar or ham and cheese." },
+    { name: "Baguette", text: "The classic French bread." },
+    { name: "Macarons", text: "Colourful almond cookies." },
+    { name: "Croque-monsieur", text: "Toasted ham and cheese sandwich." }
+  ],
+  dos: ["Say “Bonjour” when entering shops", "Keep your voice low in restaurants", "Ask for the bill – waiters won't bring it until you do", "Book big museums online", "Validate metro tickets"],
+  donts: ["Don't call the waiter 'garçon'", "Don't expect shops open on Sunday everywhere", "Don't sign petitions from strangers near sights", "Don't visit the Louvre on Tuesday – it's closed", "Don't rush meals"],
+  avoid: [
+    { title: "Petition and ring scams", text: "Around the Eiffel Tower, people ask you to sign a petition or 'find' a gold ring. Walk away." },
+    { title: "Pickpockets on the metro", text: "Line 1 and busy stations are hotspots. Keep phones away near doors." },
+    { title: "Museum closing days", text: "The Louvre closes on Tuesdays and Versailles on Mondays – plan around them." }
+  ],
+  stay: [
+    { area: "Saint-Germain / Latin Quarter", city: "Paris", why: "Central, walkable and full of cafés.", type: "Hotel" },
+    { area: "Le Marais", city: "Paris", why: "Historic streets, shops and falafel.", type: "Boutique hotel" },
+    { area: "Val d'Europe", city: "Near Disneyland", why: "Close to the parks and cheaper.", type: "Family hotel" }
+  ],
+  hotels: [
+    { name: "Generator Paris", city: "Paris", tier: "Budget", price: [350, 700], good: "Modern hostel with a rooftop and private rooms." },
+    { name: "Disney Hotel New York – The Art of Marvel", city: "Disneyland Paris", tier: "Family", price: [1500, 3000], good: "Marvel-themed hotel a short walk from the parks." },
+    { name: "Pullman Paris Tour Eiffel", city: "Paris", tier: "Mid-range", price: [1000, 1800], good: "Rooms with Eiffel Tower views." },
+    { name: "Le Meurice", city: "Paris", tier: "Luxury", price: [4000, 8000], good: "A palace hotel facing the Tuileries Garden." }
+  ],
+  kids: ["Under-18s get free entry to the Louvre and most national museums.", "Jardin d'Acclimatation is a classic Paris park for small kids.", "Pushchairs are hard on the metro – a carrier is easier."],
+  story: { kind: "Mistake to avoid", title: "Arriving at a closed museum", text: "Each big museum in Paris has a weekly closing day, and many visitors only find out at the door.", lesson: "Check opening days on the official site before you plan." },
+  phrases: [
+    { en: "Hello", local: "Bonjour", say: "bon-ZHOOR" },
+    { en: "Thank you", local: "Merci", say: "mair-SEE" },
+    { en: "Please", local: "S'il vous plaît", say: "seel voo PLAY" },
+    { en: "How much is it?", local: "Combien ça coûte ?", say: "kom-BYAN sa KOOT" },
+    { en: "The bill, please", local: "L'addition, s'il vous plaît", say: "la-dee-SYON seel voo PLAY" },
+    { en: "Excuse me", local: "Excusez-moi", say: "ex-kew-ZAY mwah" }
+  ],
+  plan: [
+    { day: "Day 1 · Paris", text: "Eiffel Tower → Seine boat → Trocadéro at night." },
+    { day: "Day 2 · Paris", text: "Louvre → Tuileries → Notre-Dame → Montmartre at sunset." },
+    { day: "Day 3 · Day trip", text: "Disneyland Paris, or Versailles palace and gardens." }
+  ],
+  checks: [],
+  links: [{ name: "France.fr – official tourism", url: "https://www.france.fr" }, { name: "UK travel advice – France", url: "https://www.gov.uk/foreign-travel-advice/france" }],
+  experience: { title: "", text: "" }
+},
+{
+  id: "greece", name: "Greece", local: "Ελλάδα", region: "Southern Europe", area: "europe", been: false, landmark: "Oia, Santorini",
+  tags: ["history", "beaches", "food"], tagline: "White villages, blue domes, ancient temples and islands everywhere",
+  capital: "Athens", currency: "Euro", code: "EUR", language: "Greek",
+  bestTime: "May – Jun, Sep – Oct", plugs: "Types C, F · 230 V", timeDiff: "−2 h from UAE (−1 h in summer)",
+  emergency: "112 for everything", water: "Tap fine in Athens; bottled on islands",
+  budget: { saver: 220, comfort: 380 }, hotel: { saver: 300, comfort: 650 },
+  intro: "Greece is where ancient history meets island holidays. Climb to the Acropolis in Athens, then catch a ferry to white villages with blue domes, clear water and amazing food. There are over 200 inhabited islands to choose from.",
+  places: [
+    { name: "Acropolis & Parthenon", city: "Athens", cost: 30, costNote: "summer adult price, approx.", text: "The 2,400-year-old temple on a rock above Athens.", tip: "Go at 8:00 opening – it's very hot later.", who: W("kids", "family", "adults") },
+    { name: "Oia sunset", city: "Santorini", cost: 0, text: "White houses and blue domes on the cliffs, with famous sunsets.", tip: "Find a spot an hour early, or watch from Imerovigli instead.", who: W("family", "adults") },
+    { name: "Acropolis Museum", city: "Athens", cost: 20, costNote: "approx.", text: "Modern museum with a glass floor over ancient ruins.", tip: "The top floor faces the Parthenon.", who: W("kids", "family", "adults") },
+    { name: "Meteora", city: "Kalambaka", cost: 5, costNote: "per monastery, approx.", text: "Monasteries built on top of giant rock pillars.", tip: "Women need a skirt (provided); shoulders covered for all.", who: W("family", "adults") },
+    { name: "Knossos Palace", city: "Crete", cost: 20, costNote: "approx.", text: "The palace of the Minoans and the myth of the Minotaur.", tip: "A guide brings the stories alive for kids.", who: W("kids", "family", "adults") },
+    { name: "Navagio Beach viewpoint", city: "Zakynthos", cost: 0, text: "The famous 'Shipwreck Beach' seen from the cliffs.", tip: "Check if boats can land – access changes after rockfalls.", who: W("family", "adults") }
+  ],
+  fun: ["Island-hop by ferry", "Swim at Santorini's Red Beach", "Eat gyros wrapped in pita", "Watch the changing of the guard in Athens", "Snorkel in clear Aegean water", "Learn the Greek alphabet on the signs"],
+  food: [
+    { name: "Gyros", text: "Meat in pita with tzatziki, tomato and chips." },
+    { name: "Greek salad", text: "Tomato, cucumber, olives and a big slab of feta." },
+    { name: "Moussaka", text: "Baked layers of aubergine, meat and creamy sauce." },
+    { name: "Spanakopita", text: "Spinach and feta pie." },
+    { name: "Loukoumades", text: "Honey doughnut balls." }
+  ],
+  dos: ["Cover shoulders and knees in churches and monasteries", "Say “Yia sas” (hello)", "Book ferries early in summer", "Put toilet paper in the bin, not the toilet", "Eat late, like the locals"],
+  donts: ["Don't do the open-palm 'moutza' gesture – it's an insult", "Don't climb on ancient ruins", "Don't flush paper – old pipes block easily", "Don't book a flight the same day as a ferry", "Don't visit the Acropolis at midday in summer"],
+  avoid: [
+    { title: "Midday heat at ancient sites", text: "There's no shade at the Acropolis. Go at opening or late afternoon." },
+    { title: "Cruise crowds in Oia", text: "When cruise ships are in, Oia is packed. Stay elsewhere and visit early morning." },
+    { title: "Ferry delays", text: "Wind can delay ferries. Leave a buffer day before your flight home." }
+  ],
+  stay: [
+    { area: "Plaka", city: "Athens", why: "Old streets right below the Acropolis.", type: "Hotel" },
+    { area: "Fira / Imerovigli", city: "Santorini", why: "Caldera views without Oia prices.", type: "Cave hotel" },
+    { area: "Chania old town", city: "Crete", why: "Venetian harbour and great beaches nearby.", type: "Boutique hotel" }
+  ],
+  hotels: [
+    { name: "City Circus Athens", city: "Athens", tier: "Budget", price: [200, 450], good: "Colourful hostel with family rooms near Monastiraki." },
+    { name: "Electra Palace Athens", city: "Athens", tier: "Mid-range", price: [700, 1300], good: "Rooftop pool with Acropolis views." },
+    { name: "Ikos Olivia", city: "Halkidiki", tier: "Family", price: [2000, 4000], good: "All-inclusive family beach resort." },
+    { name: "Canaves Oia", city: "Santorini", tier: "Luxury", price: [3000, 6000], good: "Cave suites on the caldera cliffs." }
+  ],
+  kids: ["Children usually get free or reduced entry to ancient sites – bring passports.", "Many Greek beaches are shallow and calm – great for little ones.", "Greek families eat late, so kids are welcome in tavernas at night."],
+  story: { kind: "Mistake to avoid", title: "The ferry and the flight", text: "Strong winds can delay or cancel island ferries, and travellers who booked their flight home the same day miss it.", lesson: "Get back to Athens a day before you fly." },
+  phrases: [
+    { en: "Hello", local: "Yia sas", say: "YAH-sas" },
+    { en: "Thank you", local: "Efharistó", say: "ef-har-ee-STOH" },
+    { en: "Please", local: "Parakaló", say: "pa-ra-ka-LOH" },
+    { en: "Good morning", local: "Kaliméra", say: "ka-lee-MEH-ra" },
+    { en: "How much?", local: "Póso káni?", say: "POH-so KAH-nee" },
+    { en: "Cheers!", local: "Yamas!", say: "YAH-mas" }
+  ],
+  plan: [
+    { day: "Day 1 · Athens", text: "Acropolis at 8:00 → Acropolis Museum → dinner in Plaka." },
+    { day: "Day 2 · Santorini", text: "Ferry or flight → Fira to Oia cliff walk → sunset." },
+    { day: "Day 3 · Santorini", text: "Red Beach and Akrotiri ruins → boat trip to the hot springs." }
+  ],
+  checks: [],
+  links: [{ name: "Visit Greece – official tourism", url: "https://www.visitgreece.gr" }, { name: "UK travel advice – Greece", url: "https://www.gov.uk/foreign-travel-advice/greece" }],
+  experience: { title: "", text: "" }
+}
+);
+
+/* every place needs a 'who' list */
+COUNTRIES.forEach(c => c.places.forEach(p => { if (!p.who) p.who = ["family", "adults"]; }));
+
+Object.assign(EXTRAS, {
+  switzerland: ["Warm layers for the mountains", "Sunglasses for the snow", "Refillable bottle for fountains", "Type J adapter"],
+  jordan: ["Hat and scarf for desert sun", "Good walking shoes for Petra", "Warm layer for Wadi Rum nights", "Old swimwear for Dead Sea mud"],
+  egypt: ["Sunhat and sunglasses", "Small notes for tips", "Modest clothes for mosques", "Reef-safe sunscreen for the Red Sea"],
+  usa: ["US plug adapter (Type A)", "Credit card for deposits", "Layers – cities can be cold", "Visa or ESTA confirmation"],
+  spain: ["Sun cream and hat", "Anti-theft bag for Barcelona", "Sandals for the beach", "Printed Alhambra ticket QR"],
+  srilanka: ["Light long clothes for temples", "Insect repellent", "Rain jacket", "ETA approval printout"],
+  jamaica: ["Water shoes for waterfalls", "Reef-safe sunscreen", "US dollars in small notes", "Insect repellent"],
+  mexico: ["Biodegradable sunscreen for parks", "Water shoes for cenotes", "Light jacket for Mexico City evenings", "Stomach medicine"],
+  kenya: ["Binoculars", "Neutral-coloured safari clothes", "Fabric bags (no plastic!)", "Malaria tablets if advised"],
+  france: ["Comfy walking shoes", "Museum tickets on your phone", "Light rain jacket", "Small crossbody bag"],
+  greece: ["Reef shoes for pebbly beaches", "Sunhat", "Seasickness tablets for ferries", "Modest outfit for monasteries"]
+});
+
+QUIZ.push(
+  { q: "In the Dead Sea, what is the best way to float?", a: ["Face down, swimming hard", "On your back, keeping water out of your eyes", "Diving in head first"], c: 1, why: "The salty water stings your eyes badly – lie back and relax." },
+  { q: "How much should you usually tip in a US restaurant?", a: ["Nothing", "About 5%", "About 15–20%"], c: 2, why: "Tips are a big part of waiters' pay in the USA." },
+  { q: "What time do people usually eat dinner in Spain?", a: ["17:30", "Around 21:00", "Midnight only"], c: 1, why: "Spanish dinner starts late – restaurants fill up after 21:00." },
+  { q: "In Sri Lanka, how should you NOT take a photo with a Buddha statue?", a: ["With your back to it", "From far away", "Without flash"], c: 0, why: "Turning your back on a Buddha image for a selfie is seen as disrespectful." },
+  { q: "What should you NOT bring to Kenya?", a: ["Binoculars", "Plastic bags", "Sunscreen"], c: 1, why: "Kenya banned plastic bags – use fabric bags instead." }
+);
+
 /* Illustrated postcard scenes for each country (used in place of photos).
    scene(id, uid) returns an SVG string 800x500 that fills its box. */
-function scene(id, uid) {
+function scene1(id, uid) {
   const u = id + (uid || "");
   const grad = (gid, a, b, x2, y2) => `<linearGradient id="${u}${gid}" x1="0" y1="0" x2="${x2 || 0}" y2="${y2 === undefined ? 1 : y2}"><stop offset="0" stop-color="${a}"/><stop offset="1" stop-color="${b}"/></linearGradient>`;
   const f = gid => `url(#${u}${gid})`;
@@ -823,11 +1617,157 @@ function scene(id, uid) {
   }
   return s;
 }
+
+/* Scenes for the extra countries */
+function scene2(id, uid) {
+  const u = id + (uid || "");
+  const grad = (gid, a, b) => `<linearGradient id="${u}${gid}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${a}"/><stop offset="1" stop-color="${b}"/></linearGradient>`;
+  const f = gid => `url(#${u}${gid})`;
+  const wrap = (defs, body) => `<svg viewBox="0 0 800 500" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Illustration of ${id}"><defs>${defs}</defs>${body}</svg>`;
+  const palm = (x, y, k, flip) => { let fr = ""; for (let i = 0; i < 7; i++) { const a = (-160 + i * 25) * Math.PI / 180; fr += `<path d="M0 0 Q${55 * Math.cos(a)} ${55 * Math.sin(a) - 30} ${110 * Math.cos(a)} ${110 * Math.sin(a) + 15}" stroke="#1f6b3a" stroke-width="13" fill="none" stroke-linecap="round"/>`; } return `<g transform="translate(${x} ${y}) scale(${flip ? -k : k} ${k})"><path d="M0 0 Q-20 120 10 230" stroke="#7a5230" stroke-width="14" fill="none"/>${fr}</g>`; };
+  const camel = (x, y, k, c) => `<g transform="translate(${x} ${y}) scale(${k})" fill="${c}"><ellipse cx="0" cy="0" rx="42" ry="20"/><circle cx="-12" cy="-16" r="16"/><circle cx="14" cy="-14" r="13"/><path d="M36 -6 Q58 -26 56 -52 L68 -54 Q72 -20 46 8Z"/><ellipse cx="66" cy="-54" rx="12" ry="7"/><rect x="-32" y="10" width="7" height="44"/><rect x="-18" y="12" width="7" height="42"/><rect x="18" y="12" width="7" height="42"/><rect x="30" y="10" width="7" height="44"/></g>`;
+  if (id === "switzerland") {
+    let trees = ""; for (let i = 0; i < 12; i++) { const x = 20 + i * 68, h = 60 + (i * 23) % 40; trees += `<path d="M${x} ${430 - h} L${x + 20} 432 H${x - 20}Z" fill="#1f4d3a"/>`; }
+    return wrap(grad("sky", "#7fc4ef", "#e6f5ff") + grad("mt", "#5d6f8a", "#36465e") + grad("gr", "#6fbf5e", "#3f8a44"),
+      `<rect width="800" height="500" fill="${f("sky")}"/>
+      <path d="M0 330 L120 230 L220 290 L300 220 L380 300 V500 H0Z" fill="#8aa0bd"/>
+      <path d="M330 380 L470 60 L500 92 L520 150 L640 300 L760 380Z" fill="${f("mt")}"/>
+      <path d="M470 60 L500 92 L520 150 L500 140 L486 162 L466 136 L446 160 L432 140Z" fill="#fff"/>
+      <path d="M470 60 L520 150 L640 300 L560 300Z" fill="#000" opacity=".14"/>
+      <path d="M0 400 Q200 330 420 370 T800 350 V500 H0Z" fill="${f("gr")}"/>${trees}
+      <g transform="translate(120 330)"><rect x="0" y="30" width="110" height="60" fill="#a86a3c"/><path d="M-14 34 L55 -12 L124 34Z" fill="#6b3f22"/><rect x="18" y="48" width="20" height="18" fill="#fff4d6"/><rect x="70" y="48" width="20" height="18" fill="#fff4d6"/><rect x="44" y="62" width="18" height="28" fill="#5b3520"/></g>
+      <path d="M0 460 Q400 430 800 455" stroke="#5b4636" stroke-width="5" fill="none"/>
+      <g transform="translate(470 414)"><rect x="0" y="0" width="90" height="34" rx="8" fill="#d7263d"/><rect x="96" y="0" width="80" height="34" rx="8" fill="#d7263d"/><rect x="10" y="7" width="70" height="12" rx="3" fill="#cfe8ff"/><rect x="104" y="7" width="64" height="12" rx="3" fill="#cfe8ff"/><circle cx="20" cy="38" r="6" fill="#222"/><circle cx="70" cy="38" r="6" fill="#222"/><circle cx="116" cy="38" r="6" fill="#222"/><circle cx="160" cy="38" r="6" fill="#222"/></g>`);
+  }
+  if (id === "jordan") {
+    let cols = ""; [0, 1, 2, 3, 4, 5].forEach(i => cols += `<rect x="${296 + i * 40}" y="250" width="16" height="120" fill="#c7704f"/>`);
+    let cols2 = ""; [0, 1, 2, 3].forEach(i => cols2 += `<rect x="${338 + i * 34}" y="130" width="12" height="80" fill="#c7704f"/>`);
+    return wrap(grad("sky", "#f8b26a", "#ffe6c4") + grad("rock", "#b65a3d", "#7c3424"),
+      `<rect width="800" height="500" fill="${f("sky")}"/>
+      <path d="M0 0 H260 Q230 200 250 500 H0Z" fill="${f("rock")}"/><path d="M800 0 H560 Q590 220 560 500 H800Z" fill="${f("rock")}"/>
+      <path d="M60 0 Q90 200 40 500 M700 0 Q680 250 740 500" stroke="#6b2b1c" stroke-width="6" fill="none" opacity=".5"/>
+      <rect x="270" y="100" width="270" height="300" fill="#e5946d"/>
+      <path d="M280 250 L408 196 L536 250Z" fill="#d47c58"/>${cols}
+      <rect x="290" y="236" width="236" height="16" fill="#d47c58"/><rect x="390" y="300" width="36" height="70" fill="#5a2418"/>
+      <path d="M300 130 L340 104 L380 130Z M440 130 L480 104 L520 130Z" fill="#d47c58"/><rect x="380" y="110" width="56" height="100" rx="26" fill="#d47c58"/>${cols2}
+      <path d="M0 400 Q400 380 800 410 V500 H0Z" fill="#e7b48a"/>
+      ${camel(640, 410, 1, "#7a4a2b")}`);
+  }
+  if (id === "egypt") {
+    return wrap(grad("sky", "#ffb45c", "#fff0cf") + grad("sand", "#f2c27b", "#d99a4e") + grad("pyr", "#e7b264", "#b8803e"),
+      `<rect width="800" height="500" fill="${f("sky")}"/>
+      <circle cx="610" cy="140" r="64" fill="#ff7a3d" opacity=".85"/>
+      <path d="M140 400 L330 140 L520 400Z" fill="${f("pyr")}"/><path d="M330 140 L520 400 L420 400Z" fill="#000" opacity=".15"/>
+      <path d="M440 400 L580 210 L720 400Z" fill="${f("pyr")}"/><path d="M580 210 L720 400 L640 400Z" fill="#000" opacity=".15"/>
+      <path d="M30 400 L110 300 L190 400Z" fill="${f("pyr")}"/>
+      <path d="M0 390 Q300 360 800 395 V500 H0Z" fill="${f("sand")}"/>
+      <path d="M0 470 Q400 440 800 470" stroke="#2d8ab8" stroke-width="14" fill="none" opacity=".8"/>
+      ${camel(300, 410, .9, "#6b3f22")}${palm(700, 250, .9)}${palm(90, 280, .7, true)}`);
+  }
+  if (id === "usa") {
+    let bldg = "", win = "";
+    [[20, 70, 180], [95, 60, 240], [160, 50, 150], [215, 70, 290], [290, 45, 200], [340, 60, 330], [405, 55, 220], [465, 70, 270], [540, 60, 180], [605, 80, 250], [690, 50, 160], [745, 60, 210]].forEach(([x, w, h], i) => {
+      bldg += `<rect x="${x}" y="${400 - h}" width="${w}" height="${h}" fill="${i % 2 ? "#24324f" : "#2f3f63"}"/>`;
+      for (let r = 0; r < h / 30 - 1; r++) for (let c = 0; c < w / 20 - 1; c++) if ((r + c + i) % 3) win += `<rect x="${x + 8 + c * 20}" y="${400 - h + 14 + r * 30}" width="8" height="12" fill="#ffd166" opacity=".75"/>`;
+    });
+    return wrap(grad("sky", "#2b2d6e", "#ff8f6b") + grad("w", "#1d4e7a", "#0d2d4a"),
+      `<rect width="800" height="500" fill="${f("sky")}"/>
+      <circle cx="400" cy="380" r="110" fill="#ffb36b" opacity=".6"/>
+      <path d="M370 0 V0" />${bldg}${win}
+      <path d="M357 70 L365 40 L373 70Z" fill="#2f3f63"/>
+      <rect y="400" width="800" height="100" fill="${f("w")}"/>
+      <g transform="translate(130 300)" fill="#3f9e8f"><rect x="-26" y="70" width="52" height="40"/><path d="M-14 70 L-10 -10 H10 L14 70Z"/><circle cx="0" cy="-22" r="12"/><path d="M-12 -32 L-18 -46 M-6 -34 L-6 -50 M0 -34 L4 -52 M6 -34 L14 -48 M12 -30 L22 -40" stroke="#3f9e8f" stroke-width="4"/><path d="M8 -10 L22 -66" stroke="#3f9e8f" stroke-width="8"/><path d="M16 -70 Q22 -88 30 -70Z" fill="#ffd166"/></g>
+      <path d="M0 430 H800" stroke="#ffb36b" stroke-width="3" stroke-dasharray="40 50" opacity=".5"/>`);
+  }
+  if (id === "spain") {
+    const spire = (x, h, w) => `<path d="M${x - w} 420 V${420 - h * .55} Q${x - w} ${420 - h} ${x} ${420 - h - 30} Q${x + w} ${420 - h} ${x + w} ${420 - h * .55} V420Z" fill="#c99a6b"/><circle cx="${x}" cy="${420 - h - 34}" r="${w * .5}" fill="#ff5a36"/>` + [1, 2, 3, 4].map(k => `<rect x="${x - 3}" y="${420 - h * .2 * k}" width="6" height="12" fill="#7a5230"/>`).join("");
+    return wrap(grad("sky", "#ffc06b", "#fff2d8"),
+      `<rect width="800" height="500" fill="${f("sky")}"/>
+      <circle cx="160" cy="130" r="66" fill="#ff5a36" opacity=".85"/>
+      ${spire(330, 260, 26)}${spire(400, 300, 30)}${spire(470, 260, 26)}${spire(270, 200, 22)}${spire(530, 200, 22)}
+      <rect x="230" y="330" width="340" height="90" fill="#b88758"/><path d="M380 420 V370 Q400 340 420 370 V420Z" fill="#5b3520"/>
+      <path d="M0 420 H800 V500 H0Z" fill="#3a6e8f"/>
+      ${palm(90, 260, .9)}${palm(720, 260, .9, true)}
+      <path d="M0 450 Q100 440 200 450 T400 450 T600 450 T800 450" stroke="#ffd166" stroke-width="3" fill="none" opacity=".6"/>`);
+  }
+  if (id === "srilanka") {
+    let jungle = ""; for (let i = 0; i < 16; i++) jungle += `<circle cx="${i * 55}" cy="${330 + (i * 17) % 30}" r="${40 + (i * 13) % 25}" fill="${i % 2 ? "#2e7d4f" : "#256b42"}"/>`;
+    let arches = ""; for (let i = 0; i < 7; i++) arches += `<path d="M${120 + i * 80} 470 V420 Q${160 + i * 80} 384 ${200 + i * 80} 420 V470Z" fill="#256b42"/>`;
+    return wrap(grad("sky", "#ffd28a", "#e8f6f0") + grad("rock", "#a8644a", "#6e3b2c"),
+      `<rect width="800" height="500" fill="${f("sky")}"/>
+      <circle cx="620" cy="110" r="52" fill="#fff3c2"/>
+      <path d="M300 330 Q290 160 360 130 H470 Q520 160 510 330Z" fill="${f("rock")}"/>
+      <rect x="352" y="118" width="124" height="16" rx="6" fill="#2e7d4f"/>
+      ${jungle}
+      <rect x="80" y="380" width="640" height="40" fill="#b98b62"/>${arches}
+      <g transform="translate(250 346)"><rect x="0" y="0" width="100" height="34" rx="6" fill="#1f5fa8"/><rect x="106" y="0" width="100" height="34" rx="6" fill="#1f5fa8"/><rect x="212" y="0" width="80" height="34" rx="10" fill="#c8302e"/><rect x="8" y="8" width="84" height="10" fill="#cfe8ff"/><rect x="114" y="8" width="84" height="10" fill="#cfe8ff"/><rect x="0" y="22" width="292" height="4" fill="#ffd166"/></g>
+      <path d="M0 480 H800 V500 H0Z" fill="#1d4f34"/>`);
+  }
+  if (id === "jamaica") {
+    return wrap(grad("sky", "#ff9a6b", "#ffe3b0") + grad("sea", "#1fc3c9", "#0a7c8f"),
+      `<rect width="800" height="500" fill="${f("sky")}"/>
+      <circle cx="420" cy="300" r="90" fill="#ffd166"/>
+      <rect y="300" width="800" height="200" fill="${f("sea")}"/>
+      <path d="M340 320 H500 M370 340 H470 M390 360 H450" stroke="#ffe3b0" stroke-width="4" opacity=".7"/>
+      <path d="M0 420 Q250 380 520 430 T800 440 V500 H0Z" fill="#f6dcaa"/>
+      ${palm(110, 200, 1.1)}${palm(200, 250, .8, true)}${palm(720, 230, 1)}
+      <g transform="translate(560 440)"><path d="M0 0 L60 -10 L64 6 L4 16Z" fill="#06a77d"/><path d="M0 0 L60 -10 L62 -2 L2 8Z" fill="#ffd166"/><path d="M4 16 L64 6" stroke="#111" stroke-width="3"/></g>`);
+  }
+  if (id === "mexico") {
+    let steps = ""; for (let i = 0; i < 8; i++) steps += `<rect x="${220 + i * 22}" y="${400 - (i + 1) * 30}" width="${360 - i * 44}" height="30" fill="${i % 2 ? "#c9a46b" : "#b8935a"}"/>`;
+    const cactus = (x, k) => `<g transform="translate(${x} 420) scale(${k})" fill="#2f7d4a"><rect x="-12" y="-120" width="24" height="120" rx="12"/><path d="M-12 -60 H-34 V-96" stroke="#2f7d4a" stroke-width="18" fill="none" stroke-linecap="round"/><path d="M12 -50 H32 V-84" stroke="#2f7d4a" stroke-width="18" fill="none" stroke-linecap="round"/></g>`;
+    return wrap(grad("sky", "#3fb5c9", "#fff0c2") + grad("gr", "#5fa44e", "#3d7a36"),
+      `<rect width="800" height="500" fill="${f("sky")}"/>
+      <circle cx="640" cy="110" r="56" fill="#ffd166"/>
+      <path d="M0 360 Q200 330 400 350 T800 340 V500 H0Z" fill="#2f6e3a"/>
+      ${steps}
+      <rect x="364" y="120" width="72" height="40" fill="#a37f4a"/><rect x="380" y="132" width="16" height="28" fill="#4a3520"/><rect x="404" y="132" width="16" height="28" fill="#4a3520"/>
+      <path d="M392 400 V160 H408 V400Z" fill="#a37f4a" opacity=".8"/>
+      <path d="M0 410 Q400 390 800 420 V500 H0Z" fill="${f("gr")}"/>
+      ${cactus(110, 1)}${cactus(700, .8)}`);
+  }
+  if (id === "kenya") {
+    return wrap(grad("sky", "#ff7a3d", "#ffd28a") + grad("gr", "#c59a4a", "#8a6a2a"),
+      `<rect width="800" height="500" fill="${f("sky")}"/>
+      <circle cx="400" cy="330" r="130" fill="#ffe09a" opacity=".9"/>
+      <path d="M0 360 Q400 330 800 360 V500 H0Z" fill="${f("gr")}"/>
+      <g fill="#2b1d14"><path d="M520 360 Q530 280 560 220" stroke="#2b1d14" stroke-width="12" fill="none"/><ellipse cx="560" cy="210" rx="140" ry="22"/><ellipse cx="610" cy="192" rx="80" ry="14"/>
+      <g transform="translate(230 260)"><ellipse cx="0" cy="40" rx="44" ry="24"/><path d="M28 30 L70 -90 L84 -86 L44 40Z"/><ellipse cx="82" cy="-94" rx="18" ry="9"/><path d="M76 -102 l-2 -12 M84 -102 l2 -12" stroke="#2b1d14" stroke-width="4"/><rect x="-34" y="52" width="8" height="70"/><rect x="-16" y="56" width="8" height="66"/><rect x="14" y="56" width="8" height="66"/><rect x="30" y="52" width="8" height="70"/><path d="M-42 34 Q-58 50 -54 70" stroke="#2b1d14" stroke-width="4" fill="none"/></g>
+      <path d="M90 140 q10 -8 20 0 q10 -8 20 0 M170 110 q8 -6 16 0 q8 -6 16 0" stroke="#2b1d14" stroke-width="3" fill="none"/></g>
+      <path d="M0 440 Q400 420 800 445 V500 H0Z" fill="#6e5320"/>`);
+  }
+  if (id === "france") {
+    return wrap(grad("sky", "#9bc7f0", "#ffe1e6") + grad("gr", "#7cbf6a", "#4f8f45"),
+      `<rect width="800" height="500" fill="${f("sky")}"/>
+      <circle cx="160" cy="120" r="50" fill="#fff4d6"/>
+      <g fill="#4a4a5a"><path d="M400 40 L414 150 L450 260 L500 400 H450 Q400 320 350 400 H300 L350 260 L386 150Z"/></g>
+      <rect x="360" y="250" width="80" height="12" fill="#3a3a48"/><rect x="380" y="146" width="40" height="8" fill="#3a3a48"/>
+      <path d="M396 40 H404 V20 H396Z" fill="#4a4a5a"/>
+      <g stroke="#fff" stroke-width="1.4" opacity=".25"><path d="M386 160 L440 250 M414 160 L360 250 M350 270 L450 390 M450 270 L350 390"/></g>
+      <path d="M0 400 Q400 370 800 400 V500 H0Z" fill="${f("gr")}"/>
+      <path d="M0 450 Q400 425 800 455" stroke="#5aa3c9" stroke-width="18" fill="none"/>
+      ${[100, 180, 620, 700].map(x => `<circle cx="${x}" cy="390" r="34" fill="#3d7a36"/>`).join("")}`);
+  }
+  if (id === "greece") {
+    let houses = "";
+    [[60, 300, 120, 80], [190, 270, 100, 110], [300, 320, 140, 70], [460, 290, 110, 100], [580, 310, 160, 80], [120, 380, 160, 70], [320, 390, 150, 60], [500, 395, 200, 60]].forEach(([x, y, w, h]) => houses += `<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="#fff"/><rect x="${x + w * .3}" y="${y + h * .35}" width="14" height="20" fill="#1f5fa8"/>`);
+    return wrap(grad("sky", "#ff9e7a", "#ffe8c7") + grad("sea", "#2a7fc2", "#164f86"),
+      `<rect width="800" height="500" fill="${f("sky")}"/>
+      <circle cx="660" cy="200" r="60" fill="#ff6a3d" opacity=".8"/>
+      <rect y="240" width="800" height="260" fill="${f("sea")}"/>
+      <path d="M0 300 Q200 250 400 280 Q600 260 800 300 V500 H0Z" fill="#c98b5e"/>
+      ${houses}
+      <g><rect x="232" y="232" width="20" height="40" fill="#fff"/><path d="M220 276 Q242 220 264 276Z" fill="#1f5fa8"/><path d="M190 272 Q240 210 290 272Z" fill="#1f5fa8"/><rect x="236" y="216" width="4" height="22" fill="#fff"/></g>
+      <g><path d="M440 292 Q470 240 500 292Z" fill="#1f5fa8"/><rect x="468" y="232" width="4" height="16" fill="#fff"/></g>`);
+  }
+  return "";
+}
+function scene(id, uid) { return scene1(id, uid) || scene2(id, uid); }
 </script>
 <script>
 {
 const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)], app = $("#app");
-const SYM = { JPY: "¥", EUR: "€", TRY: "₺", GEL: "₾", THB: "฿" };
+const SYM = { JPY: "¥", EUR: "€", TRY: "₺", GEL: "₾", THB: "฿", CHF: "CHF ", JOD: "JD ", EGP: "E£", USD: "$", LKR: "Rs ", JMD: "J$", MXN: "MX$", KES: "KSh " };
 const aed = (n, cur) => Math.round(n * RATES[cur]);
 const fmt = n => n.toLocaleString("en");
 const byId = id => COUNTRIES.find(c => c.id === id);
@@ -840,7 +1780,15 @@ const WHO = { all: "Everyone", kids: "Kids", family: "Families", adults: "Teens 
 const badge = w => `<span class="badge b-${w}">${WHO[w]}</span>`;
 const NAV = [["home", "Destinations"], ["hotels", "Hotels"], ["budget", "Budget"], ["compare", "Compare"], ["packing", "Packing"], ["quiz", "Quiz"], ["about", "About"]];
 $("#nav").innerHTML = NAV.map(([id, n]) => `<a href="#${id}" data-v="${id}">${n}</a>`).join("");
-$("#fc").innerHTML = COUNTRIES.map(c => `<a href="#${c.id}">${c.name}</a>`).join("");
+$("#fc").innerHTML = COUNTRIES.map(c => `<a href="#${c.id}">${c.name}${c.been ? " ✓" : ""}</a>`).join("");
+const CHECK = `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>`;
+const beenBadge = c => c.been ? `<span class="ok-badge" title="I've been here – personal experience">${CHECK}Been here</span>` : "";
+const tick = c => c.been ? `<span class="tick" title="I've been here">${CHECK}</span>` : "";
+const STAMP = `<span class="stamp" aria-label="I've been here">${CHECK}Been<br>here</span>`;
+const VISITED = COUNTRIES.filter(c => c.been), OTHERS = COUNTRIES.filter(c => !c.been);
+const AREAS = { all: "All regions", europe: "Europe", mideast: "Middle East & Africa", asia: "Asia", americas: "Americas" };
+const myStory = c => c.experience && c.experience.text ? { ...c.experience, kind: "My experience" } : c.been && /I made|I noticed/.test(c.story.kind) ? c.story : null;
+let area = "all", onlyBeen = false, slide = 0, timer = null;
 const ALL = COUNTRIES.flatMap(c => c.places.map(p => ({ ...p, c })));
 const HOTELS = COUNTRIES.flatMap(c => c.hotels.map(h => ({ ...h, c })));
 let who = store.get("pn-who", "all"), pending = null;
@@ -852,7 +1800,7 @@ const priceHTML = (p, c) => {
   if (!p.cost) return `<div class="price"><b style="color:var(--ok)">Free</b></div>`;
   return `<div class="price"><b>${aed(p.cost, cur)} AED</b><small>${SYM[cur]}${fmt(p.cost)}${p.costNote ? " · " + p.costNote : ""}</small></div>`;
 };
-const placeCard = (p, showCountry) => `<article class="place"><div class="top2"><div><h3>${p.name}</h3><div class="loc">${p.city}${showCountry ? ", " + p.c.name : ""}</div></div>${priceHTML(p, p.c)}</div>
+const placeCard = (p, showCountry) => `<article class="place"><div class="top2"><div><h3>${p.name}</h3><div class="loc">${p.city}${showCountry ? ", " + p.c.name + (p.c.been ? " ✓" : "") : ""}</div></div>${priceHTML(p, p.c)}</div>
   <div class="tags">${p.who.map(badge).join("")}</div><p style="margin:0">${p.text}</p><div class="tip"><b>Tip:</b> ${p.tip}</div>
   <div class="acts">${showCountry ? `<a class="btn sm" href="#${p.c.id}">See ${p.c.name}</a>` : ""}<a class="btn sm line" href="${maps(p.name + " " + p.city + " " + p.c.name)}" target="_blank" rel="noopener">Map</a><a class="btn sm line" href="${booking(p.city + ", " + p.c.name)}" target="_blank" rel="noopener">Hotels nearby</a></div></article>`;
 const hotelCard = (h, showCountry) => `<article class="hotel"><div class="scene">${scene(h.c.id, "ht")}</div><div class="in"><span class="tier">${h.tier}</span><h3>${h.name}</h3><div class="loc">${h.city}${showCountry ? ", " + h.c.name : ""}</div><p style="margin:0;font-size:15px">${h.good}</p>
@@ -860,74 +1808,94 @@ const hotelCard = (h, showCountry) => `<article class="hotel"><div class="scene"
   <div class="acts"><a class="btn sm" href="${booking(h.name + ", " + h.city)}" target="_blank" rel="noopener">Check prices & book</a><a class="btn sm line" href="${maps(h.name + " " + h.city)}" target="_blank" rel="noopener">Map</a></div></div></article>`;
 
 /* ---------- home ---------- */
-const spots = [[0, 4, -6], [42, 0, 5], [4, 46, 4], [44, 44, -4], [22, 24, -1]];
 function home() {
-  return `<section class="hero"><div class="wrap">
-    <div><h1>Where are you going next?</h1>
-      <p class="lead">Search a country, city, place or food. See the best places for kids, families and adults, what they cost in AED, and hotels you can book.</p>
-      <div class="bigs" role="search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg><input id="hq" type="search" placeholder="Try “Japan”, “Kyoto”, “beach” or “pizza”" autocomplete="off" aria-label="Search countries"></div>
-      <div class="who"><span>Travelling with:</span>${Object.entries(WHO).map(([k, v]) => `<button class="chip${who === k ? " on" : ""}" data-w="${k}">${v}</button>`).join("")}</div></div>
-    <div class="stack5" aria-hidden="true">${COUNTRIES.map((c, i) => `<a class="pc" tabindex="-1" href="#${c.id}" style="left:${spots[i][0]}%;top:${spots[i][1]}%;transform:rotate(${spots[i][2]}deg);z-index:${i === 4 ? 5 : i}"><div class="scene">${scene(c.id, "h")}</div><b>${c.name}</b></a>`).join("")}</div>
-  </div></section>
-  <section class="wrap band" id="dest"><div class="head"><div><h2 id="dtitle">Destinations</h2><p id="dsub"></p></div></div><div class="grid" id="cards"></div></section>
-  <section class="soft"><div class="wrap band"><div class="head"><div><h2 id="ptitle"></h2><p>Places to go across all five countries, with prices.</p></div><div class="chips">${Object.entries(WHO).map(([k, v]) => `<button class="chip${who === k ? " on" : ""}" data-w="${k}">${v}</button>`).join("")}</div></div><div class="places" id="picks"></div></div></section>
-  <section class="wrap band"><div class="head"><div><h2>Hotels you can book</h2><p>A family favourite in each country – see all ${HOTELS.length} on the Hotels page.</p></div><a class="btn line" href="#hotels">All hotels</a></div>
-    <div class="hotels">${COUNTRIES.map(c => hotelCard({ ...(c.hotels.find(h => h.tier === "Family") || c.hotels[0]), c }, true)).join("")}</div></section>
+  const HERO = [...VISITED, ...OTHERS];
+  return `<section class="hero2"><div class="slides">${HERO.map((c, i) => `<div class="slide${i === 0 ? " on" : ""}" data-c="${c.id}">${scene(c.id, "hs")}</div>`).join("")}</div>
+    <a class="cap" id="cap" href="#${HERO[0].id}"></a>
+    <div class="wrap"><div class="kick">Travel Guide · ${COUNTRIES.length} countries</div>
+      <h1>Travel tips from places <em>I've actually been.</em></h1>
+      <p class="lead">Search ${COUNTRIES.length} countries for places to go with kids, families or adults, prices in AED and hotels you can book. A green check means I've been there and can tell you from my own experience.</p>
+      <div class="bigs" role="search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg><input id="hq" type="search" placeholder="Try “Petra”, “safari”, “beach” or “tacos”" autocomplete="off" aria-label="Search countries"></div>
+      <div class="who"><span>Travelling with:</span>${Object.entries(WHO).map(([k, v]) => `<button class="chip${who === k ? " on" : ""}" data-w="${k}">${v}</button>`).join("")}</div>
+      <div class="hfoot"><div class="hstats"><div><b>${COUNTRIES.length}</b><span>countries</span></div><div class="g"><b>${VISITED.length} ✓</b><span>I've been to</span></div><div><b>${ALL.length}</b><span>places with prices</span></div><div><b>${HOTELS.length}</b><span>hotels to book</span></div></div><div class="dots" id="dots"></div></div>
+    </div></section>
+  <section class="been-sec"><div class="wrap band"><div class="head"><div><h2>Countries I've been to</h2><p>${VISITED.length} countries where the tips come from my own trips, not just research.</p></div><div class="carnav"><button id="cp" aria-label="Scroll back">←</button><button id="cn" aria-label="Scroll forward">→</button></div></div>
+    <div class="car" id="car">${VISITED.map(c => `<a class="post" href="#${c.id}">${STAMP}<div class="scene">${scene(c.id, "p")}</div><b>${c.name}</b><small>${c.landmark}</small>${myStory(c) ? `<span class="note">✎ read my story</span>` : ""}</a>`).join("")}</div></div></section>
+  <section class="wrap band" id="dest"><div class="head"><div><h2 id="dtitle">All destinations</h2><p id="dsub"></p></div></div>
+    <div class="filters"><div class="chips" id="ar">${Object.entries(AREAS).map(([k, v]) => `<button class="chip${area === k ? " on" : ""}" data-a="${k}">${v}</button>`).join("")}</div><button class="tog${onlyBeen ? " on" : ""}" id="ob" aria-pressed="${onlyBeen}">${CHECK}Been here only</button></div>
+    <div class="grid" id="cards"></div></section>
+  <section class="soft"><div class="wrap band"><div class="head"><div><h2 id="ptitle"></h2><p>One great place from each country I've visited, with prices.</p></div><div class="chips">${Object.entries(WHO).map(([k, v]) => `<button class="chip${who === k ? " on" : ""}" data-w="${k}">${v}</button>`).join("")}</div></div><div class="places" id="picks"></div></div></section>
+  <section class="wrap band"><div class="head"><div><h2>Family hotels you can book</h2><p>A family favourite in eight countries – see all ${HOTELS.length} on the Hotels page.</p></div><a class="btn line" href="#hotels">All hotels</a></div>
+    <div class="hotels">${VISITED.slice(0, 8).map(c => hotelCard({ ...(c.hotels.find(h => h.tier === "Family") || c.hotels[0]), c }, true)).join("")}</div></section>
   <section class="soft"><div class="wrap band"><div class="head"><div><h2>Plan the trip</h2><p>Free tools that work on your phone.</p></div></div>
-    <div class="tools">${[["budget", "AED", "Budget planner", "Trip cost for any country, days and travellers."], ["compare", "⇄", "Compare", "Best time, costs and time difference side by side."], ["packing", "✓", "Packing list", "Tick items off – it remembers you."], ["phrases", "Aa", "Phrasebook", "Hello and thank you, with how to say them."], ["quiz", "?", "Etiquette quiz", "Ten questions – would you offend anyone?"]].map(([h, i, t, d]) => `<a class="tool" href="#${h}"><span class="ic">${i}</span><b class="disp" style="font-size:21px">${t}</b><span class="small muted">${d}</span></a>`).join("")}</div></div></section>
-  <section class="wrap band"><div class="two wide"><div><h2>Why you can trust it</h2><p style="margin-top:14px;font-size:18px">An out-of-date website once cost my family half a day in Milan. So every fact here was checked with <b>two reliable sources</b> – official tourism boards, government travel advice or guidebooks – and prices were re-checked before publishing.</p><a class="btn line" href="#about">How this guide was made</a></div>
+    <div class="tools">${[["budget", "AED", "Budget planner", "Trip cost for any country, days and travellers."], ["compare", "⇄", "Compare", `All ${COUNTRIES.length} countries side by side.`], ["packing", "✓", "Packing list", "Tick items off – it remembers you."], ["phrases", "Aa", "Phrasebook", "Hello and thank you, with how to say them."], ["quiz", "?", "Etiquette quiz", `${QUIZ.length} questions – would you offend anyone?`]].map(([h, i, t, d]) => `<a class="tool" href="#${h}"><span class="ic">${i}</span><b class="disp" style="font-size:21px">${t}</b><span class="small muted">${d}</span></a>`).join("")}</div></div></section>
+  <section class="wrap band"><div class="two wide"><div><h2>Why you can trust it</h2><p style="margin-top:14px;font-size:18px">Countries with a <span class="ok-badge" style="vertical-align:2px">${CHECK}Been here</span> check are places I've visited myself. For everything else – and every price – I used <b>two reliable sources</b>: official tourism boards, government travel advice or guidebooks. An out-of-date website once cost my family half a day in Milan, so I take this seriously.</p><a class="btn line" href="#about">How this guide was made</a></div>
     <div class="story"><div class="k">Mistake I made</div><h3>${byId("italy").story.title}</h3><p>${byId("italy").story.text}</p></div></div></section>`;
 }
 function scoreCountry(c, q) {
   if (!q) return { ok: true, hits: [] };
   const words = q.split(/\s+/);
-  const hay = [[c.name, c.local, c.region, c.capital, c.tagline, ...c.tags].join(" "), ...c.places.map(p => p.name + " " + p.city + " " + p.text), ...c.food.map(f => f.name + " " + f.text), ...c.hotels.map(h => h.name + " " + h.city), ...c.stay.map(s => s.area + " " + s.city)].map(norm);
+  const hay = [[c.name, c.local, c.region, c.capital, c.tagline, c.landmark, AREAS[c.area], c.been ? "been visited" : "", ...c.tags].join(" "), ...c.places.map(p => p.name + " " + p.city + " " + p.text), ...c.food.map(f => f.name + " " + f.text), ...c.hotels.map(h => h.name + " " + h.city), ...c.stay.map(s => s.area + " " + s.city)].map(norm);
   const labels = [null, ...c.places.map(p => p.name), ...c.food.map(f => f.name), ...c.hotels.map(h => h.name), ...c.stay.map(s => s.area)];
   if (!words.every(w => hay.some(h => h.includes(w)))) return { ok: false };
   const hits = labels.filter((l, i) => l && words.some(w => hay[i].includes(w)));
   return { ok: true, hits: [...new Set(hits)].slice(0, 4), main: hay[0].includes(q) };
 }
 function drawCards(raw) {
-  const q = norm((raw || "").trim()), list = COUNTRIES.map(c => ({ c, r: scoreCountry(c, q) })).filter(x => x.r.ok).sort((a, b) => (b.r.main ? 1 : 0) - (a.r.main ? 1 : 0));
-  $("#dtitle").textContent = q ? `${list.length} ${list.length === 1 ? "country matches" : "countries match"} “${raw.trim()}”` : "Destinations";
-  $("#dsub").textContent = q ? "Open a country to see places, prices and hotels." : "Five countries, each fact checked with two sources.";
+  const q = norm((raw || "").trim());
+  const list = COUNTRIES.filter(c => (area === "all" || c.area === area) && (!onlyBeen || c.been)).map(c => ({ c, r: scoreCountry(c, q) })).filter(x => x.r.ok)
+    .sort((a, b) => (b.r.main ? 1 : 0) - (a.r.main ? 1 : 0) || (b.c.been ? 1 : 0) - (a.c.been ? 1 : 0));
+  const filtered = area !== "all" || onlyBeen;
+  $("#dtitle").textContent = q ? `${list.length} ${list.length === 1 ? "country matches" : "countries match"} “${raw.trim()}”` : filtered ? `${list.length} ${list.length === 1 ? "country" : "countries"}${area !== "all" ? " in " + AREAS[area] : ""}${onlyBeen ? " I've been to" : ""}` : "All destinations";
+  $("#dsub").textContent = q ? "Open a country to see places, prices and hotels." : `${COUNTRIES.length} countries · the ${VISITED.length} with a green check are ones I've visited.`;
   $("#cards").innerHTML = list.length ? list.map(({ c, r }) => { const n = c.places.filter(p => who === "all" || p.who.includes(who)).length, hmin = Math.min(...c.hotels.map(h => h.price[0]));
-    return `<a class="cc" href="#${c.id}"><div class="scene">${scene(c.id, "c")}</div><div class="in"><span class="small muted">${c.region}</span><h3>${c.name}</h3><span>${c.tagline}</span>
+    return `<a class="cc" href="#${c.id}"><div class="scene">${scene(c.id, "c")}${beenBadge(c)}<span class="lm">${c.landmark}</span></div><div class="in"><span class="small muted">${c.region}</span><h3>${c.name}${tick(c)}</h3><span>${c.tagline}</span>
     ${r.hits && r.hits.length ? `<div class="match">Matches: <b>${r.hits.map(esc).join(" · ")}</b></div>` : ""}
     <div class="stats"><div><small>Daily budget</small><b>${c.budget.saver}+ AED</b></div><div><small>Hotels from</small><b>${hmin} AED</b></div><div><small>${who === "all" ? "Places" : "For " + WHO[who].toLowerCase()}</small><b>${n} places</b></div></div></div></a>`; }).join("")
-    : `<div class="empty" style="grid-column:1/-1"><h3>No country matches “${esc(raw.trim())}”</h3><p class="muted" style="margin-top:8px">This guide covers Japan, Italy, Türkiye, Georgia and Thailand. Try a city like “Rome” or a food like “ramen”.</p><div class="chips" style="justify-content:center">${COUNTRIES.map(c => `<a class="chip" style="display:inline-flex;align-items:center;text-decoration:none" href="#${c.id}">${c.name}</a>`).join("")}</div></div>`;
+    : `<div class="empty" style="grid-column:1/-1"><h3>No country matches${q ? ` “${esc(raw.trim())}”` : ""}</h3><p class="muted" style="margin-top:8px">${filtered ? "Try “All regions” or turn off “Been here only”." : `This guide covers ${COUNTRIES.length} countries. Try a city like “Rome” or a food like “tacos”.`}</p><div class="chips" style="justify-content:center">${COUNTRIES.map(c => `<a class="chip" style="display:inline-flex;align-items:center;text-decoration:none" href="#${c.id}">${c.name}${c.been ? " ✓" : ""}</a>`).join("")}</div></div>`;
 }
 function drawPicks() {
-  const order = ["Fushimi Inari Taisha", "Colosseum & Roman Forum", "Bosphorus ferry", "Narikala Fortress by cable car", "Railay Beach", "Tokyo DisneySea", "Gardaland", "Nara Park", "Pamukkale", "Elephant Nature Park", "Mtatsminda Park", "Pompeii", "Gergeti Trinity Church", "Cappadocia balloons", "Vatican Museums & Sistine Chapel", "Hiroshima Peace Memorial Park", "Sighnaghi", "Chatuchak Weekend Market", "teamLab Planets", "SEA LIFE Bangkok Ocean World", "Grand Palace & Wat Phra Kaew"];
-  const rank = n => { const i = order.indexOf(n); return i < 0 ? 99 : i; };
-  const list = ALL.filter(p => who === "all" || p.who.includes(who)).sort((a, b) => rank(a.name) - rank(b.name)).slice(0, 9);
+  const lists = [...VISITED, ...OTHERS].map(c => ALL.filter(p => p.c === c && (who === "all" || p.who.includes(who)))), out = [];
+  for (let r = 0; out.length < 9 && r < 12; r++) for (const l of lists) if (l[r] && out.length < 9) out.push(l[r]);
   $("#ptitle").textContent = who === "all" ? "Top picks for everyone" : `Top picks for ${WHO[who].toLowerCase()}`;
-  $("#picks").innerHTML = list.map(p => placeCard(p, true)).join("");
+  $("#picks").innerHTML = out.map(p => placeCard(p, true)).join("");
 }
 function bindHome() {
   const hq = $("#hq"); hq.value = $("#q").value || ""; drawCards(hq.value); drawPicks();
   hq.addEventListener("input", () => drawCards(hq.value));
   hq.addEventListener("keydown", e => { if (e.key === "Enter") { e.preventDefault(); $("#dest").scrollIntoView(); } });
   app.querySelectorAll("[data-w]").forEach(b => b.onclick = () => { who = b.dataset.w; store.set("pn-who", who); $$("[data-w]").forEach(x => x.classList.toggle("on", x.dataset.w === who)); drawCards(hq.value); drawPicks(); });
+  $("#ar").onclick = e => { const b = e.target.closest("[data-a]"); if (!b) return; area = b.dataset.a; $$("#ar .chip").forEach(x => x.classList.toggle("on", x.dataset.a === area)); drawCards(hq.value); };
+  $("#ob").onclick = () => { onlyBeen = !onlyBeen; $("#ob").classList.toggle("on", onlyBeen); $("#ob").setAttribute("aria-pressed", onlyBeen); drawCards(hq.value); };
+  const car = $("#car"); $("#cp").onclick = () => car.scrollBy({ left: -car.clientWidth * .8, behavior: "smooth" }); $("#cn").onclick = () => car.scrollBy({ left: car.clientWidth * .8, behavior: "smooth" });
+  const slides = $$(".slide"), dots = $("#dots");
+  dots.innerHTML = slides.map((s, i) => { const c = byId(s.dataset.c); return `<button class="${c.been ? "v" : ""}" data-d="${i}" aria-label="Show ${c.name}"></button>`; }).join("");
+  const show = i => { slide = (i + slides.length) % slides.length; slides.forEach((s, k) => s.classList.toggle("on", k === slide)); $$("#dots button").forEach((d, k) => d.classList.toggle("on", k === slide));
+    const c = byId(slides[slide].dataset.c), cap = $("#cap"); cap.href = "#" + c.id; cap.innerHTML = `<span>${c.landmark} · <b>${c.name}</b></span>${c.been ? beenBadge(c) : `<span class="badge">Researched</span>`}`; };
+  const restart = () => { clearInterval(timer); if (!matchMedia("(prefers-reduced-motion: reduce)").matches) timer = setInterval(() => { if (!document.hidden) show(slide + 1); }, 5500); };
+  dots.onclick = e => { const d = e.target.dataset.d; if (d !== undefined) { show(+d); restart(); } };
+  show(0); restart();
 }
 
 /* ---------- country ---------- */
 const SECS = [["places", "Places to go"], ["hotels", "Hotels"], ["tips", "Tips"], ["food", "Food"], ["etiquette", "Etiquette"], ["fun", "Fun things"], ["plan", "3-day plan"], ["phrases", "Phrases"], ["checked", "Checked facts"]];
 let cw = "all";
 function country(c) {
-  const i = COUNTRIES.indexOf(c), prev = COUNTRIES[(i + 4) % 5], next = COUNTRIES[(i + 1) % 5];
-  return `<section class="chero scene">${scene(c.id, "x")}<a class="crumb" href="#home">← All destinations</a><div class="box"><div class="k">${c.region} · ${c.local}</div><h1>${c.name}</h1><p style="font-size:18px;margin:8px 0 0">${c.tagline}</p></div></section>
+  const i = COUNTRIES.indexOf(c), N = COUNTRIES.length, prev = COUNTRIES[(i + N - 1) % N], next = COUNTRIES[(i + 1) % N], mine = myStory(c);
+  const secs = mine ? [["experience", "My experience"], ...SECS] : SECS;
+  return `<section class="chero scene">${scene(c.id, "x")}<a class="crumb" href="#home">← All destinations</a><span class="lm" style="bottom:auto;top:22px;right:max(4vw,18px)">${c.landmark}</span><div class="box">${c.been ? STAMP : ""}<div class="k">${c.region} · ${c.local}</div><h1>${c.name}</h1><p style="font-size:18px;margin:8px 0 0">${c.tagline}</p>${c.been ? `<p class="small" style="margin:12px 0 0;color:#17694a;font-weight:700">✓ I've been here – this page includes personal experience.</p>` : `<p class="small" style="margin:12px 0 0;color:#5c6e73">Researched with two sources for every fact.</p>`}</div></section>
   <div class="wrap"><div class="facts">${[["Daily budget", `${c.budget.saver}–${c.budget.comfort} AED per person`], ["Hotels", `from ${Math.min(...c.hotels.map(h => h.price[0]))} AED / night`], ["Best time", c.bestTime], ["Money", `${c.currency} · 1 ${c.code} ≈ ${RATES[c.code]} AED`], ["Language", c.language], ["Time", c.timeDiff], ["Plugs", c.plugs], ["Emergency", c.emergency]].map(([a, b]) => `<div><small>${a}</small><b>${b}</b></div>`).join("")}</div></div>
-  <nav class="tabs" aria-label="On this page"><div class="wrap scroll">${SECS.map(([id, n]) => `<a href="#${c.id}" data-go="${id}">${n}</a>`).join("")}</div></nav>
+  <nav class="tabs" aria-label="On this page"><div class="wrap scroll">${secs.map(([id, n]) => `<a href="#${c.id}" data-go="${id}">${n}</a>`).join("")}</div></nav>
   <div class="wrap">
   <section class="sec"><p style="font-size:20px;max-width:46em">${c.intro}</p></section>
+  ${mine ? `<section class="sec" id="s-experience"><div class="exp"><span class="tape"></span><span class="ok-badge">${CHECK}Been here</span> <span class="k">&nbsp;${mine.kind}</span><div class="hand">${mine.title}</div><p>${mine.text}</p>${mine.lesson ? `<p style="margin-top:8px"><b>What I'd tell you:</b> ${mine.lesson}</p>` : ""}<div class="sig">– from my own trip to ${c.name}</div></div></section>` : ""}
   <section class="sec" id="s-places"><div class="head"><div><h2>Places to go</h2><p>${c.places.length} places with prices in AED (and local money).</p></div><div class="chips" id="cw">${Object.entries(WHO).map(([k, v]) => `<button class="chip" data-cw="${k}">${v}</button>`).join("")}</div></div><div class="places" id="cplaces"></div></section>
   <section class="sec" id="s-hotels"><div class="head"><div><h2>Hotels you can book</h2><p>Typical room prices per night. Buttons open the live price on Booking.com.</p></div></div>
     <div class="hotels">${c.hotels.map(h => hotelCard({ ...h, c })).join("")}</div>
     <h3 style="margin:34px 0 14px">Best areas to stay</h3><div class="hotels">${c.stay.map(s => `<div class="panel" style="padding:18px;display:flex;flex-direction:column;gap:4px"><span class="tier">${s.type}</span><h3>${s.area}</h3><div class="loc">${s.city}</div><p style="margin:4px 0 10px;font-size:15px">${s.why}</p><a class="btn sm line" style="margin-top:auto;align-self:start" href="${booking(s.area + ", " + s.city)}" target="_blank" rel="noopener">See hotels here</a></div>`).join("")}</div></section>
-  <section class="sec" id="s-tips"><h2 style="margin-bottom:22px">Tips</h2><div class="two">
+  <section class="sec" id="s-tips"><h2 style="margin-bottom:22px">Tips</h2><div class="two"${mine === c.story ? ` style="grid-template-columns:1fr"` : ""}>
     <div class="kidbox"><h3>Travelling with kids</h3><ul class="list">${c.kids.map(x => `<li>${x}</li>`).join("")}</ul></div>
-    <div class="story"><div class="k">${c.story.kind}</div><h3>${c.story.title}</h3><p>${c.story.text}</p><b>Lesson: ${c.story.lesson}</b></div></div>
+    ${mine === c.story ? "" : `<div class="story"><div class="k">${c.story.kind}</div><h3>${c.story.title}</h3><p>${c.story.text}</p><b>Lesson: ${c.story.lesson}</b></div>`}</div>
     <h3 style="margin:30px 0 12px">Things to avoid</h3><div class="two" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr))">${c.avoid.map(a => `<div class="tip warn"><b>${a.title}.</b> ${a.text}</div>`).join("")}</div></section>
   <section class="sec" id="s-food"><h2 style="margin-bottom:22px">Food to try</h2><div class="foods">${c.food.map(f => `<div class="food"><b>${f.name}</b>${f.text}</div>`).join("")}</div></section>
   <section class="sec" id="s-etiquette"><h2 style="margin-bottom:22px">Etiquette</h2><div class="two">
@@ -954,8 +1922,8 @@ function bindCountry(c) {
 /* ---------- hotels ---------- */
 let HF = { c: "all", t: "all" };
 function hotels() {
-  return `<div class="wrap band"><div class="head"><div><h1>Hotels</h1><p>${HOTELS.length} hand-picked hotels across five countries. Prices are typical per room per night – open a hotel to see the live price and book.</p></div></div>
-  <div class="chips" style="margin-bottom:10px">${[["all", "All countries"], ...COUNTRIES.map(c => [c.id, c.name])].map(([k, v]) => `<button class="chip" data-hc="${k}">${v}</button>`).join("")}</div>
+  return `<div class="wrap band"><div class="head"><div><h1>Hotels</h1><p>${HOTELS.length} hand-picked hotels across ${COUNTRIES.length} countries. Prices are typical per room per night – open a hotel to see the live price and book.</p></div></div>
+  <div class="chips scroll" style="margin-bottom:10px;flex-wrap:nowrap;padding-bottom:4px">${[["all", "All countries"], ...COUNTRIES.map(c => [c.id, c.name + (c.been ? " ✓" : "")])].map(([k, v]) => `<button class="chip" data-hc="${k}">${v}</button>`).join("")}</div>
   <div class="chips" style="margin-bottom:28px">${["all", "Budget", "Mid-range", "Family", "Comfort", "Luxury"].map(k => `<button class="chip" data-ht="${k}">${k === "all" ? "Any style" : k}</button>`).join("")}</div>
   <div class="hotels" id="hl"></div></div>`;
 }
@@ -968,11 +1936,11 @@ function bindHotels() { drawHotels(); app.querySelectorAll("[data-hc],[data-ht]"
 
 /* ---------- compare ---------- */
 function compare() {
-  const rows = [["Best time", c => c.bestTime], ["Daily budget", c => `${c.budget.saver}–${c.budget.comfort} AED`], ["Hotels from", c => `${Math.min(...c.hotels.map(h => h.price[0]))} AED / night`], ["Places for kids", c => c.places.filter(p => p.who.includes("kids")).length], ["Currency", c => c.currency], ["Language", c => c.language], ["Time vs UAE", c => c.timeDiff], ["Plugs", c => c.plugs], ["Emergency", c => c.emergency], ["Water", c => c.water]];
-  const max = Math.max(...COUNTRIES.map(c => c.budget.comfort));
-  return `<div class="wrap band"><div class="head"><div><h1>Compare countries</h1><p>Everything important, side by side.</p></div></div>
-  <div class="panel bars" style="margin-bottom:28px"><h3>Daily budget per person (AED)</h3><p class="small muted">Coral = saver · teal = comfort. Cheapest first.</p>${[...COUNTRIES].sort((a, b) => a.budget.saver - b.budget.saver).map(c => `<div class="r"><a href="#${c.id}" style="font-weight:700">${c.name}</a><div><div class="bar"><i style="width:${c.budget.saver / max * 100}%"></i></div><div class="bar" style="margin-top:4px"><i style="width:${c.budget.comfort / max * 100}%;background:var(--tealt)"></i></div></div><span class="num">${c.budget.saver}–${c.budget.comfort}</span></div>`).join("")}</div>
-  <div class="panel" style="overflow-x:auto;padding:8px 12px"><table style="min-width:880px"><thead><tr><th></th>${COUNTRIES.map(c => `<th><a href="#${c.id}">${c.name}</a></th>`).join("")}</tr></thead><tbody>${rows.map(([l, f]) => `<tr><td><b>${l}</b></td>${COUNTRIES.map(c => `<td>${f(c)}</td>`).join("")}</tr>`).join("")}</tbody></table></div></div>`;
+  const cols = [["Best time", c => c.bestTime], ["Daily budget", c => `${c.budget.saver}–${c.budget.comfort} AED`], ["Hotels from", c => `${Math.min(...c.hotels.map(h => h.price[0]))} AED`], ["Kids' places", c => c.places.filter(p => p.who.includes("kids")).length], ["Currency", c => c.currency], ["Time vs UAE", c => c.timeDiff], ["Plugs", c => c.plugs], ["Water", c => c.water]];
+  const max = Math.max(...COUNTRIES.map(c => c.budget.comfort)), rows = [...VISITED, ...OTHERS];
+  return `<div class="wrap band"><div class="head"><div><h1>Compare countries</h1><p>All ${COUNTRIES.length} countries side by side. ✓ = I've been there.</p></div></div>
+  <div class="panel bars" style="margin-bottom:28px"><h3>Daily budget per person (AED)</h3><p class="small muted">Coral = saver · teal = comfort. Cheapest first.</p>${[...COUNTRIES].sort((a, b) => a.budget.saver - b.budget.saver).map(c => `<div class="r"><a href="#${c.id}" style="font-weight:700">${c.name}${c.been ? " ✓" : ""}</a><div><div class="bar"><i style="width:${c.budget.saver / max * 100}%"></i></div><div class="bar" style="margin-top:4px"><i style="width:${c.budget.comfort / max * 100}%;background:var(--tealt)"></i></div></div><span class="num">${c.budget.saver}–${c.budget.comfort}</span></div>`).join("")}</div>
+  <div class="panel" style="overflow-x:auto;padding:8px 12px"><table class="stack cmp"><thead><tr><th>Country</th>${cols.map(([l]) => `<th>${l}</th>`).join("")}</tr></thead><tbody>${rows.map(c => `<tr><td><a href="#${c.id}">${c.name}${tick(c)}</a></td>${cols.map(([, f]) => `<td>${f(c)}</td>`).join("")}</tr>`).join("")}</tbody></table></div></div>`;
 }
 
 /* ---------- budget ---------- */
@@ -981,13 +1949,13 @@ if (!byId(B.id)) B.id = "japan";
 function budget() {
   return `<div class="wrap band"><div class="head"><div><h1>Budget planner</h1><p>Estimate your trip in AED. Your choices are remembered on this device.</p></div></div>
   <div class="two" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr))"><div class="panel">
-    <label class="fld">Country<select id="bc">${COUNTRIES.map(c => `<option value="${c.id}">${c.name}</option>`).join("")}</select></label>
+    <label class="fld">Country<select id="bc">${COUNTRIES.map(c => `<option value="${c.id}">${c.name}${c.been ? " ✓" : ""}</option>`).join("")}</select></label>
     <label class="fld">Days: <span id="bdv"></span><input type="range" id="bd" min="1" max="21"></label>
     <label class="fld">Travellers<input type="number" id="bp" min="1" max="10" inputmode="numeric"></label>
     <div class="fld">Travel style<div class="seg" id="bs"><button data-s="saver">Saver</button><button data-s="comfort">Comfort</button></div></div>
     <div class="chk"><label style="border:0"><input type="checkbox" id="bh"><span style="text-decoration:none;color:inherit">Include hotel</span></label></div></div>
   <div class="panel" id="bout" aria-live="polite"></div></div>
-  <p class="small muted" style="margin-top:18px">Estimates based on typical 2026 prices and the rates ${Object.entries(RATES).map(([k, v]) => `1 ${k} ≈ ${v} AED`).join(", ")}. Flights not included. Hotel = typical room price from this guide, one room per two travellers.</p></div>`;
+  <p class="small muted" style="margin-top:18px">Estimates based on typical 2026 prices and approximate exchange rates (${Object.entries(RATES).map(([k, v]) => `1 ${k} ≈ ${v} AED`).join(", ")}). Flights not included. Hotel = typical room price from this guide, one room per two travellers.</p></div>`;
 }
 function drawBudget() {
   const c = byId(B.id), d = B.days, n = B.people, day = c.budget[B.style];
@@ -1015,10 +1983,10 @@ function bindBudget() {
 
 /* ---------- quiz ---------- */
 let Q = { i: 0, score: 0, done: false, picked: null };
-function quiz() { return `<div class="wrap band" style="max-width:820px"><div class="head"><div><h1>Etiquette quiz</h1><p>Ten questions from the guide. Would you offend anyone?</p></div></div><div class="panel" id="qz"></div></div>`; }
+function quiz() { return `<div class="wrap band" style="max-width:820px"><div class="head"><div><h1>Etiquette quiz</h1><p>${QUIZ.length} questions from the guide. Would you offend anyone?</p></div></div><div class="panel" id="qz"></div></div>`; }
 function drawQuiz() {
   const el = $("#qz");
-  if (Q.done) { const r = Q.score >= 9 ? "Culture expert – you're ready to go." : Q.score >= 6 ? "Good traveller – reread the etiquette sections." : "Tourist alert! Read the country pages first."; el.innerHTML = `<span class="small muted">Your score</span><div class="total">${Q.score}/10</div><p style="font-size:19px">${r}</p><button class="btn" id="qr">Try again</button>`; $("#qr").onclick = () => { Q = { i: 0, score: 0, done: false, picked: null }; drawQuiz() }; return; }
+  if (Q.done) { const L = QUIZ.length, r = Q.score >= L * .85 ? "Culture expert – you're ready to go." : Q.score >= L * .6 ? "Good traveller – reread the etiquette sections." : "Tourist alert! Read the country pages first."; el.innerHTML = `<span class="small muted">Your score</span><div class="total">${Q.score}/${L}</div><p style="font-size:19px">${r}</p><button class="btn" id="qr">Try again</button>`; $("#qr").onclick = () => { Q = { i: 0, score: 0, done: false, picked: null }; drawQuiz() }; return; }
   const q = QUIZ[Q.i];
   el.innerHTML = `<div style="display:flex;justify-content:space-between"><span class="small muted">Question ${Q.i + 1} of ${QUIZ.length}</span><span class="small muted">Score ${Q.score}</span></div><div class="progress"><i style="width:${Q.i / QUIZ.length * 100}%"></i></div>
     <div class="q">${q.q}</div><div class="opts">${q.a.map((a, k) => `<button class="opt${Q.picked === null ? "" : k === q.c ? " right" : k === Q.picked ? " wrong" : ""}" data-k="${k}" ${Q.picked !== null ? "disabled" : ""}>${a}</button>`).join("")}</div>
@@ -1045,13 +2013,13 @@ function bindPack() { $("#pc").value = P.id; $("#pc").onchange = e => { P.id = e
 
 /* ---------- phrases ---------- */
 function phrases() {
-  return `<div class="wrap band"><div class="head"><div><h1>Phrasebook</h1><p>Six useful phrases for every country, with how to say them.</p></div></div>
-  ${COUNTRIES.map(c => `<section style="margin-bottom:40px"><div style="display:flex;align-items:baseline;gap:12px;margin-bottom:14px"><h2>${c.name}</h2><span class="muted">${c.language}</span></div><div class="phr">${c.phrases.map(p => `<div><small>${p.en}</small><b>${p.local}</b><i>${p.say}</i></div>`).join("")}</div></section>`).join("")}</div>`;
+  return `<div class="wrap band"><div class="head"><div><h1>Phrasebook</h1><p>Six useful phrases for every country, with how to say them. For the USA: American words that are different from British English.</p></div></div>
+  ${COUNTRIES.map(c => `<section style="margin-bottom:40px"><div style="display:flex;align-items:center;gap:12px;margin-bottom:14px"><h2>${c.name}</h2>${tick(c)}<span class="muted">${c.language}</span></div><div class="phr">${c.phrases.map(p => `<div><small>${p.en}</small><b>${p.local}</b><i>${p.say}</i></div>`).join("")}</div></section>`).join("")}</div>`;
 }
 
 /* ---------- about ---------- */
 function about() {
-  return `<div class="wrap band"><div class="two wide"><div><h1>About Passport Notes</h1><p style="font-size:19px;margin-top:16px">${SITE.about}</p>
+  return `<div class="wrap band"><div class="two wide"><div><h1>About Travel Guide</h1><p style="font-size:19px;margin-top:16px">${SITE.about}</p>
     <p>It started as a 15-page printed travel book. When I showed prototype pages to five classmates, three said they'd use it more on their phones – so I turned it into this searchable website, with every country organised the same way.</p></div>
     <div class="story"><div class="k">The mistake that started it</div><h3>${byId("italy").story.title}</h3><p>${byId("italy").story.text}</p><b>${byId("italy").story.lesson}</b></div></div>
   <h2 style="margin-top:56px">How feedback shaped this site</h2><p class="muted" style="margin:6px 0 16px">From my prototype discussion with five peers.</p>
@@ -1066,10 +2034,11 @@ const BINDS = { home: bindHome, hotels: bindHotels, budget: bindBudget, quiz: dr
 function route() {
   let h = location.hash.slice(1) || "home"; const c = byId(h);
   if (!c && !VIEWS[h]) h = "home";
+  clearInterval(timer);
   app.innerHTML = c ? country(c) : VIEWS[h]();
   document.body.classList.toggle("home", h === "home");
   const label = (NAV.find(v => v[0] === h) || [0, h === "phrases" ? "Phrasebook" : ""])[1];
-  document.title = (c ? c.name + " – " : h !== "home" ? label + " – " : "") + "Passport Notes";
+  document.title = (c ? c.name + " – " : h !== "home" ? label + " – " : "") + "Travel Guide";
   $$("#nav a").forEach(a => a.classList.toggle("on", a.dataset.v === h));
   if (c) bindCountry(c); else if (BINDS[h]) BINDS[h]();
   if (pending) { const el = document.getElementById("s-" + pending); pending = null; if (el) requestAnimationFrame(() => el.scrollIntoView()); } else window.scrollTo({ top: 0, behavior: "instant" });
@@ -1079,7 +2048,7 @@ app.addEventListener("click", e => { const g = e.target.closest("[data-go]"); if
 /* ---------- header search ---------- */
 const IDX = [];
 COUNTRIES.forEach(c => {
-  IDX.push({ t: c.name, s: c.region + " · country", c: c.id, sec: null, k: [c.local, c.capital, c.tagline, ...c.tags].join(" "), r: 0 });
+  IDX.push({ t: c.name, s: c.region + (c.been ? " · ✓ I've been here" : " · country"), c: c.id, sec: null, k: [c.local, c.capital, c.tagline, c.landmark, ...c.tags].join(" "), r: 0 });
   c.places.forEach(p => IDX.push({ t: p.name, s: `${p.city}, ${c.name} · place`, c: c.id, sec: "places", k: p.city + " " + p.text + " " + p.who.join(" "), r: 1 }));
   c.hotels.forEach(h => IDX.push({ t: h.name, s: `${h.city}, ${c.name} · hotel from ${h.price[0]} AED`, c: c.id, sec: "hotels", k: h.city + " hotel " + h.tier, r: 2 }));
   c.food.forEach(f => IDX.push({ t: f.name, s: `${c.name} · food`, c: c.id, sec: "food", k: f.text, r: 3 }));
